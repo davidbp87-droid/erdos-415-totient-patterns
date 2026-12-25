@@ -3,7 +3,7 @@
 **Author:** David Balsa <davidbp87@gmail.com>
 **GitHub:** davidbp87-droid
 **Date:** 2026-12-25
-**Repository:** https://github.com/davidbp87-droid/erdos-415-totient-patterns (publication pending — GitHub anti-burst limit hit 2026-12-25; package committed locally)
+**Repository:** https://github.com/davidbp87-droid/erdos-415-totient-patterns
 **Publish consent:** yes — I consent to publication of this package.
 **Outcome class:** PARTIAL (finite advance). This does not solve Erdős Problem #415 and is not eligible for any prize attached to the full problem.
 
