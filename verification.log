@@ -1,0 +1,11 @@
+brute k=3 distinct<=100000: 6 OK
+k=3 all patterns by end position 315 {(1, 0, 2): 7, (0, 2, 1): 8, (1, 2, 0): 15, (2, 0, 1): 18, (0, 1, 2): 107, (2, 1, 0): 315}
+brute k=4 distinct<=100000: 18 OK
+brute k=5 distinct<=100000: 44 OK
+brute k=6 distinct<=100000: 112 OK
+brute k=7 distinct<=100000: 324 OK
+witnesses k=4,5 verified by direct phi factorisation: 88
+missing k=4 patterns at N=2e8: []
+six late k=4 patterns first ends: {'0132': 37182148, '0231': 111546438, '1032': 46881838, '1320': 140645505, '2301': 37182145, '2310': 185910725}
+PASS
+clean-copy test 2026-12-25: fresh copy, compiled from scratch, small-N run matched checkpoints, verifier PASS

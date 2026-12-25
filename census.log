@@ -1,0 +1,5916 @@
+checkpoint N=1000 distinct: k4=16/24 k5=35/120 k6=63/720 k7=111/5040
+checkpoint N=10000 distinct: k4=18/24 k5=44/120 k6=104/720 k7=251/5040
+checkpoint N=100000 distinct: k4=18/24 k5=44/120 k6=112/720 k7=324/5040
+checkpoint N=1000000 distinct: k4=18/24 k5=45/120 k6=116/720 k7=375/5040
+checkpoint N=2000000 distinct: k4=18/24 k5=45/120 k6=117/720 k7=382/5040
+checkpoint N=10000000 distinct: k4=18/24 k5=45/120 k6=117/720 k7=386/5040
+checkpoint N=100000000 distinct: k4=21/24 k5=57/120 k6=148/720 k7=465/5040
+checkpoint N=200000000 distinct: k4=24/24 k5=64/120 k6=160/720 k7=493/5040
+k=4 distinct=24/24 strictwindows=199537745
+pattern k=4 0123 first_end=1487 first_start=1484
+pattern k=4 0132 first_end=37182148 first_start=37182145
+pattern k=4 0213 first_end=23 first_start=20
+pattern k=4 0231 first_end=111546438 first_start=111546435
+pattern k=4 0312 first_end=15 first_start=12
+pattern k=4 0321 first_end=315 first_start=312
+pattern k=4 1023 first_end=527 first_start=524
+pattern k=4 1032 first_end=46881838 first_start=46881835
+pattern k=4 1203 first_end=19 first_start=16
+pattern k=4 1230 first_end=108 first_start=105
+pattern k=4 1302 first_end=25 first_start=22
+pattern k=4 1320 first_end=140645505 first_start=140645502
+pattern k=4 2013 first_end=737 first_start=734
+pattern k=4 2031 first_end=14 first_start=11
+pattern k=4 2103 first_end=827 first_start=824
+pattern k=4 2130 first_end=24 first_start=21
+pattern k=4 2301 first_end=37182145 first_start=37182142
+pattern k=4 2310 first_end=185910725 first_start=185910722
+pattern k=4 3012 first_end=1486 first_start=1483
+pattern k=4 3021 first_end=22 first_start=19
+pattern k=4 3102 first_end=526 first_start=523
+pattern k=4 3120 first_end=40 first_start=37
+pattern k=4 3201 first_end=736 first_start=733
+pattern k=4 3210 first_end=826 first_start=823
+k=5 distinct=64/120 strictwindows=199180531
+pattern k=5 01234 MISSING
+pattern k=5 01243 first_end=37182148 first_start=37182144
+pattern k=5 01324 first_end=37182149 first_start=37182145
+pattern k=5 01342 MISSING
+pattern k=5 01423 MISSING
+pattern k=5 01432 MISSING
+pattern k=5 02134 MISSING
+pattern k=5 02143 first_end=46881838 first_start=46881834
+pattern k=5 02314 MISSING
+pattern k=5 02341 first_end=254544 first_start=254540
+pattern k=5 02413 first_end=111546439 first_start=111546435
+pattern k=5 02431 MISSING
+pattern k=5 03124 MISSING
+pattern k=5 03142 first_end=808 first_start=804
+pattern k=5 03214 MISSING
+pattern k=5 03241 first_end=598 first_start=594
+pattern k=5 03412 MISSING
+pattern k=5 03421 MISSING
+pattern k=5 04123 first_end=1486 first_start=1482
+pattern k=5 04132 first_end=22 first_start=18
+pattern k=5 04213 first_end=526 first_start=522
+pattern k=5 04231 first_end=40 first_start=36
+pattern k=5 04312 first_end=736 first_start=732
+pattern k=5 04321 first_end=826 first_start=822
+pattern k=5 10234 MISSING
+pattern k=5 10243 MISSING
+pattern k=5 10324 first_end=46881839 first_start=46881835
+pattern k=5 10342 MISSING
+pattern k=5 10423 MISSING
+pattern k=5 10432 MISSING
+pattern k=5 12034 MISSING
+pattern k=5 12043 MISSING
+pattern k=5 12304 first_end=109 first_start=105
+pattern k=5 12340 first_end=1488 first_start=1484
+pattern k=5 12403 first_end=169 first_start=165
+pattern k=5 12430 MISSING
+pattern k=5 13024 MISSING
+pattern k=5 13042 first_end=32 first_start=28
+pattern k=5 13204 MISSING
+pattern k=5 13240 first_end=48 first_start=44
+pattern k=5 13402 MISSING
+pattern k=5 13420 MISSING
+pattern k=5 14023 first_end=33631522 first_start=33631518
+pattern k=5 14032 first_end=26 first_start=22
+pattern k=5 14203 MISSING
+pattern k=5 14230 first_end=456 first_start=452
+pattern k=5 14302 first_end=140645506 first_start=140645502
+pattern k=5 14320 first_end=14707330 first_start=14707326
+pattern k=5 20134 MISSING
+pattern k=5 20143 MISSING
+pattern k=5 20314 first_end=809 first_start=805
+pattern k=5 20341 first_end=179444268 first_start=179444264
+pattern k=5 20413 first_end=669 first_start=665
+pattern k=5 20431 MISSING
+pattern k=5 21034 MISSING
+pattern k=5 21043 MISSING
+pattern k=5 21304 first_end=31 first_start=27
+pattern k=5 21340 first_end=528 first_start=524
+pattern k=5 21403 first_end=25 first_start=21
+pattern k=5 21430 MISSING
+pattern k=5 23014 MISSING
+pattern k=5 23041 first_end=80 first_start=76
+pattern k=5 23104 MISSING
+pattern k=5 23140 first_end=42 first_start=38
+pattern k=5 23401 MISSING
+pattern k=5 23410 MISSING
+pattern k=5 24013 MISSING
+pattern k=5 24031 first_end=50 first_start=46
+pattern k=5 24103 MISSING
+pattern k=5 24130 first_end=1820 first_start=1816
+pattern k=5 24301 MISSING
+pattern k=5 24310 MISSING
+pattern k=5 30124 first_end=1487 first_start=1483
+pattern k=5 30142 MISSING
+pattern k=5 30214 first_end=23 first_start=19
+pattern k=5 30241 first_end=111546438 first_start=111546434
+pattern k=5 30412 first_end=15 first_start=11
+pattern k=5 30421 first_end=315 first_start=311
+pattern k=5 31024 first_end=1367 first_start=1363
+pattern k=5 31042 MISSING
+pattern k=5 31204 first_end=41 first_start=37
+pattern k=5 31240 first_end=738 first_start=734
+pattern k=5 31402 first_end=385 first_start=381
+pattern k=5 31420 MISSING
+pattern k=5 32014 first_end=1577 first_start=1573
+pattern k=5 32041 first_end=14707332 first_start=14707328
+pattern k=5 32104 first_end=827 first_start=823
+pattern k=5 32140 first_end=828 first_start=824
+pattern k=5 32401 first_end=37182145 first_start=37182141
+pattern k=5 32410 MISSING
+pattern k=5 34012 first_end=37182146 first_start=37182142
+pattern k=5 34021 first_end=46881836 first_start=46881832
+pattern k=5 34102 MISSING
+pattern k=5 34120 first_end=59814756 first_start=59814752
+pattern k=5 34201 MISSING
+pattern k=5 34210 first_end=185910726 first_start=185910722
+pattern k=5 40123 first_end=3005 first_start=3001
+pattern k=5 40132 MISSING
+pattern k=5 40213 first_end=65 first_start=61
+pattern k=5 40231 MISSING
+pattern k=5 40312 first_end=27 first_start=23
+pattern k=5 40321 first_end=945 first_start=941
+pattern k=5 41023 first_end=527 first_start=523
+pattern k=5 41032 MISSING
+pattern k=5 41203 first_end=155 first_start=151
+pattern k=5 41230 MISSING
+pattern k=5 41302 first_end=1821 first_start=1817
+pattern k=5 41320 first_end=140645505 first_start=140645501
+pattern k=5 42013 first_end=737 first_start=733
+pattern k=5 42031 MISSING
+pattern k=5 42103 first_end=5447 first_start=5443
+pattern k=5 42130 MISSING
+pattern k=5 42301 first_end=59814755 first_start=59814751
+pattern k=5 42310 first_end=185910725 first_start=185910721
+pattern k=5 43012 MISSING
+pattern k=5 43021 MISSING
+pattern k=5 43102 MISSING
+pattern k=5 43120 MISSING
+pattern k=5 43201 MISSING
+pattern k=5 43210 MISSING
+k=6 distinct=160/720 strictwindows=198823218
+pattern k=6 012345 MISSING
+pattern k=6 012354 MISSING
+pattern k=6 012435 first_end=37182149 first_start=37182144
+pattern k=6 012453 MISSING
+pattern k=6 012534 MISSING
+pattern k=6 012543 MISSING
+pattern k=6 013245 MISSING
+pattern k=6 013254 MISSING
+pattern k=6 013425 MISSING
+pattern k=6 013452 MISSING
+pattern k=6 013524 MISSING
+pattern k=6 013542 MISSING
+pattern k=6 014235 MISSING
+pattern k=6 014253 MISSING
+pattern k=6 014325 MISSING
+pattern k=6 014352 MISSING
+pattern k=6 014523 MISSING
+pattern k=6 014532 MISSING
+pattern k=6 015234 MISSING
+pattern k=6 015243 MISSING
+pattern k=6 015324 MISSING
+pattern k=6 015342 MISSING
+pattern k=6 015423 MISSING
+pattern k=6 015432 MISSING
+pattern k=6 021345 MISSING
+pattern k=6 021354 MISSING
+pattern k=6 021435 first_end=46881839 first_start=46881834
+pattern k=6 021453 MISSING
+pattern k=6 021534 MISSING
+pattern k=6 021543 MISSING
+pattern k=6 023145 MISSING
+pattern k=6 023154 MISSING
+pattern k=6 023415 first_end=1565569 first_start=1565564
+pattern k=6 023451 MISSING
+pattern k=6 023514 first_end=254545 first_start=254540
+pattern k=6 023541 MISSING
+pattern k=6 024135 MISSING
+pattern k=6 024153 MISSING
+pattern k=6 024315 MISSING
+pattern k=6 024351 MISSING
+pattern k=6 024513 MISSING
+pattern k=6 024531 MISSING
+pattern k=6 025134 MISSING
+pattern k=6 025143 MISSING
+pattern k=6 025314 MISSING
+pattern k=6 025341 MISSING
+pattern k=6 025413 MISSING
+pattern k=6 025431 MISSING
+pattern k=6 031245 MISSING
+pattern k=6 031254 MISSING
+pattern k=6 031425 first_end=809 first_start=804
+pattern k=6 031452 MISSING
+pattern k=6 031524 MISSING
+pattern k=6 031542 MISSING
+pattern k=6 032145 MISSING
+pattern k=6 032154 MISSING
+pattern k=6 032415 first_end=599 first_start=594
+pattern k=6 032451 MISSING
+pattern k=6 032514 first_end=775 first_start=770
+pattern k=6 032541 MISSING
+pattern k=6 034125 MISSING
+pattern k=6 034152 MISSING
+pattern k=6 034215 MISSING
+pattern k=6 034251 MISSING
+pattern k=6 034512 MISSING
+pattern k=6 034521 MISSING
+pattern k=6 035124 MISSING
+pattern k=6 035142 first_end=111546440 first_start=111546435
+pattern k=6 035214 MISSING
+pattern k=6 035241 MISSING
+pattern k=6 035412 MISSING
+pattern k=6 035421 MISSING
+pattern k=6 041235 first_end=1487 first_start=1482
+pattern k=6 041253 MISSING
+pattern k=6 041325 first_end=23 first_start=18
+pattern k=6 041352 MISSING
+pattern k=6 041523 first_end=1545 first_start=1540
+pattern k=6 041532 first_end=34515 first_start=34510
+pattern k=6 042135 first_end=1367 first_start=1362
+pattern k=6 042153 MISSING
+pattern k=6 042315 first_end=41 first_start=36
+pattern k=6 042351 MISSING
+pattern k=6 042513 first_end=151585 first_start=151580
+pattern k=6 042531 MISSING
+pattern k=6 043125 first_end=1577 first_start=1572
+pattern k=6 043152 MISSING
+pattern k=6 043215 first_end=827 first_start=822
+pattern k=6 043251 MISSING
+pattern k=6 043512 MISSING
+pattern k=6 043521 MISSING
+pattern k=6 045123 MISSING
+pattern k=6 045132 MISSING
+pattern k=6 045213 MISSING
+pattern k=6 045231 MISSING
+pattern k=6 045312 MISSING
+pattern k=6 045321 MISSING
+pattern k=6 051234 first_end=3005 first_start=3000
+pattern k=6 051243 MISSING
+pattern k=6 051324 first_end=65 first_start=60
+pattern k=6 051342 MISSING
+pattern k=6 051423 first_end=455 first_start=450
+pattern k=6 051432 first_end=16665 first_start=16660
+pattern k=6 052134 first_end=527 first_start=522
+pattern k=6 052143 MISSING
+pattern k=6 052314 first_end=155 first_start=150
+pattern k=6 052341 MISSING
+pattern k=6 052413 first_end=1925 first_start=1920
+pattern k=6 052431 MISSING
+pattern k=6 053124 first_end=737 first_start=732
+pattern k=6 053142 MISSING
+pattern k=6 053214 first_end=5447 first_start=5442
+pattern k=6 053241 MISSING
+pattern k=6 053412 first_end=59814755 first_start=59814750
+pattern k=6 053421 first_end=185910725 first_start=185910720
+pattern k=6 054123 MISSING
+pattern k=6 054132 MISSING
+pattern k=6 054213 MISSING
+pattern k=6 054231 MISSING
+pattern k=6 054312 MISSING
+pattern k=6 054321 MISSING
+pattern k=6 102345 MISSING
+pattern k=6 102354 MISSING
+pattern k=6 102435 MISSING
+pattern k=6 102453 MISSING
+pattern k=6 102534 MISSING
+pattern k=6 102543 MISSING
+pattern k=6 103245 MISSING
+pattern k=6 103254 MISSING
+pattern k=6 103425 MISSING
+pattern k=6 103452 MISSING
+pattern k=6 103524 MISSING
+pattern k=6 103542 MISSING
+pattern k=6 104235 MISSING
+pattern k=6 104253 MISSING
+pattern k=6 104325 MISSING
+pattern k=6 104352 MISSING
+pattern k=6 104523 MISSING
+pattern k=6 104532 MISSING
+pattern k=6 105234 MISSING
+pattern k=6 105243 MISSING
+pattern k=6 105324 MISSING
+pattern k=6 105342 MISSING
+pattern k=6 105423 MISSING
+pattern k=6 105432 MISSING
+pattern k=6 120345 MISSING
+pattern k=6 120354 MISSING
+pattern k=6 120435 MISSING
+pattern k=6 120453 MISSING
+pattern k=6 120534 MISSING
+pattern k=6 120543 MISSING
+pattern k=6 123045 MISSING
+pattern k=6 123054 MISSING
+pattern k=6 123405 first_end=1489 first_start=1484
+pattern k=6 123450 MISSING
+pattern k=6 123504 first_end=3679 first_start=3674
+pattern k=6 123540 MISSING
+pattern k=6 124035 MISSING
+pattern k=6 124053 first_end=3932 first_start=3927
+pattern k=6 124305 MISSING
+pattern k=6 124350 first_end=37182150 first_start=37182145
+pattern k=6 124503 MISSING
+pattern k=6 124530 MISSING
+pattern k=6 125034 MISSING
+pattern k=6 125043 first_end=39506 first_start=39501
+pattern k=6 125304 MISSING
+pattern k=6 125340 MISSING
+pattern k=6 125403 MISSING
+pattern k=6 125430 MISSING
+pattern k=6 130245 MISSING
+pattern k=6 130254 MISSING
+pattern k=6 130425 MISSING
+pattern k=6 130452 MISSING
+pattern k=6 130524 first_end=669 first_start=664
+pattern k=6 130542 MISSING
+pattern k=6 132045 MISSING
+pattern k=6 132054 MISSING
+pattern k=6 132405 first_end=61 first_start=56
+pattern k=6 132450 MISSING
+pattern k=6 132504 first_end=49 first_start=44
+pattern k=6 132540 MISSING
+pattern k=6 134025 MISSING
+pattern k=6 134052 first_end=3008 first_start=3003
+pattern k=6 134205 MISSING
+pattern k=6 134250 MISSING
+pattern k=6 134502 MISSING
+pattern k=6 134520 MISSING
+pattern k=6 135024 MISSING
+pattern k=6 135042 first_end=15020 first_start=15015
+pattern k=6 135204 MISSING
+pattern k=6 135240 MISSING
+pattern k=6 135402 MISSING
+pattern k=6 135420 MISSING
+pattern k=6 140235 first_end=33631523 first_start=33631518
+pattern k=6 140253 MISSING
+pattern k=6 140325 first_end=773 first_start=768
+pattern k=6 140352 MISSING
+pattern k=6 140523 first_end=33 first_start=28
+pattern k=6 140532 first_end=315 first_start=310
+pattern k=6 142035 MISSING
+pattern k=6 142053 MISSING
+pattern k=6 142305 first_end=457 first_start=452
+pattern k=6 142350 MISSING
+pattern k=6 142503 first_end=385 first_start=380
+pattern k=6 142530 MISSING
+pattern k=6 143025 first_end=150345197 first_start=150345192
+pattern k=6 143052 MISSING
+pattern k=6 143205 first_end=14707331 first_start=14707326
+pattern k=6 143250 MISSING
+pattern k=6 143502 first_end=37182145 first_start=37182140
+pattern k=6 143520 MISSING
+pattern k=6 145023 MISSING
+pattern k=6 145032 MISSING
+pattern k=6 145203 MISSING
+pattern k=6 145230 MISSING
+pattern k=6 145302 MISSING
+pattern k=6 145320 MISSING
+pattern k=6 150234 first_end=76453457 first_start=76453452
+pattern k=6 150243 MISSING
+pattern k=6 150324 first_end=387 first_start=382
+pattern k=6 150342 MISSING
+pattern k=6 150423 first_end=27 first_start=22
+pattern k=6 150432 first_end=945 first_start=940
+pattern k=6 152034 MISSING
+pattern k=6 152043 MISSING
+pattern k=6 152304 first_end=1541 first_start=1536
+pattern k=6 152340 MISSING
+pattern k=6 152403 MISSING
+pattern k=6 152430 MISSING
+pattern k=6 153024 first_end=140645507 first_start=140645502
+pattern k=6 153042 MISSING
+pattern k=6 153204 first_end=81623621 first_start=81623616
+pattern k=6 153240 MISSING
+pattern k=6 153402 MISSING
+pattern k=6 153420 MISSING
+pattern k=6 154023 MISSING
+pattern k=6 154032 MISSING
+pattern k=6 154203 MISSING
+pattern k=6 154230 MISSING
+pattern k=6 154302 MISSING
+pattern k=6 154320 MISSING
+pattern k=6 201345 MISSING
+pattern k=6 201354 MISSING
+pattern k=6 201435 MISSING
+pattern k=6 201453 MISSING
+pattern k=6 201534 MISSING
+pattern k=6 201543 MISSING
+pattern k=6 203145 MISSING
+pattern k=6 203154 MISSING
+pattern k=6 203415 MISSING
+pattern k=6 203451 MISSING
+pattern k=6 203514 first_end=179444269 first_start=179444264
+pattern k=6 203541 MISSING
+pattern k=6 204135 MISSING
+pattern k=6 204153 first_end=59181764 first_start=59181759
+pattern k=6 204315 MISSING
+pattern k=6 204351 MISSING
+pattern k=6 204513 MISSING
+pattern k=6 204531 MISSING
+pattern k=6 205134 MISSING
+pattern k=6 205143 first_end=89652854 first_start=89652849
+pattern k=6 205314 MISSING
+pattern k=6 205341 MISSING
+pattern k=6 205413 MISSING
+pattern k=6 205431 MISSING
+pattern k=6 210345 MISSING
+pattern k=6 210354 MISSING
+pattern k=6 210435 MISSING
+pattern k=6 210453 MISSING
+pattern k=6 210534 MISSING
+pattern k=6 210543 MISSING
+pattern k=6 213045 MISSING
+pattern k=6 213054 MISSING
+pattern k=6 213405 first_end=529 first_start=524
+pattern k=6 213450 MISSING
+pattern k=6 213504 first_end=1369 first_start=1364
+pattern k=6 213540 MISSING
+pattern k=6 214035 MISSING
+pattern k=6 214053 first_end=9014 first_start=9009
+pattern k=6 214305 MISSING
+pattern k=6 214350 first_end=46881840 first_start=46881835
+pattern k=6 214503 MISSING
+pattern k=6 214530 MISSING
+pattern k=6 215034 MISSING
+pattern k=6 215043 first_end=21026 first_start=21021
+pattern k=6 215304 MISSING
+pattern k=6 215340 MISSING
+pattern k=6 215403 MISSING
+pattern k=6 215430 MISSING
+pattern k=6 230145 MISSING
+pattern k=6 230154 MISSING
+pattern k=6 230415 first_end=1543 first_start=1538
+pattern k=6 230451 MISSING
+pattern k=6 230514 first_end=3223 first_start=3218
+pattern k=6 230541 MISSING
+pattern k=6 231045 MISSING
+pattern k=6 231054 MISSING
+pattern k=6 231405 first_end=43 first_start=38
+pattern k=6 231450 MISSING
+pattern k=6 231504 first_end=91 first_start=86
+pattern k=6 231540 MISSING
+pattern k=6 234015 MISSING
+pattern k=6 234051 first_end=110 first_start=105
+pattern k=6 234105 MISSING
+pattern k=6 234150 first_end=10010 first_start=10005
+pattern k=6 234501 MISSING
+pattern k=6 234510 MISSING
+pattern k=6 235014 MISSING
+pattern k=6 235041 first_end=170 first_start=165
+pattern k=6 235104 MISSING
+pattern k=6 235140 first_end=1820 first_start=1815
+pattern k=6 235401 MISSING
+pattern k=6 235410 MISSING
+pattern k=6 240135 MISSING
+pattern k=6 240153 MISSING
+pattern k=6 240315 MISSING
+pattern k=6 240351 MISSING
+pattern k=6 240513 first_end=81 first_start=76
+pattern k=6 240531 first_end=4389 first_start=4384
+pattern k=6 241035 MISSING
+pattern k=6 241053 MISSING
+pattern k=6 241305 first_end=1927 first_start=1922
+pattern k=6 241350 MISSING
+pattern k=6 241503 first_end=771 first_start=766
+pattern k=6 241530 MISSING
+pattern k=6 243015 MISSING
+pattern k=6 243051 MISSING
+pattern k=6 243105 MISSING
+pattern k=6 243150 MISSING
+pattern k=6 243501 MISSING
+pattern k=6 243510 MISSING
+pattern k=6 245013 MISSING
+pattern k=6 245031 MISSING
+pattern k=6 245103 MISSING
+pattern k=6 245130 MISSING
+pattern k=6 245301 MISSING
+pattern k=6 245310 MISSING
+pattern k=6 250134 MISSING
+pattern k=6 250143 MISSING
+pattern k=6 250314 first_end=807 first_start=802
+pattern k=6 250341 MISSING
+pattern k=6 250413 first_end=51 first_start=46
+pattern k=6 250431 first_end=27027 first_start=27022
+pattern k=6 251034 MISSING
+pattern k=6 251043 MISSING
+pattern k=6 251304 MISSING
+pattern k=6 251340 MISSING
+pattern k=6 251403 first_end=1821 first_start=1816
+pattern k=6 251430 first_end=140645505 first_start=140645500
+pattern k=6 253014 MISSING
+pattern k=6 253041 MISSING
+pattern k=6 253104 MISSING
+pattern k=6 253140 MISSING
+pattern k=6 253401 MISSING
+pattern k=6 253410 MISSING
+pattern k=6 254013 MISSING
+pattern k=6 254031 MISSING
+pattern k=6 254103 MISSING
+pattern k=6 254130 MISSING
+pattern k=6 254301 MISSING
+pattern k=6 254310 MISSING
+pattern k=6 301245 MISSING
+pattern k=6 301254 MISSING
+pattern k=6 301425 MISSING
+pattern k=6 301452 MISSING
+pattern k=6 301524 MISSING
+pattern k=6 301542 MISSING
+pattern k=6 302145 MISSING
+pattern k=6 302154 MISSING
+pattern k=6 302415 MISSING
+pattern k=6 302451 MISSING
+pattern k=6 302514 first_end=111546439 first_start=111546434
+pattern k=6 302541 MISSING
+pattern k=6 304125 MISSING
+pattern k=6 304152 first_end=1544 first_start=1539
+pattern k=6 304215 MISSING
+pattern k=6 304251 MISSING
+pattern k=6 304512 MISSING
+pattern k=6 304521 MISSING
+pattern k=6 305124 MISSING
+pattern k=6 305142 first_end=3224 first_start=3219
+pattern k=6 305214 MISSING
+pattern k=6 305241 first_end=670 first_start=665
+pattern k=6 305412 MISSING
+pattern k=6 305421 MISSING
+pattern k=6 310245 MISSING
+pattern k=6 310254 MISSING
+pattern k=6 310425 MISSING
+pattern k=6 310452 MISSING
+pattern k=6 310524 MISSING
+pattern k=6 310542 MISSING
+pattern k=6 312045 MISSING
+pattern k=6 312054 MISSING
+pattern k=6 312405 first_end=739 first_start=734
+pattern k=6 312450 MISSING
+pattern k=6 312504 first_end=1819 first_start=1814
+pattern k=6 312540 MISSING
+pattern k=6 314025 MISSING
+pattern k=6 314052 first_end=32 first_start=27
+pattern k=6 314205 MISSING
+pattern k=6 314250 first_end=810 first_start=805
+pattern k=6 314502 MISSING
+pattern k=6 314520 MISSING
+pattern k=6 315024 MISSING
+pattern k=6 315042 first_end=86 first_start=81
+pattern k=6 315204 MISSING
+pattern k=6 315240 first_end=88660 first_start=88655
+pattern k=6 315402 MISSING
+pattern k=6 315420 MISSING
+pattern k=6 320145 MISSING
+pattern k=6 320154 MISSING
+pattern k=6 320415 first_end=58524469 first_start=58524464
+pattern k=6 320451 MISSING
+pattern k=6 320514 first_end=14707333 first_start=14707328
+pattern k=6 320541 MISSING
+pattern k=6 321045 MISSING
+pattern k=6 321054 MISSING
+pattern k=6 321405 first_end=829 first_start=824
+pattern k=6 321450 MISSING
+pattern k=6 321504 first_end=949 first_start=944
+pattern k=6 321540 MISSING
+pattern k=6 324015 MISSING
+pattern k=6 324051 first_end=80 first_start=75
+pattern k=6 324105 MISSING
+pattern k=6 324150 first_end=600 first_start=595
+pattern k=6 324501 MISSING
+pattern k=6 324510 MISSING
+pattern k=6 325014 MISSING
+pattern k=6 325041 first_end=50 first_start=45
+pattern k=6 325104 MISSING
+pattern k=6 325140 first_end=5390 first_start=5385
+pattern k=6 325401 MISSING
+pattern k=6 325410 MISSING
+pattern k=6 340125 MISSING
+pattern k=6 340152 MISSING
+pattern k=6 340215 MISSING
+pattern k=6 340251 MISSING
+pattern k=6 340512 first_end=3003 first_start=2998
+pattern k=6 340521 first_end=9009 first_start=9004
+pattern k=6 341025 MISSING
+pattern k=6 341052 MISSING
+pattern k=6 341205 first_end=59814757 first_start=59814752
+pattern k=6 341250 MISSING
+pattern k=6 341502 first_end=33631521 first_start=33631516
+pattern k=6 341520 MISSING
+pattern k=6 342015 MISSING
+pattern k=6 342051 MISSING
+pattern k=6 342105 first_end=185910727 first_start=185910722
+pattern k=6 342150 MISSING
+pattern k=6 342501 MISSING
+pattern k=6 342510 MISSING
+pattern k=6 345012 MISSING
+pattern k=6 345021 MISSING
+pattern k=6 345102 MISSING
+pattern k=6 345120 MISSING
+pattern k=6 345201 MISSING
+pattern k=6 345210 MISSING
+pattern k=6 350124 first_end=37182147 first_start=37182142
+pattern k=6 350142 MISSING
+pattern k=6 350214 first_end=46881837 first_start=46881832
+pattern k=6 350241 MISSING
+pattern k=6 350412 first_end=5313 first_start=5308
+pattern k=6 350421 first_end=160797 first_start=160792
+pattern k=6 351024 MISSING
+pattern k=6 351042 MISSING
+pattern k=6 351204 MISSING
+pattern k=6 351240 MISSING
+pattern k=6 351402 first_end=33731061 first_start=33731056
+pattern k=6 351420 MISSING
+pattern k=6 352014 MISSING
+pattern k=6 352041 MISSING
+pattern k=6 352104 MISSING
+pattern k=6 352140 MISSING
+pattern k=6 352401 MISSING
+pattern k=6 352410 MISSING
+pattern k=6 354012 MISSING
+pattern k=6 354021 MISSING
+pattern k=6 354102 MISSING
+pattern k=6 354120 MISSING
+pattern k=6 354201 MISSING
+pattern k=6 354210 MISSING
+pattern k=6 401235 MISSING
+pattern k=6 401253 MISSING
+pattern k=6 401325 MISSING
+pattern k=6 401352 MISSING
+pattern k=6 401523 MISSING
+pattern k=6 401532 MISSING
+pattern k=6 402135 MISSING
+pattern k=6 402153 MISSING
+pattern k=6 402315 MISSING
+pattern k=6 402351 first_end=28625964 first_start=28625959
+pattern k=6 402513 MISSING
+pattern k=6 402531 MISSING
+pattern k=6 403125 MISSING
+pattern k=6 403152 MISSING
+pattern k=6 403215 MISSING
+pattern k=6 403251 first_end=774 first_start=769
+pattern k=6 403512 MISSING
+pattern k=6 403521 MISSING
+pattern k=6 405123 first_end=1486 first_start=1481
+pattern k=6 405132 first_end=22 first_start=17
+pattern k=6 405213 first_end=526 first_start=521
+pattern k=6 405231 first_end=70 first_start=65
+pattern k=6 405312 first_end=736 first_start=731
+pattern k=6 405321 first_end=826 first_start=821
+pattern k=6 410235 MISSING
+pattern k=6 410253 MISSING
+pattern k=6 410325 MISSING
+pattern k=6 410352 MISSING
+pattern k=6 410523 MISSING
+pattern k=6 410532 MISSING
+pattern k=6 412035 MISSING
+pattern k=6 412053 MISSING
+pattern k=6 412305 MISSING
+pattern k=6 412350 first_end=1488 first_start=1483
+pattern k=6 412503 MISSING
+pattern k=6 412530 MISSING
+pattern k=6 413025 MISSING
+pattern k=6 413052 first_end=458 first_start=453
+pattern k=6 413205 MISSING
+pattern k=6 413250 first_end=48 first_start=43
+pattern k=6 413502 MISSING
+pattern k=6 413520 MISSING
+pattern k=6 415023 first_end=33631522 first_start=33631517
+pattern k=6 415032 first_end=386 first_start=381
+pattern k=6 415203 MISSING
+pattern k=6 415230 first_end=910 first_start=905
+pattern k=6 415302 MISSING
+pattern k=6 415320 first_end=14707330 first_start=14707325
+pattern k=6 420135 MISSING
+pattern k=6 420153 MISSING
+pattern k=6 420315 MISSING
+pattern k=6 420351 first_end=179444268 first_start=179444263
+pattern k=6 420513 MISSING
+pattern k=6 420531 MISSING
+pattern k=6 421035 MISSING
+pattern k=6 421053 MISSING
+pattern k=6 421305 MISSING
+pattern k=6 421350 first_end=1368 first_start=1363
+pattern k=6 421503 MISSING
+pattern k=6 421530 MISSING
+pattern k=6 423015 MISSING
+pattern k=6 423051 first_end=2382 first_start=2377
+pattern k=6 423105 MISSING
+pattern k=6 423150 first_end=42 first_start=37
+pattern k=6 423501 MISSING
+pattern k=6 423510 MISSING
+pattern k=6 425013 MISSING
+pattern k=6 425031 first_end=7106 first_start=7101
+pattern k=6 425103 MISSING
+pattern k=6 425130 MISSING
+pattern k=6 425301 MISSING
+pattern k=6 425310 MISSING
+pattern k=6 430125 MISSING
+pattern k=6 430152 MISSING
+pattern k=6 430215 MISSING
+pattern k=6 430251 MISSING
+pattern k=6 430512 MISSING
+pattern k=6 430521 MISSING
+pattern k=6 431025 MISSING
+pattern k=6 431052 MISSING
+pattern k=6 431205 MISSING
+pattern k=6 431250 first_end=1578 first_start=1573
+pattern k=6 431502 MISSING
+pattern k=6 431520 MISSING
+pattern k=6 432015 MISSING
+pattern k=6 432051 first_end=14707332 first_start=14707327
+pattern k=6 432105 MISSING
+pattern k=6 432150 first_end=828 first_start=823
+pattern k=6 432501 MISSING
+pattern k=6 432510 MISSING
+pattern k=6 435012 first_end=37182146 first_start=37182141
+pattern k=6 435021 first_end=46881836 first_start=46881831
+pattern k=6 435102 MISSING
+pattern k=6 435120 MISSING
+pattern k=6 435201 MISSING
+pattern k=6 435210 MISSING
+pattern k=6 450123 MISSING
+pattern k=6 450132 MISSING
+pattern k=6 450213 MISSING
+pattern k=6 450231 MISSING
+pattern k=6 450312 MISSING
+pattern k=6 450321 MISSING
+pattern k=6 451023 MISSING
+pattern k=6 451032 MISSING
+pattern k=6 451203 MISSING
+pattern k=6 451230 MISSING
+pattern k=6 451302 MISSING
+pattern k=6 451320 MISSING
+pattern k=6 452013 MISSING
+pattern k=6 452031 MISSING
+pattern k=6 452103 MISSING
+pattern k=6 452130 MISSING
+pattern k=6 452301 MISSING
+pattern k=6 452310 MISSING
+pattern k=6 453012 MISSING
+pattern k=6 453021 MISSING
+pattern k=6 453102 MISSING
+pattern k=6 453120 MISSING
+pattern k=6 453201 MISSING
+pattern k=6 453210 MISSING
+pattern k=6 501234 MISSING
+pattern k=6 501243 first_end=37182148 first_start=37182143
+pattern k=6 501324 MISSING
+pattern k=6 501342 MISSING
+pattern k=6 501423 MISSING
+pattern k=6 501432 MISSING
+pattern k=6 502134 MISSING
+pattern k=6 502143 first_end=46881838 first_start=46881833
+pattern k=6 502314 MISSING
+pattern k=6 502341 first_end=254544 first_start=254539
+pattern k=6 502413 MISSING
+pattern k=6 502431 MISSING
+pattern k=6 503124 MISSING
+pattern k=6 503142 first_end=808 first_start=803
+pattern k=6 503214 MISSING
+pattern k=6 503241 first_end=598 first_start=593
+pattern k=6 503412 MISSING
+pattern k=6 503421 MISSING
+pattern k=6 504123 first_end=2536 first_start=2531
+pattern k=6 504132 first_end=52 first_start=47
+pattern k=6 504213 first_end=1366 first_start=1361
+pattern k=6 504231 first_end=88 first_start=83
+pattern k=6 504312 first_end=1576 first_start=1571
+pattern k=6 504321 first_end=946 first_start=941
+pattern k=6 510234 MISSING
+pattern k=6 510243 MISSING
+pattern k=6 510324 MISSING
+pattern k=6 510342 MISSING
+pattern k=6 510423 MISSING
+pattern k=6 510432 MISSING
+pattern k=6 512034 MISSING
+pattern k=6 512043 MISSING
+pattern k=6 512304 MISSING
+pattern k=6 512340 first_end=3006 first_start=3001
+pattern k=6 512403 MISSING
+pattern k=6 512430 MISSING
+pattern k=6 513024 MISSING
+pattern k=6 513042 MISSING
+pattern k=6 513204 MISSING
+pattern k=6 513240 first_end=66 first_start=61
+pattern k=6 513402 MISSING
+pattern k=6 513420 MISSING
+pattern k=6 514023 first_end=33731062 first_start=33731057
+pattern k=6 514032 first_end=1822 first_start=1817
+pattern k=6 514203 MISSING
+pattern k=6 514230 first_end=456 first_start=451
+pattern k=6 514302 first_end=140645506 first_start=140645501
+pattern k=6 514320 first_end=50115066 first_start=50115061
+pattern k=6 520134 MISSING
+pattern k=6 520143 MISSING
+pattern k=6 520314 MISSING
+pattern k=6 520341 MISSING
+pattern k=6 520413 MISSING
+pattern k=6 520431 MISSING
+pattern k=6 521034 MISSING
+pattern k=6 521043 MISSING
+pattern k=6 521304 MISSING
+pattern k=6 521340 first_end=528 first_start=523
+pattern k=6 521403 MISSING
+pattern k=6 521430 MISSING
+pattern k=6 523014 MISSING
+pattern k=6 523041 first_end=1542 first_start=1537
+pattern k=6 523104 MISSING
+pattern k=6 523140 first_end=156 first_start=151
+pattern k=6 523401 MISSING
+pattern k=6 523410 MISSING
+pattern k=6 524013 MISSING
+pattern k=6 524031 MISSING
+pattern k=6 524103 MISSING
+pattern k=6 524130 first_end=1926 first_start=1921
+pattern k=6 524301 MISSING
+pattern k=6 524310 MISSING
+pattern k=6 530124 MISSING
+pattern k=6 530142 MISSING
+pattern k=6 530214 MISSING
+pattern k=6 530241 first_end=111546438 first_start=111546433
+pattern k=6 530412 MISSING
+pattern k=6 530421 MISSING
+pattern k=6 531024 MISSING
+pattern k=6 531042 MISSING
+pattern k=6 531204 MISSING
+pattern k=6 531240 first_end=738 first_start=733
+pattern k=6 531402 MISSING
+pattern k=6 531420 MISSING
+pattern k=6 532014 MISSING
+pattern k=6 532041 first_end=58524468 first_start=58524463
+pattern k=6 532104 MISSING
+pattern k=6 532140 first_end=5448 first_start=5443
+pattern k=6 532401 MISSING
+pattern k=6 532410 MISSING
+pattern k=6 534012 MISSING
+pattern k=6 534021 MISSING
+pattern k=6 534102 MISSING
+pattern k=6 534120 first_end=59814756 first_start=59814751
+pattern k=6 534201 MISSING
+pattern k=6 534210 first_end=185910726 first_start=185910721
+pattern k=6 540123 MISSING
+pattern k=6 540132 MISSING
+pattern k=6 540213 MISSING
+pattern k=6 540231 MISSING
+pattern k=6 540312 MISSING
+pattern k=6 540321 MISSING
+pattern k=6 541023 MISSING
+pattern k=6 541032 MISSING
+pattern k=6 541203 MISSING
+pattern k=6 541230 MISSING
+pattern k=6 541302 MISSING
+pattern k=6 541320 MISSING
+pattern k=6 542013 MISSING
+pattern k=6 542031 MISSING
+pattern k=6 542103 MISSING
+pattern k=6 542130 MISSING
+pattern k=6 542301 MISSING
+pattern k=6 542310 MISSING
+pattern k=6 543012 MISSING
+pattern k=6 543021 MISSING
+pattern k=6 543102 MISSING
+pattern k=6 543120 MISSING
+pattern k=6 543201 MISSING
+pattern k=6 543210 MISSING
+k=7 distinct=493/5040 strictwindows=197847797
+pattern k=7 0123456 MISSING
+pattern k=7 0123465 MISSING
+pattern k=7 0123546 MISSING
+pattern k=7 0123564 MISSING
+pattern k=7 0123645 MISSING
+pattern k=7 0123654 MISSING
+pattern k=7 0124356 MISSING
+pattern k=7 0124365 MISSING
+pattern k=7 0124536 MISSING
+pattern k=7 0124563 MISSING
+pattern k=7 0124635 MISSING
+pattern k=7 0124653 MISSING
+pattern k=7 0125346 MISSING
+pattern k=7 0125364 MISSING
+pattern k=7 0125436 MISSING
+pattern k=7 0125463 MISSING
+pattern k=7 0125634 MISSING
+pattern k=7 0125643 MISSING
+pattern k=7 0126345 MISSING
+pattern k=7 0126354 MISSING
+pattern k=7 0126435 MISSING
+pattern k=7 0126453 MISSING
+pattern k=7 0126534 MISSING
+pattern k=7 0126543 MISSING
+pattern k=7 0132456 MISSING
+pattern k=7 0132465 MISSING
+pattern k=7 0132546 MISSING
+pattern k=7 0132564 MISSING
+pattern k=7 0132645 MISSING
+pattern k=7 0132654 MISSING
+pattern k=7 0134256 MISSING
+pattern k=7 0134265 MISSING
+pattern k=7 0134526 MISSING
+pattern k=7 0134562 MISSING
+pattern k=7 0134625 MISSING
+pattern k=7 0134652 MISSING
+pattern k=7 0135246 MISSING
+pattern k=7 0135264 MISSING
+pattern k=7 0135426 MISSING
+pattern k=7 0135462 MISSING
+pattern k=7 0135624 MISSING
+pattern k=7 0135642 MISSING
+pattern k=7 0136245 MISSING
+pattern k=7 0136254 MISSING
+pattern k=7 0136425 MISSING
+pattern k=7 0136452 MISSING
+pattern k=7 0136524 MISSING
+pattern k=7 0136542 MISSING
+pattern k=7 0142356 MISSING
+pattern k=7 0142365 MISSING
+pattern k=7 0142536 MISSING
+pattern k=7 0142563 MISSING
+pattern k=7 0142635 MISSING
+pattern k=7 0142653 MISSING
+pattern k=7 0143256 MISSING
+pattern k=7 0143265 MISSING
+pattern k=7 0143526 MISSING
+pattern k=7 0143562 MISSING
+pattern k=7 0143625 MISSING
+pattern k=7 0143652 MISSING
+pattern k=7 0145236 MISSING
+pattern k=7 0145263 MISSING
+pattern k=7 0145326 MISSING
+pattern k=7 0145362 MISSING
+pattern k=7 0145623 MISSING
+pattern k=7 0145632 MISSING
+pattern k=7 0146235 MISSING
+pattern k=7 0146253 MISSING
+pattern k=7 0146325 MISSING
+pattern k=7 0146352 MISSING
+pattern k=7 0146523 MISSING
+pattern k=7 0146532 MISSING
+pattern k=7 0152346 MISSING
+pattern k=7 0152364 MISSING
+pattern k=7 0152436 MISSING
+pattern k=7 0152463 MISSING
+pattern k=7 0152634 MISSING
+pattern k=7 0152643 MISSING
+pattern k=7 0153246 MISSING
+pattern k=7 0153264 MISSING
+pattern k=7 0153426 MISSING
+pattern k=7 0153462 MISSING
+pattern k=7 0153624 MISSING
+pattern k=7 0153642 MISSING
+pattern k=7 0154236 MISSING
+pattern k=7 0154263 MISSING
+pattern k=7 0154326 MISSING
+pattern k=7 0154362 MISSING
+pattern k=7 0154623 MISSING
+pattern k=7 0154632 MISSING
+pattern k=7 0156234 MISSING
+pattern k=7 0156243 MISSING
+pattern k=7 0156324 MISSING
+pattern k=7 0156342 MISSING
+pattern k=7 0156423 MISSING
+pattern k=7 0156432 MISSING
+pattern k=7 0162345 MISSING
+pattern k=7 0162354 MISSING
+pattern k=7 0162435 MISSING
+pattern k=7 0162453 MISSING
+pattern k=7 0162534 MISSING
+pattern k=7 0162543 MISSING
+pattern k=7 0163245 MISSING
+pattern k=7 0163254 MISSING
+pattern k=7 0163425 MISSING
+pattern k=7 0163452 MISSING
+pattern k=7 0163524 MISSING
+pattern k=7 0163542 MISSING
+pattern k=7 0164235 MISSING
+pattern k=7 0164253 MISSING
+pattern k=7 0164325 MISSING
+pattern k=7 0164352 MISSING
+pattern k=7 0164523 MISSING
+pattern k=7 0164532 MISSING
+pattern k=7 0165234 MISSING
+pattern k=7 0165243 MISSING
+pattern k=7 0165324 MISSING
+pattern k=7 0165342 MISSING
+pattern k=7 0165423 MISSING
+pattern k=7 0165432 MISSING
+pattern k=7 0213456 MISSING
+pattern k=7 0213465 MISSING
+pattern k=7 0213546 MISSING
+pattern k=7 0213564 MISSING
+pattern k=7 0213645 MISSING
+pattern k=7 0213654 MISSING
+pattern k=7 0214356 MISSING
+pattern k=7 0214365 MISSING
+pattern k=7 0214536 MISSING
+pattern k=7 0214563 MISSING
+pattern k=7 0214635 MISSING
+pattern k=7 0214653 MISSING
+pattern k=7 0215346 MISSING
+pattern k=7 0215364 MISSING
+pattern k=7 0215436 MISSING
+pattern k=7 0215463 MISSING
+pattern k=7 0215634 MISSING
+pattern k=7 0215643 MISSING
+pattern k=7 0216345 MISSING
+pattern k=7 0216354 MISSING
+pattern k=7 0216435 MISSING
+pattern k=7 0216453 MISSING
+pattern k=7 0216534 MISSING
+pattern k=7 0216543 MISSING
+pattern k=7 0231456 MISSING
+pattern k=7 0231465 MISSING
+pattern k=7 0231546 MISSING
+pattern k=7 0231564 MISSING
+pattern k=7 0231645 MISSING
+pattern k=7 0231654 MISSING
+pattern k=7 0234156 MISSING
+pattern k=7 0234165 MISSING
+pattern k=7 0234516 MISSING
+pattern k=7 0234561 MISSING
+pattern k=7 0234615 MISSING
+pattern k=7 0234651 MISSING
+pattern k=7 0235146 MISSING
+pattern k=7 0235164 MISSING
+pattern k=7 0235416 MISSING
+pattern k=7 0235461 MISSING
+pattern k=7 0235614 MISSING
+pattern k=7 0235641 MISSING
+pattern k=7 0236145 MISSING
+pattern k=7 0236154 first_end=33631526 first_start=33631520
+pattern k=7 0236415 MISSING
+pattern k=7 0236451 MISSING
+pattern k=7 0236514 MISSING
+pattern k=7 0236541 MISSING
+pattern k=7 0241356 MISSING
+pattern k=7 0241365 MISSING
+pattern k=7 0241536 MISSING
+pattern k=7 0241563 MISSING
+pattern k=7 0241635 MISSING
+pattern k=7 0241653 MISSING
+pattern k=7 0243156 MISSING
+pattern k=7 0243165 MISSING
+pattern k=7 0243516 MISSING
+pattern k=7 0243561 MISSING
+pattern k=7 0243615 MISSING
+pattern k=7 0243651 MISSING
+pattern k=7 0245136 MISSING
+pattern k=7 0245163 MISSING
+pattern k=7 0245316 MISSING
+pattern k=7 0245361 MISSING
+pattern k=7 0245613 MISSING
+pattern k=7 0245631 MISSING
+pattern k=7 0246135 MISSING
+pattern k=7 0246153 first_end=76831046 first_start=76831040
+pattern k=7 0246315 MISSING
+pattern k=7 0246351 MISSING
+pattern k=7 0246513 MISSING
+pattern k=7 0246531 MISSING
+pattern k=7 0251346 MISSING
+pattern k=7 0251364 MISSING
+pattern k=7 0251436 MISSING
+pattern k=7 0251463 MISSING
+pattern k=7 0251634 MISSING
+pattern k=7 0251643 MISSING
+pattern k=7 0253146 MISSING
+pattern k=7 0253164 MISSING
+pattern k=7 0253416 MISSING
+pattern k=7 0253461 MISSING
+pattern k=7 0253614 MISSING
+pattern k=7 0253641 MISSING
+pattern k=7 0254136 MISSING
+pattern k=7 0254163 MISSING
+pattern k=7 0254316 MISSING
+pattern k=7 0254361 MISSING
+pattern k=7 0254613 MISSING
+pattern k=7 0254631 MISSING
+pattern k=7 0256134 MISSING
+pattern k=7 0256143 MISSING
+pattern k=7 0256314 MISSING
+pattern k=7 0256341 MISSING
+pattern k=7 0256413 MISSING
+pattern k=7 0256431 MISSING
+pattern k=7 0261345 MISSING
+pattern k=7 0261354 MISSING
+pattern k=7 0261435 MISSING
+pattern k=7 0261453 MISSING
+pattern k=7 0261534 MISSING
+pattern k=7 0261543 MISSING
+pattern k=7 0263145 MISSING
+pattern k=7 0263154 MISSING
+pattern k=7 0263415 MISSING
+pattern k=7 0263451 MISSING
+pattern k=7 0263514 MISSING
+pattern k=7 0263541 MISSING
+pattern k=7 0264135 MISSING
+pattern k=7 0264153 MISSING
+pattern k=7 0264315 MISSING
+pattern k=7 0264351 MISSING
+pattern k=7 0264513 MISSING
+pattern k=7 0264531 MISSING
+pattern k=7 0265134 MISSING
+pattern k=7 0265143 MISSING
+pattern k=7 0265314 MISSING
+pattern k=7 0265341 MISSING
+pattern k=7 0265413 MISSING
+pattern k=7 0265431 MISSING
+pattern k=7 0312456 MISSING
+pattern k=7 0312465 MISSING
+pattern k=7 0312546 MISSING
+pattern k=7 0312564 MISSING
+pattern k=7 0312645 MISSING
+pattern k=7 0312654 MISSING
+pattern k=7 0314256 MISSING
+pattern k=7 0314265 MISSING
+pattern k=7 0314526 MISSING
+pattern k=7 0314562 MISSING
+pattern k=7 0314625 MISSING
+pattern k=7 0314652 MISSING
+pattern k=7 0315246 MISSING
+pattern k=7 0315264 MISSING
+pattern k=7 0315426 MISSING
+pattern k=7 0315462 MISSING
+pattern k=7 0315624 MISSING
+pattern k=7 0315642 MISSING
+pattern k=7 0316245 MISSING
+pattern k=7 0316254 MISSING
+pattern k=7 0316425 MISSING
+pattern k=7 0316452 MISSING
+pattern k=7 0316524 MISSING
+pattern k=7 0316542 MISSING
+pattern k=7 0321456 MISSING
+pattern k=7 0321465 MISSING
+pattern k=7 0321546 MISSING
+pattern k=7 0321564 MISSING
+pattern k=7 0321645 MISSING
+pattern k=7 0321654 MISSING
+pattern k=7 0324156 MISSING
+pattern k=7 0324165 MISSING
+pattern k=7 0324516 MISSING
+pattern k=7 0324561 MISSING
+pattern k=7 0324615 MISSING
+pattern k=7 0324651 MISSING
+pattern k=7 0325146 MISSING
+pattern k=7 0325164 MISSING
+pattern k=7 0325416 MISSING
+pattern k=7 0325461 MISSING
+pattern k=7 0325614 MISSING
+pattern k=7 0325641 MISSING
+pattern k=7 0326145 MISSING
+pattern k=7 0326154 first_end=47731976 first_start=47731970
+pattern k=7 0326415 MISSING
+pattern k=7 0326451 MISSING
+pattern k=7 0326514 MISSING
+pattern k=7 0326541 MISSING
+pattern k=7 0341256 MISSING
+pattern k=7 0341265 MISSING
+pattern k=7 0341526 MISSING
+pattern k=7 0341562 MISSING
+pattern k=7 0341625 MISSING
+pattern k=7 0341652 MISSING
+pattern k=7 0342156 MISSING
+pattern k=7 0342165 MISSING
+pattern k=7 0342516 MISSING
+pattern k=7 0342561 MISSING
+pattern k=7 0342615 MISSING
+pattern k=7 0342651 MISSING
+pattern k=7 0345126 MISSING
+pattern k=7 0345162 first_end=1565570 first_start=1565564
+pattern k=7 0345216 MISSING
+pattern k=7 0345261 MISSING
+pattern k=7 0345612 MISSING
+pattern k=7 0345621 MISSING
+pattern k=7 0346125 MISSING
+pattern k=7 0346152 first_end=254546 first_start=254540
+pattern k=7 0346215 MISSING
+pattern k=7 0346251 MISSING
+pattern k=7 0346512 MISSING
+pattern k=7 0346521 MISSING
+pattern k=7 0351246 MISSING
+pattern k=7 0351264 MISSING
+pattern k=7 0351426 MISSING
+pattern k=7 0351462 MISSING
+pattern k=7 0351624 MISSING
+pattern k=7 0351642 MISSING
+pattern k=7 0352146 MISSING
+pattern k=7 0352164 MISSING
+pattern k=7 0352416 MISSING
+pattern k=7 0352461 MISSING
+pattern k=7 0352614 MISSING
+pattern k=7 0352641 MISSING
+pattern k=7 0354126 MISSING
+pattern k=7 0354162 MISSING
+pattern k=7 0354216 MISSING
+pattern k=7 0354261 MISSING
+pattern k=7 0354612 MISSING
+pattern k=7 0354621 MISSING
+pattern k=7 0356124 MISSING
+pattern k=7 0356142 MISSING
+pattern k=7 0356214 MISSING
+pattern k=7 0356241 MISSING
+pattern k=7 0356412 MISSING
+pattern k=7 0356421 MISSING
+pattern k=7 0361245 MISSING
+pattern k=7 0361254 MISSING
+pattern k=7 0361425 MISSING
+pattern k=7 0361452 MISSING
+pattern k=7 0361524 first_end=111546441 first_start=111546435
+pattern k=7 0361542 MISSING
+pattern k=7 0362145 MISSING
+pattern k=7 0362154 MISSING
+pattern k=7 0362415 MISSING
+pattern k=7 0362451 MISSING
+pattern k=7 0362514 MISSING
+pattern k=7 0362541 MISSING
+pattern k=7 0364125 MISSING
+pattern k=7 0364152 MISSING
+pattern k=7 0364215 MISSING
+pattern k=7 0364251 MISSING
+pattern k=7 0364512 MISSING
+pattern k=7 0364521 MISSING
+pattern k=7 0365124 MISSING
+pattern k=7 0365142 MISSING
+pattern k=7 0365214 MISSING
+pattern k=7 0365241 MISSING
+pattern k=7 0365412 MISSING
+pattern k=7 0365421 MISSING
+pattern k=7 0412356 MISSING
+pattern k=7 0412365 MISSING
+pattern k=7 0412536 MISSING
+pattern k=7 0412563 MISSING
+pattern k=7 0412635 MISSING
+pattern k=7 0412653 MISSING
+pattern k=7 0413256 MISSING
+pattern k=7 0413265 MISSING
+pattern k=7 0413526 MISSING
+pattern k=7 0413562 MISSING
+pattern k=7 0413625 MISSING
+pattern k=7 0413652 MISSING
+pattern k=7 0415236 MISSING
+pattern k=7 0415263 MISSING
+pattern k=7 0415326 MISSING
+pattern k=7 0415362 MISSING
+pattern k=7 0415623 MISSING
+pattern k=7 0415632 MISSING
+pattern k=7 0416235 MISSING
+pattern k=7 0416253 MISSING
+pattern k=7 0416325 MISSING
+pattern k=7 0416352 MISSING
+pattern k=7 0416523 MISSING
+pattern k=7 0416532 MISSING
+pattern k=7 0421356 MISSING
+pattern k=7 0421365 MISSING
+pattern k=7 0421536 MISSING
+pattern k=7 0421563 MISSING
+pattern k=7 0421635 MISSING
+pattern k=7 0421653 MISSING
+pattern k=7 0423156 MISSING
+pattern k=7 0423165 MISSING
+pattern k=7 0423516 MISSING
+pattern k=7 0423561 MISSING
+pattern k=7 0423615 MISSING
+pattern k=7 0423651 MISSING
+pattern k=7 0425136 MISSING
+pattern k=7 0425163 first_end=1103108 first_start=1103102
+pattern k=7 0425316 MISSING
+pattern k=7 0425361 first_end=551556 first_start=551550
+pattern k=7 0425613 MISSING
+pattern k=7 0425631 MISSING
+pattern k=7 0426135 MISSING
+pattern k=7 0426153 first_end=1616 first_start=1610
+pattern k=7 0426315 MISSING
+pattern k=7 0426351 MISSING
+pattern k=7 0426513 MISSING
+pattern k=7 0426531 MISSING
+pattern k=7 0431256 MISSING
+pattern k=7 0431265 MISSING
+pattern k=7 0431526 MISSING
+pattern k=7 0431562 MISSING
+pattern k=7 0431625 MISSING
+pattern k=7 0431652 MISSING
+pattern k=7 0432156 MISSING
+pattern k=7 0432165 MISSING
+pattern k=7 0432516 MISSING
+pattern k=7 0432561 MISSING
+pattern k=7 0432615 MISSING
+pattern k=7 0432651 MISSING
+pattern k=7 0435126 MISSING
+pattern k=7 0435162 first_end=1463468 first_start=1463462
+pattern k=7 0435216 MISSING
+pattern k=7 0435261 first_end=527532 first_start=527526
+pattern k=7 0435612 MISSING
+pattern k=7 0435621 MISSING
+pattern k=7 0436125 MISSING
+pattern k=7 0436152 first_end=1196 first_start=1190
+pattern k=7 0436215 MISSING
+pattern k=7 0436251 MISSING
+pattern k=7 0436512 MISSING
+pattern k=7 0436521 MISSING
+pattern k=7 0451236 MISSING
+pattern k=7 0451263 MISSING
+pattern k=7 0451326 MISSING
+pattern k=7 0451362 MISSING
+pattern k=7 0451623 MISSING
+pattern k=7 0451632 MISSING
+pattern k=7 0452136 MISSING
+pattern k=7 0452163 MISSING
+pattern k=7 0452316 MISSING
+pattern k=7 0452361 MISSING
+pattern k=7 0452613 MISSING
+pattern k=7 0452631 MISSING
+pattern k=7 0453126 MISSING
+pattern k=7 0453162 MISSING
+pattern k=7 0453216 MISSING
+pattern k=7 0453261 MISSING
+pattern k=7 0453612 MISSING
+pattern k=7 0453621 MISSING
+pattern k=7 0456123 MISSING
+pattern k=7 0456132 MISSING
+pattern k=7 0456213 MISSING
+pattern k=7 0456231 MISSING
+pattern k=7 0456312 MISSING
+pattern k=7 0456321 MISSING
+pattern k=7 0461235 MISSING
+pattern k=7 0461253 MISSING
+pattern k=7 0461325 MISSING
+pattern k=7 0461352 MISSING
+pattern k=7 0461523 MISSING
+pattern k=7 0461532 MISSING
+pattern k=7 0462135 MISSING
+pattern k=7 0462153 MISSING
+pattern k=7 0462315 MISSING
+pattern k=7 0462351 MISSING
+pattern k=7 0462513 MISSING
+pattern k=7 0462531 MISSING
+pattern k=7 0463125 MISSING
+pattern k=7 0463152 MISSING
+pattern k=7 0463215 MISSING
+pattern k=7 0463251 MISSING
+pattern k=7 0463512 MISSING
+pattern k=7 0463521 MISSING
+pattern k=7 0465123 MISSING
+pattern k=7 0465132 MISSING
+pattern k=7 0465213 MISSING
+pattern k=7 0465231 MISSING
+pattern k=7 0465312 MISSING
+pattern k=7 0465321 MISSING
+pattern k=7 0512346 MISSING
+pattern k=7 0512364 MISSING
+pattern k=7 0512436 MISSING
+pattern k=7 0512463 MISSING
+pattern k=7 0512634 MISSING
+pattern k=7 0512643 MISSING
+pattern k=7 0513246 MISSING
+pattern k=7 0513264 MISSING
+pattern k=7 0513426 MISSING
+pattern k=7 0513462 first_end=28625964 first_start=28625958
+pattern k=7 0513624 MISSING
+pattern k=7 0513642 MISSING
+pattern k=7 0514236 MISSING
+pattern k=7 0514263 MISSING
+pattern k=7 0514326 MISSING
+pattern k=7 0514362 first_end=1194 first_start=1188
+pattern k=7 0514623 MISSING
+pattern k=7 0514632 MISSING
+pattern k=7 0516234 first_end=20236 first_start=20230
+pattern k=7 0516243 first_end=1546 first_start=1540
+pattern k=7 0516324 first_end=52786 first_start=52780
+pattern k=7 0516342 first_end=6376 first_start=6370
+pattern k=7 0516423 first_end=65176 first_start=65170
+pattern k=7 0516432 first_end=37246 first_start=37240
+pattern k=7 0521346 MISSING
+pattern k=7 0521364 MISSING
+pattern k=7 0521436 MISSING
+pattern k=7 0521463 MISSING
+pattern k=7 0521634 MISSING
+pattern k=7 0521643 MISSING
+pattern k=7 0523146 MISSING
+pattern k=7 0523164 MISSING
+pattern k=7 0523416 MISSING
+pattern k=7 0523461 first_end=1488 first_start=1482
+pattern k=7 0523614 MISSING
+pattern k=7 0523641 MISSING
+pattern k=7 0524136 MISSING
+pattern k=7 0524163 MISSING
+pattern k=7 0524316 MISSING
+pattern k=7 0524361 first_end=48 first_start=42
+pattern k=7 0524613 MISSING
+pattern k=7 0524631 MISSING
+pattern k=7 0526134 MISSING
+pattern k=7 0526143 first_end=151586 first_start=151580
+pattern k=7 0526314 MISSING
+pattern k=7 0526341 MISSING
+pattern k=7 0526413 MISSING
+pattern k=7 0526431 MISSING
+pattern k=7 0531246 MISSING
+pattern k=7 0531264 MISSING
+pattern k=7 0531426 MISSING
+pattern k=7 0531462 first_end=179444268 first_start=179444262
+pattern k=7 0531624 MISSING
+pattern k=7 0531642 MISSING
+pattern k=7 0532146 MISSING
+pattern k=7 0532164 MISSING
+pattern k=7 0532416 MISSING
+pattern k=7 0532461 first_end=4308 first_start=4302
+pattern k=7 0532614 MISSING
+pattern k=7 0532641 MISSING
+pattern k=7 0534126 MISSING
+pattern k=7 0534162 first_end=2382 first_start=2376
+pattern k=7 0534216 MISSING
+pattern k=7 0534261 first_end=132 first_start=126
+pattern k=7 0534612 MISSING
+pattern k=7 0534621 MISSING
+pattern k=7 0536124 MISSING
+pattern k=7 0536142 first_end=840566 first_start=840560
+pattern k=7 0536214 MISSING
+pattern k=7 0536241 MISSING
+pattern k=7 0536412 MISSING
+pattern k=7 0536421 MISSING
+pattern k=7 0541236 MISSING
+pattern k=7 0541263 MISSING
+pattern k=7 0541326 MISSING
+pattern k=7 0541362 MISSING
+pattern k=7 0541623 MISSING
+pattern k=7 0541632 MISSING
+pattern k=7 0542136 MISSING
+pattern k=7 0542163 MISSING
+pattern k=7 0542316 MISSING
+pattern k=7 0542361 first_end=1578 first_start=1572
+pattern k=7 0542613 MISSING
+pattern k=7 0542631 MISSING
+pattern k=7 0543126 MISSING
+pattern k=7 0543162 first_end=43866462 first_start=43866456
+pattern k=7 0543216 MISSING
+pattern k=7 0543261 first_end=3138 first_start=3132
+pattern k=7 0543612 MISSING
+pattern k=7 0543621 MISSING
+pattern k=7 0546123 MISSING
+pattern k=7 0546132 MISSING
+pattern k=7 0546213 MISSING
+pattern k=7 0546231 MISSING
+pattern k=7 0546312 MISSING
+pattern k=7 0546321 MISSING
+pattern k=7 0561234 MISSING
+pattern k=7 0561243 MISSING
+pattern k=7 0561324 MISSING
+pattern k=7 0561342 MISSING
+pattern k=7 0561423 MISSING
+pattern k=7 0561432 MISSING
+pattern k=7 0562134 MISSING
+pattern k=7 0562143 MISSING
+pattern k=7 0562314 MISSING
+pattern k=7 0562341 MISSING
+pattern k=7 0562413 MISSING
+pattern k=7 0562431 MISSING
+pattern k=7 0563124 MISSING
+pattern k=7 0563142 MISSING
+pattern k=7 0563214 MISSING
+pattern k=7 0563241 MISSING
+pattern k=7 0563412 MISSING
+pattern k=7 0563421 MISSING
+pattern k=7 0564123 MISSING
+pattern k=7 0564132 MISSING
+pattern k=7 0564213 MISSING
+pattern k=7 0564231 MISSING
+pattern k=7 0564312 MISSING
+pattern k=7 0564321 MISSING
+pattern k=7 0612345 MISSING
+pattern k=7 0612354 MISSING
+pattern k=7 0612435 MISSING
+pattern k=7 0612453 MISSING
+pattern k=7 0612534 MISSING
+pattern k=7 0612543 MISSING
+pattern k=7 0613245 MISSING
+pattern k=7 0613254 MISSING
+pattern k=7 0613425 MISSING
+pattern k=7 0613452 first_end=254544 first_start=254538
+pattern k=7 0613524 MISSING
+pattern k=7 0613542 MISSING
+pattern k=7 0614235 MISSING
+pattern k=7 0614253 MISSING
+pattern k=7 0614325 MISSING
+pattern k=7 0614352 first_end=4764 first_start=4758
+pattern k=7 0614523 MISSING
+pattern k=7 0614532 MISSING
+pattern k=7 0615234 first_end=88276 first_start=88270
+pattern k=7 0615243 first_end=3226 first_start=3220
+pattern k=7 0615324 first_end=41476 first_start=41470
+pattern k=7 0615342 first_end=4066 first_start=4060
+pattern k=7 0615423 first_end=28216 first_start=28210
+pattern k=7 0615432 first_end=16666 first_start=16660
+pattern k=7 0621345 MISSING
+pattern k=7 0621354 MISSING
+pattern k=7 0621435 MISSING
+pattern k=7 0621453 MISSING
+pattern k=7 0621534 MISSING
+pattern k=7 0621543 MISSING
+pattern k=7 0623145 MISSING
+pattern k=7 0623154 MISSING
+pattern k=7 0623415 MISSING
+pattern k=7 0623451 first_end=3006 first_start=3000
+pattern k=7 0623514 MISSING
+pattern k=7 0623541 MISSING
+pattern k=7 0624135 MISSING
+pattern k=7 0624153 MISSING
+pattern k=7 0624315 MISSING
+pattern k=7 0624351 first_end=66 first_start=60
+pattern k=7 0624513 MISSING
+pattern k=7 0624531 MISSING
+pattern k=7 0625134 MISSING
+pattern k=7 0625143 MISSING
+pattern k=7 0625314 MISSING
+pattern k=7 0625341 first_end=456 first_start=450
+pattern k=7 0625413 MISSING
+pattern k=7 0625431 first_end=50115066 first_start=50115060
+pattern k=7 0631245 MISSING
+pattern k=7 0631254 MISSING
+pattern k=7 0631425 MISSING
+pattern k=7 0631452 MISSING
+pattern k=7 0631524 MISSING
+pattern k=7 0631542 MISSING
+pattern k=7 0632145 MISSING
+pattern k=7 0632154 MISSING
+pattern k=7 0632415 MISSING
+pattern k=7 0632451 first_end=3048 first_start=3042
+pattern k=7 0632514 MISSING
+pattern k=7 0632541 MISSING
+pattern k=7 0634125 MISSING
+pattern k=7 0634152 first_end=4062 first_start=4056
+pattern k=7 0634215 MISSING
+pattern k=7 0634251 first_end=156 first_start=150
+pattern k=7 0634512 MISSING
+pattern k=7 0634521 MISSING
+pattern k=7 0635124 MISSING
+pattern k=7 0635142 MISSING
+pattern k=7 0635214 MISSING
+pattern k=7 0635241 first_end=1926 first_start=1920
+pattern k=7 0635412 MISSING
+pattern k=7 0635421 MISSING
+pattern k=7 0641235 MISSING
+pattern k=7 0641253 MISSING
+pattern k=7 0641325 MISSING
+pattern k=7 0641352 first_end=111546438 first_start=111546432
+pattern k=7 0641523 MISSING
+pattern k=7 0641532 MISSING
+pattern k=7 0642135 MISSING
+pattern k=7 0642153 MISSING
+pattern k=7 0642315 MISSING
+pattern k=7 0642351 first_end=2148 first_start=2142
+pattern k=7 0642513 MISSING
+pattern k=7 0642531 MISSING
+pattern k=7 0643125 MISSING
+pattern k=7 0643152 first_end=58524468 first_start=58524462
+pattern k=7 0643215 MISSING
+pattern k=7 0643251 first_end=12048 first_start=12042
+pattern k=7 0643512 MISSING
+pattern k=7 0643521 MISSING
+pattern k=7 0645123 MISSING
+pattern k=7 0645132 MISSING
+pattern k=7 0645213 MISSING
+pattern k=7 0645231 first_end=59814756 first_start=59814750
+pattern k=7 0645312 MISSING
+pattern k=7 0645321 first_end=185910726 first_start=185910720
+pattern k=7 0651234 MISSING
+pattern k=7 0651243 MISSING
+pattern k=7 0651324 MISSING
+pattern k=7 0651342 MISSING
+pattern k=7 0651423 MISSING
+pattern k=7 0651432 MISSING
+pattern k=7 0652134 MISSING
+pattern k=7 0652143 MISSING
+pattern k=7 0652314 MISSING
+pattern k=7 0652341 MISSING
+pattern k=7 0652413 MISSING
+pattern k=7 0652431 MISSING
+pattern k=7 0653124 MISSING
+pattern k=7 0653142 MISSING
+pattern k=7 0653214 MISSING
+pattern k=7 0653241 MISSING
+pattern k=7 0653412 MISSING
+pattern k=7 0653421 MISSING
+pattern k=7 0654123 MISSING
+pattern k=7 0654132 MISSING
+pattern k=7 0654213 MISSING
+pattern k=7 0654231 MISSING
+pattern k=7 0654312 MISSING
+pattern k=7 0654321 MISSING
+pattern k=7 1023456 MISSING
+pattern k=7 1023465 MISSING
+pattern k=7 1023546 MISSING
+pattern k=7 1023564 MISSING
+pattern k=7 1023645 MISSING
+pattern k=7 1023654 MISSING
+pattern k=7 1024356 MISSING
+pattern k=7 1024365 MISSING
+pattern k=7 1024536 MISSING
+pattern k=7 1024563 MISSING
+pattern k=7 1024635 MISSING
+pattern k=7 1024653 MISSING
+pattern k=7 1025346 MISSING
+pattern k=7 1025364 MISSING
+pattern k=7 1025436 MISSING
+pattern k=7 1025463 MISSING
+pattern k=7 1025634 MISSING
+pattern k=7 1025643 MISSING
+pattern k=7 1026345 MISSING
+pattern k=7 1026354 MISSING
+pattern k=7 1026435 MISSING
+pattern k=7 1026453 MISSING
+pattern k=7 1026534 MISSING
+pattern k=7 1026543 MISSING
+pattern k=7 1032456 MISSING
+pattern k=7 1032465 MISSING
+pattern k=7 1032546 MISSING
+pattern k=7 1032564 MISSING
+pattern k=7 1032645 MISSING
+pattern k=7 1032654 MISSING
+pattern k=7 1034256 MISSING
+pattern k=7 1034265 MISSING
+pattern k=7 1034526 MISSING
+pattern k=7 1034562 MISSING
+pattern k=7 1034625 MISSING
+pattern k=7 1034652 MISSING
+pattern k=7 1035246 MISSING
+pattern k=7 1035264 MISSING
+pattern k=7 1035426 MISSING
+pattern k=7 1035462 MISSING
+pattern k=7 1035624 MISSING
+pattern k=7 1035642 MISSING
+pattern k=7 1036245 MISSING
+pattern k=7 1036254 MISSING
+pattern k=7 1036425 MISSING
+pattern k=7 1036452 MISSING
+pattern k=7 1036524 MISSING
+pattern k=7 1036542 MISSING
+pattern k=7 1042356 MISSING
+pattern k=7 1042365 MISSING
+pattern k=7 1042536 MISSING
+pattern k=7 1042563 MISSING
+pattern k=7 1042635 MISSING
+pattern k=7 1042653 MISSING
+pattern k=7 1043256 MISSING
+pattern k=7 1043265 MISSING
+pattern k=7 1043526 MISSING
+pattern k=7 1043562 MISSING
+pattern k=7 1043625 MISSING
+pattern k=7 1043652 MISSING
+pattern k=7 1045236 MISSING
+pattern k=7 1045263 MISSING
+pattern k=7 1045326 MISSING
+pattern k=7 1045362 MISSING
+pattern k=7 1045623 MISSING
+pattern k=7 1045632 MISSING
+pattern k=7 1046235 MISSING
+pattern k=7 1046253 MISSING
+pattern k=7 1046325 MISSING
+pattern k=7 1046352 MISSING
+pattern k=7 1046523 MISSING
+pattern k=7 1046532 MISSING
+pattern k=7 1052346 MISSING
+pattern k=7 1052364 MISSING
+pattern k=7 1052436 MISSING
+pattern k=7 1052463 MISSING
+pattern k=7 1052634 MISSING
+pattern k=7 1052643 MISSING
+pattern k=7 1053246 MISSING
+pattern k=7 1053264 MISSING
+pattern k=7 1053426 MISSING
+pattern k=7 1053462 MISSING
+pattern k=7 1053624 MISSING
+pattern k=7 1053642 MISSING
+pattern k=7 1054236 MISSING
+pattern k=7 1054263 MISSING
+pattern k=7 1054326 MISSING
+pattern k=7 1054362 MISSING
+pattern k=7 1054623 MISSING
+pattern k=7 1054632 MISSING
+pattern k=7 1056234 MISSING
+pattern k=7 1056243 MISSING
+pattern k=7 1056324 MISSING
+pattern k=7 1056342 MISSING
+pattern k=7 1056423 MISSING
+pattern k=7 1056432 MISSING
+pattern k=7 1062345 MISSING
+pattern k=7 1062354 MISSING
+pattern k=7 1062435 MISSING
+pattern k=7 1062453 MISSING
+pattern k=7 1062534 MISSING
+pattern k=7 1062543 MISSING
+pattern k=7 1063245 MISSING
+pattern k=7 1063254 MISSING
+pattern k=7 1063425 MISSING
+pattern k=7 1063452 MISSING
+pattern k=7 1063524 MISSING
+pattern k=7 1063542 MISSING
+pattern k=7 1064235 MISSING
+pattern k=7 1064253 MISSING
+pattern k=7 1064325 MISSING
+pattern k=7 1064352 MISSING
+pattern k=7 1064523 MISSING
+pattern k=7 1064532 MISSING
+pattern k=7 1065234 MISSING
+pattern k=7 1065243 MISSING
+pattern k=7 1065324 MISSING
+pattern k=7 1065342 MISSING
+pattern k=7 1065423 MISSING
+pattern k=7 1065432 MISSING
+pattern k=7 1203456 MISSING
+pattern k=7 1203465 MISSING
+pattern k=7 1203546 MISSING
+pattern k=7 1203564 MISSING
+pattern k=7 1203645 MISSING
+pattern k=7 1203654 MISSING
+pattern k=7 1204356 MISSING
+pattern k=7 1204365 MISSING
+pattern k=7 1204536 MISSING
+pattern k=7 1204563 MISSING
+pattern k=7 1204635 MISSING
+pattern k=7 1204653 MISSING
+pattern k=7 1205346 MISSING
+pattern k=7 1205364 MISSING
+pattern k=7 1205436 MISSING
+pattern k=7 1205463 MISSING
+pattern k=7 1205634 MISSING
+pattern k=7 1205643 MISSING
+pattern k=7 1206345 MISSING
+pattern k=7 1206354 MISSING
+pattern k=7 1206435 MISSING
+pattern k=7 1206453 MISSING
+pattern k=7 1206534 MISSING
+pattern k=7 1206543 MISSING
+pattern k=7 1230456 MISSING
+pattern k=7 1230465 MISSING
+pattern k=7 1230546 MISSING
+pattern k=7 1230564 MISSING
+pattern k=7 1230645 MISSING
+pattern k=7 1230654 MISSING
+pattern k=7 1234056 MISSING
+pattern k=7 1234065 MISSING
+pattern k=7 1234506 MISSING
+pattern k=7 1234560 MISSING
+pattern k=7 1234605 MISSING
+pattern k=7 1234650 MISSING
+pattern k=7 1235046 MISSING
+pattern k=7 1235064 first_end=3932 first_start=3926
+pattern k=7 1235406 MISSING
+pattern k=7 1235460 first_end=37182150 first_start=37182144
+pattern k=7 1235604 MISSING
+pattern k=7 1235640 MISSING
+pattern k=7 1236045 MISSING
+pattern k=7 1236054 first_end=39506 first_start=39500
+pattern k=7 1236405 MISSING
+pattern k=7 1236450 MISSING
+pattern k=7 1236504 MISSING
+pattern k=7 1236540 MISSING
+pattern k=7 1240356 MISSING
+pattern k=7 1240365 MISSING
+pattern k=7 1240536 MISSING
+pattern k=7 1240563 MISSING
+pattern k=7 1240635 first_end=14985249 first_start=14985243
+pattern k=7 1240653 MISSING
+pattern k=7 1243056 MISSING
+pattern k=7 1243065 MISSING
+pattern k=7 1243506 MISSING
+pattern k=7 1243560 MISSING
+pattern k=7 1243605 first_end=37182151 first_start=37182145
+pattern k=7 1243650 MISSING
+pattern k=7 1245036 MISSING
+pattern k=7 1245063 first_end=3008 first_start=3002
+pattern k=7 1245306 MISSING
+pattern k=7 1245360 MISSING
+pattern k=7 1245603 MISSING
+pattern k=7 1245630 MISSING
+pattern k=7 1246035 MISSING
+pattern k=7 1246053 first_end=51056 first_start=51050
+pattern k=7 1246305 MISSING
+pattern k=7 1246350 MISSING
+pattern k=7 1246503 MISSING
+pattern k=7 1246530 MISSING
+pattern k=7 1250346 MISSING
+pattern k=7 1250364 MISSING
+pattern k=7 1250436 MISSING
+pattern k=7 1250463 MISSING
+pattern k=7 1250634 first_end=3933 first_start=3927
+pattern k=7 1250643 MISSING
+pattern k=7 1253046 MISSING
+pattern k=7 1253064 MISSING
+pattern k=7 1253406 MISSING
+pattern k=7 1253460 MISSING
+pattern k=7 1253604 MISSING
+pattern k=7 1253640 MISSING
+pattern k=7 1254036 MISSING
+pattern k=7 1254063 MISSING
+pattern k=7 1254306 MISSING
+pattern k=7 1254360 MISSING
+pattern k=7 1254603 MISSING
+pattern k=7 1254630 MISSING
+pattern k=7 1256034 MISSING
+pattern k=7 1256043 MISSING
+pattern k=7 1256304 MISSING
+pattern k=7 1256340 MISSING
+pattern k=7 1256403 MISSING
+pattern k=7 1256430 MISSING
+pattern k=7 1260345 MISSING
+pattern k=7 1260354 MISSING
+pattern k=7 1260435 first_end=73378857 first_start=73378851
+pattern k=7 1260453 MISSING
+pattern k=7 1260534 first_end=39507 first_start=39501
+pattern k=7 1260543 MISSING
+pattern k=7 1263045 MISSING
+pattern k=7 1263054 MISSING
+pattern k=7 1263405 MISSING
+pattern k=7 1263450 MISSING
+pattern k=7 1263504 MISSING
+pattern k=7 1263540 MISSING
+pattern k=7 1264035 MISSING
+pattern k=7 1264053 MISSING
+pattern k=7 1264305 MISSING
+pattern k=7 1264350 MISSING
+pattern k=7 1264503 MISSING
+pattern k=7 1264530 MISSING
+pattern k=7 1265034 MISSING
+pattern k=7 1265043 MISSING
+pattern k=7 1265304 MISSING
+pattern k=7 1265340 MISSING
+pattern k=7 1265403 MISSING
+pattern k=7 1265430 MISSING
+pattern k=7 1302456 MISSING
+pattern k=7 1302465 MISSING
+pattern k=7 1302546 MISSING
+pattern k=7 1302564 MISSING
+pattern k=7 1302645 MISSING
+pattern k=7 1302654 MISSING
+pattern k=7 1304256 MISSING
+pattern k=7 1304265 MISSING
+pattern k=7 1304526 MISSING
+pattern k=7 1304562 MISSING
+pattern k=7 1304625 MISSING
+pattern k=7 1304652 MISSING
+pattern k=7 1305246 MISSING
+pattern k=7 1305264 MISSING
+pattern k=7 1305426 MISSING
+pattern k=7 1305462 MISSING
+pattern k=7 1305624 MISSING
+pattern k=7 1305642 MISSING
+pattern k=7 1306245 MISSING
+pattern k=7 1306254 MISSING
+pattern k=7 1306425 MISSING
+pattern k=7 1306452 MISSING
+pattern k=7 1306524 MISSING
+pattern k=7 1306542 MISSING
+pattern k=7 1320456 MISSING
+pattern k=7 1320465 MISSING
+pattern k=7 1320546 MISSING
+pattern k=7 1320564 MISSING
+pattern k=7 1320645 MISSING
+pattern k=7 1320654 MISSING
+pattern k=7 1324056 MISSING
+pattern k=7 1324065 MISSING
+pattern k=7 1324506 MISSING
+pattern k=7 1324560 MISSING
+pattern k=7 1324605 MISSING
+pattern k=7 1324650 MISSING
+pattern k=7 1325046 MISSING
+pattern k=7 1325064 first_end=250178 first_start=250172
+pattern k=7 1325406 MISSING
+pattern k=7 1325460 first_end=46881840 first_start=46881834
+pattern k=7 1325604 MISSING
+pattern k=7 1325640 MISSING
+pattern k=7 1326045 MISSING
+pattern k=7 1326054 first_end=21026 first_start=21020
+pattern k=7 1326405 MISSING
+pattern k=7 1326450 MISSING
+pattern k=7 1326504 MISSING
+pattern k=7 1326540 MISSING
+pattern k=7 1340256 MISSING
+pattern k=7 1340265 MISSING
+pattern k=7 1340526 MISSING
+pattern k=7 1340562 MISSING
+pattern k=7 1340625 first_end=67759269 first_start=67759263
+pattern k=7 1340652 MISSING
+pattern k=7 1342056 MISSING
+pattern k=7 1342065 MISSING
+pattern k=7 1342506 MISSING
+pattern k=7 1342560 MISSING
+pattern k=7 1342605 MISSING
+pattern k=7 1342650 MISSING
+pattern k=7 1345026 MISSING
+pattern k=7 1345062 first_end=13172 first_start=13166
+pattern k=7 1345206 MISSING
+pattern k=7 1345260 MISSING
+pattern k=7 1345602 MISSING
+pattern k=7 1345620 MISSING
+pattern k=7 1346025 MISSING
+pattern k=7 1346052 first_end=19970 first_start=19964
+pattern k=7 1346205 MISSING
+pattern k=7 1346250 MISSING
+pattern k=7 1346502 MISSING
+pattern k=7 1346520 MISSING
+pattern k=7 1350246 MISSING
+pattern k=7 1350264 MISSING
+pattern k=7 1350426 MISSING
+pattern k=7 1350462 MISSING
+pattern k=7 1350624 first_end=3009 first_start=3003
+pattern k=7 1350642 MISSING
+pattern k=7 1352046 MISSING
+pattern k=7 1352064 MISSING
+pattern k=7 1352406 MISSING
+pattern k=7 1352460 MISSING
+pattern k=7 1352604 MISSING
+pattern k=7 1352640 MISSING
+pattern k=7 1354026 MISSING
+pattern k=7 1354062 MISSING
+pattern k=7 1354206 MISSING
+pattern k=7 1354260 MISSING
+pattern k=7 1354602 MISSING
+pattern k=7 1354620 MISSING
+pattern k=7 1356024 MISSING
+pattern k=7 1356042 MISSING
+pattern k=7 1356204 MISSING
+pattern k=7 1356240 MISSING
+pattern k=7 1356402 MISSING
+pattern k=7 1356420 MISSING
+pattern k=7 1360245 MISSING
+pattern k=7 1360254 MISSING
+pattern k=7 1360425 MISSING
+pattern k=7 1360452 MISSING
+pattern k=7 1360524 first_end=15021 first_start=15015
+pattern k=7 1360542 MISSING
+pattern k=7 1362045 MISSING
+pattern k=7 1362054 MISSING
+pattern k=7 1362405 MISSING
+pattern k=7 1362450 MISSING
+pattern k=7 1362504 MISSING
+pattern k=7 1362540 MISSING
+pattern k=7 1364025 MISSING
+pattern k=7 1364052 MISSING
+pattern k=7 1364205 MISSING
+pattern k=7 1364250 MISSING
+pattern k=7 1364502 MISSING
+pattern k=7 1364520 MISSING
+pattern k=7 1365024 MISSING
+pattern k=7 1365042 MISSING
+pattern k=7 1365204 MISSING
+pattern k=7 1365240 MISSING
+pattern k=7 1365402 MISSING
+pattern k=7 1365420 MISSING
+pattern k=7 1402356 MISSING
+pattern k=7 1402365 MISSING
+pattern k=7 1402536 MISSING
+pattern k=7 1402563 MISSING
+pattern k=7 1402635 MISSING
+pattern k=7 1402653 MISSING
+pattern k=7 1403256 MISSING
+pattern k=7 1403265 MISSING
+pattern k=7 1403526 MISSING
+pattern k=7 1403562 MISSING
+pattern k=7 1403625 MISSING
+pattern k=7 1403652 MISSING
+pattern k=7 1405236 MISSING
+pattern k=7 1405263 MISSING
+pattern k=7 1405326 MISSING
+pattern k=7 1405362 MISSING
+pattern k=7 1405623 MISSING
+pattern k=7 1405632 MISSING
+pattern k=7 1406235 MISSING
+pattern k=7 1406253 first_end=3556558 first_start=3556552
+pattern k=7 1406325 MISSING
+pattern k=7 1406352 first_end=739030 first_start=739024
+pattern k=7 1406523 MISSING
+pattern k=7 1406532 MISSING
+pattern k=7 1420356 MISSING
+pattern k=7 1420365 MISSING
+pattern k=7 1420536 MISSING
+pattern k=7 1420563 MISSING
+pattern k=7 1420635 MISSING
+pattern k=7 1420653 MISSING
+pattern k=7 1423056 MISSING
+pattern k=7 1423065 MISSING
+pattern k=7 1423506 MISSING
+pattern k=7 1423560 MISSING
+pattern k=7 1423605 MISSING
+pattern k=7 1423650 MISSING
+pattern k=7 1425036 MISSING
+pattern k=7 1425063 first_end=62 first_start=56
+pattern k=7 1425306 MISSING
+pattern k=7 1425360 first_end=810 first_start=804
+pattern k=7 1425603 MISSING
+pattern k=7 1425630 MISSING
+pattern k=7 1426035 MISSING
+pattern k=7 1426053 first_end=86 first_start=80
+pattern k=7 1426305 MISSING
+pattern k=7 1426350 MISSING
+pattern k=7 1426503 MISSING
+pattern k=7 1426530 MISSING
+pattern k=7 1430256 MISSING
+pattern k=7 1430265 MISSING
+pattern k=7 1430526 MISSING
+pattern k=7 1430562 MISSING
+pattern k=7 1430625 MISSING
+pattern k=7 1430652 MISSING
+pattern k=7 1432056 MISSING
+pattern k=7 1432065 MISSING
+pattern k=7 1432506 MISSING
+pattern k=7 1432560 MISSING
+pattern k=7 1432605 MISSING
+pattern k=7 1432650 MISSING
+pattern k=7 1435026 MISSING
+pattern k=7 1435062 first_end=272 first_start=266
+pattern k=7 1435206 MISSING
+pattern k=7 1435260 first_end=600 first_start=594
+pattern k=7 1435602 MISSING
+pattern k=7 1435620 MISSING
+pattern k=7 1436025 MISSING
+pattern k=7 1436052 first_end=176 first_start=170
+pattern k=7 1436205 MISSING
+pattern k=7 1436250 MISSING
+pattern k=7 1436502 MISSING
+pattern k=7 1436520 MISSING
+pattern k=7 1450236 MISSING
+pattern k=7 1450263 MISSING
+pattern k=7 1450326 MISSING
+pattern k=7 1450362 MISSING
+pattern k=7 1450623 MISSING
+pattern k=7 1450632 MISSING
+pattern k=7 1452036 MISSING
+pattern k=7 1452063 MISSING
+pattern k=7 1452306 MISSING
+pattern k=7 1452360 MISSING
+pattern k=7 1452603 MISSING
+pattern k=7 1452630 MISSING
+pattern k=7 1453026 MISSING
+pattern k=7 1453062 MISSING
+pattern k=7 1453206 MISSING
+pattern k=7 1453260 MISSING
+pattern k=7 1453602 MISSING
+pattern k=7 1453620 MISSING
+pattern k=7 1456023 MISSING
+pattern k=7 1456032 MISSING
+pattern k=7 1456203 MISSING
+pattern k=7 1456230 MISSING
+pattern k=7 1456302 MISSING
+pattern k=7 1456320 MISSING
+pattern k=7 1460235 MISSING
+pattern k=7 1460253 MISSING
+pattern k=7 1460325 MISSING
+pattern k=7 1460352 MISSING
+pattern k=7 1460523 MISSING
+pattern k=7 1460532 MISSING
+pattern k=7 1462035 MISSING
+pattern k=7 1462053 MISSING
+pattern k=7 1462305 MISSING
+pattern k=7 1462350 MISSING
+pattern k=7 1462503 MISSING
+pattern k=7 1462530 MISSING
+pattern k=7 1463025 MISSING
+pattern k=7 1463052 MISSING
+pattern k=7 1463205 MISSING
+pattern k=7 1463250 MISSING
+pattern k=7 1463502 MISSING
+pattern k=7 1463520 MISSING
+pattern k=7 1465023 MISSING
+pattern k=7 1465032 MISSING
+pattern k=7 1465203 MISSING
+pattern k=7 1465230 MISSING
+pattern k=7 1465302 MISSING
+pattern k=7 1465320 MISSING
+pattern k=7 1502346 MISSING
+pattern k=7 1502364 MISSING
+pattern k=7 1502436 MISSING
+pattern k=7 1502463 MISSING
+pattern k=7 1502634 MISSING
+pattern k=7 1502643 MISSING
+pattern k=7 1503246 MISSING
+pattern k=7 1503264 MISSING
+pattern k=7 1503426 MISSING
+pattern k=7 1503462 first_end=33791124 first_start=33791118
+pattern k=7 1503624 MISSING
+pattern k=7 1503642 MISSING
+pattern k=7 1504236 MISSING
+pattern k=7 1504263 MISSING
+pattern k=7 1504326 MISSING
+pattern k=7 1504362 first_end=3084 first_start=3078
+pattern k=7 1504623 MISSING
+pattern k=7 1504632 MISSING
+pattern k=7 1506234 first_end=1486 first_start=1480
+pattern k=7 1506243 first_end=46 first_start=40
+pattern k=7 1506324 first_end=526 first_start=520
+pattern k=7 1506342 first_end=160 first_start=154
+pattern k=7 1506423 first_end=736 first_start=730
+pattern k=7 1506432 first_end=826 first_start=820
+pattern k=7 1520346 MISSING
+pattern k=7 1520364 MISSING
+pattern k=7 1520436 MISSING
+pattern k=7 1520463 MISSING
+pattern k=7 1520634 MISSING
+pattern k=7 1520643 MISSING
+pattern k=7 1523046 MISSING
+pattern k=7 1523064 MISSING
+pattern k=7 1523406 MISSING
+pattern k=7 1523460 first_end=2538 first_start=2532
+pattern k=7 1523604 MISSING
+pattern k=7 1523640 MISSING
+pattern k=7 1524036 MISSING
+pattern k=7 1524063 first_end=458 first_start=452
+pattern k=7 1524306 MISSING
+pattern k=7 1524360 first_end=60 first_start=54
+pattern k=7 1524603 MISSING
+pattern k=7 1524630 MISSING
+pattern k=7 1526034 MISSING
+pattern k=7 1526043 first_end=386 first_start=380
+pattern k=7 1526304 MISSING
+pattern k=7 1526340 MISSING
+pattern k=7 1526403 MISSING
+pattern k=7 1526430 MISSING
+pattern k=7 1530246 MISSING
+pattern k=7 1530264 MISSING
+pattern k=7 1530426 MISSING
+pattern k=7 1530462 MISSING
+pattern k=7 1530624 MISSING
+pattern k=7 1530642 MISSING
+pattern k=7 1532046 MISSING
+pattern k=7 1532064 MISSING
+pattern k=7 1532406 MISSING
+pattern k=7 1532460 first_end=1368 first_start=1362
+pattern k=7 1532604 MISSING
+pattern k=7 1532640 MISSING
+pattern k=7 1534026 MISSING
+pattern k=7 1534062 first_end=5322 first_start=5316
+pattern k=7 1534206 MISSING
+pattern k=7 1534260 first_end=210 first_start=204
+pattern k=7 1534602 MISSING
+pattern k=7 1534620 MISSING
+pattern k=7 1536024 MISSING
+pattern k=7 1536042 first_end=7106 first_start=7100
+pattern k=7 1536204 MISSING
+pattern k=7 1536240 MISSING
+pattern k=7 1536402 MISSING
+pattern k=7 1536420 MISSING
+pattern k=7 1540236 MISSING
+pattern k=7 1540263 MISSING
+pattern k=7 1540326 MISSING
+pattern k=7 1540362 MISSING
+pattern k=7 1540623 MISSING
+pattern k=7 1540632 MISSING
+pattern k=7 1542036 MISSING
+pattern k=7 1542063 MISSING
+pattern k=7 1542306 MISSING
+pattern k=7 1542360 first_end=5148 first_start=5142
+pattern k=7 1542603 MISSING
+pattern k=7 1542630 MISSING
+pattern k=7 1543026 MISSING
+pattern k=7 1543062 first_end=75010938 first_start=75010932
+pattern k=7 1543206 MISSING
+pattern k=7 1543260 first_end=828 first_start=822
+pattern k=7 1543602 MISSING
+pattern k=7 1543620 MISSING
+pattern k=7 1546023 first_end=37182146 first_start=37182140
+pattern k=7 1546032 first_end=46881836 first_start=46881830
+pattern k=7 1546203 MISSING
+pattern k=7 1546230 MISSING
+pattern k=7 1546302 MISSING
+pattern k=7 1546320 MISSING
+pattern k=7 1560234 MISSING
+pattern k=7 1560243 MISSING
+pattern k=7 1560324 MISSING
+pattern k=7 1560342 MISSING
+pattern k=7 1560423 MISSING
+pattern k=7 1560432 MISSING
+pattern k=7 1562034 MISSING
+pattern k=7 1562043 MISSING
+pattern k=7 1562304 MISSING
+pattern k=7 1562340 MISSING
+pattern k=7 1562403 MISSING
+pattern k=7 1562430 MISSING
+pattern k=7 1563024 MISSING
+pattern k=7 1563042 MISSING
+pattern k=7 1563204 MISSING
+pattern k=7 1563240 MISSING
+pattern k=7 1563402 MISSING
+pattern k=7 1563420 MISSING
+pattern k=7 1564023 MISSING
+pattern k=7 1564032 MISSING
+pattern k=7 1564203 MISSING
+pattern k=7 1564230 MISSING
+pattern k=7 1564302 MISSING
+pattern k=7 1564320 MISSING
+pattern k=7 1602345 MISSING
+pattern k=7 1602354 MISSING
+pattern k=7 1602435 MISSING
+pattern k=7 1602453 MISSING
+pattern k=7 1602534 MISSING
+pattern k=7 1602543 MISSING
+pattern k=7 1603245 MISSING
+pattern k=7 1603254 MISSING
+pattern k=7 1603425 MISSING
+pattern k=7 1603452 first_end=111385278 first_start=111385272
+pattern k=7 1603524 MISSING
+pattern k=7 1603542 MISSING
+pattern k=7 1604235 MISSING
+pattern k=7 1604253 first_end=5638 first_start=5632
+pattern k=7 1604325 MISSING
+pattern k=7 1604352 first_end=3328 first_start=3322
+pattern k=7 1604523 MISSING
+pattern k=7 1604532 MISSING
+pattern k=7 1605234 first_end=2536 first_start=2530
+pattern k=7 1605243 first_end=94 first_start=88
+pattern k=7 1605324 first_end=1366 first_start=1360
+pattern k=7 1605342 first_end=136 first_start=130
+pattern k=7 1605423 first_end=1576 first_start=1570
+pattern k=7 1605432 first_end=946 first_start=940
+pattern k=7 1620345 MISSING
+pattern k=7 1620354 MISSING
+pattern k=7 1620435 MISSING
+pattern k=7 1620453 MISSING
+pattern k=7 1620534 MISSING
+pattern k=7 1620543 MISSING
+pattern k=7 1623045 MISSING
+pattern k=7 1623054 MISSING
+pattern k=7 1623405 MISSING
+pattern k=7 1623450 first_end=4488 first_start=4482
+pattern k=7 1623504 MISSING
+pattern k=7 1623540 MISSING
+pattern k=7 1624035 MISSING
+pattern k=7 1624053 MISSING
+pattern k=7 1624305 MISSING
+pattern k=7 1624350 first_end=378 first_start=372
+pattern k=7 1624503 MISSING
+pattern k=7 1624530 MISSING
+pattern k=7 1625034 MISSING
+pattern k=7 1625043 MISSING
+pattern k=7 1625304 MISSING
+pattern k=7 1625340 first_end=799800 first_start=799794
+pattern k=7 1625403 MISSING
+pattern k=7 1625430 MISSING
+pattern k=7 1630245 MISSING
+pattern k=7 1630254 MISSING
+pattern k=7 1630425 MISSING
+pattern k=7 1630452 MISSING
+pattern k=7 1630524 MISSING
+pattern k=7 1630542 MISSING
+pattern k=7 1632045 MISSING
+pattern k=7 1632054 MISSING
+pattern k=7 1632405 MISSING
+pattern k=7 1632450 first_end=528 first_start=522
+pattern k=7 1632504 MISSING
+pattern k=7 1632540 MISSING
+pattern k=7 1634025 MISSING
+pattern k=7 1634052 first_end=3642 first_start=3636
+pattern k=7 1634205 MISSING
+pattern k=7 1634250 first_end=612 first_start=606
+pattern k=7 1634502 MISSING
+pattern k=7 1634520 MISSING
+pattern k=7 1635024 MISSING
+pattern k=7 1635042 MISSING
+pattern k=7 1635204 MISSING
+pattern k=7 1635240 first_end=823746 first_start=823740
+pattern k=7 1635402 MISSING
+pattern k=7 1635420 MISSING
+pattern k=7 1640235 MISSING
+pattern k=7 1640253 MISSING
+pattern k=7 1640325 MISSING
+pattern k=7 1640352 MISSING
+pattern k=7 1640523 MISSING
+pattern k=7 1640532 MISSING
+pattern k=7 1642035 MISSING
+pattern k=7 1642053 MISSING
+pattern k=7 1642305 MISSING
+pattern k=7 1642350 first_end=2808 first_start=2802
+pattern k=7 1642503 MISSING
+pattern k=7 1642530 MISSING
+pattern k=7 1643025 MISSING
+pattern k=7 1643052 first_end=81623622 first_start=81623616
+pattern k=7 1643205 MISSING
+pattern k=7 1643250 first_end=5448 first_start=5442
+pattern k=7 1643502 MISSING
+pattern k=7 1643520 MISSING
+pattern k=7 1645023 MISSING
+pattern k=7 1645032 MISSING
+pattern k=7 1645203 MISSING
+pattern k=7 1645230 MISSING
+pattern k=7 1645302 MISSING
+pattern k=7 1645320 MISSING
+pattern k=7 1650234 MISSING
+pattern k=7 1650243 MISSING
+pattern k=7 1650324 MISSING
+pattern k=7 1650342 MISSING
+pattern k=7 1650423 MISSING
+pattern k=7 1650432 MISSING
+pattern k=7 1652034 MISSING
+pattern k=7 1652043 MISSING
+pattern k=7 1652304 MISSING
+pattern k=7 1652340 MISSING
+pattern k=7 1652403 MISSING
+pattern k=7 1652430 MISSING
+pattern k=7 1653024 MISSING
+pattern k=7 1653042 MISSING
+pattern k=7 1653204 MISSING
+pattern k=7 1653240 MISSING
+pattern k=7 1653402 MISSING
+pattern k=7 1653420 MISSING
+pattern k=7 1654023 MISSING
+pattern k=7 1654032 MISSING
+pattern k=7 1654203 MISSING
+pattern k=7 1654230 MISSING
+pattern k=7 1654302 MISSING
+pattern k=7 1654320 MISSING
+pattern k=7 2013456 MISSING
+pattern k=7 2013465 MISSING
+pattern k=7 2013546 MISSING
+pattern k=7 2013564 MISSING
+pattern k=7 2013645 MISSING
+pattern k=7 2013654 MISSING
+pattern k=7 2014356 MISSING
+pattern k=7 2014365 MISSING
+pattern k=7 2014536 MISSING
+pattern k=7 2014563 MISSING
+pattern k=7 2014635 MISSING
+pattern k=7 2014653 MISSING
+pattern k=7 2015346 MISSING
+pattern k=7 2015364 MISSING
+pattern k=7 2015436 MISSING
+pattern k=7 2015463 MISSING
+pattern k=7 2015634 MISSING
+pattern k=7 2015643 MISSING
+pattern k=7 2016345 MISSING
+pattern k=7 2016354 MISSING
+pattern k=7 2016435 MISSING
+pattern k=7 2016453 MISSING
+pattern k=7 2016534 MISSING
+pattern k=7 2016543 MISSING
+pattern k=7 2031456 MISSING
+pattern k=7 2031465 MISSING
+pattern k=7 2031546 MISSING
+pattern k=7 2031564 MISSING
+pattern k=7 2031645 MISSING
+pattern k=7 2031654 MISSING
+pattern k=7 2034156 MISSING
+pattern k=7 2034165 MISSING
+pattern k=7 2034516 MISSING
+pattern k=7 2034561 MISSING
+pattern k=7 2034615 MISSING
+pattern k=7 2034651 MISSING
+pattern k=7 2035146 MISSING
+pattern k=7 2035164 MISSING
+pattern k=7 2035416 MISSING
+pattern k=7 2035461 MISSING
+pattern k=7 2035614 MISSING
+pattern k=7 2035641 MISSING
+pattern k=7 2036145 MISSING
+pattern k=7 2036154 MISSING
+pattern k=7 2036415 MISSING
+pattern k=7 2036451 MISSING
+pattern k=7 2036514 MISSING
+pattern k=7 2036541 MISSING
+pattern k=7 2041356 MISSING
+pattern k=7 2041365 MISSING
+pattern k=7 2041536 MISSING
+pattern k=7 2041563 MISSING
+pattern k=7 2041635 MISSING
+pattern k=7 2041653 MISSING
+pattern k=7 2043156 MISSING
+pattern k=7 2043165 MISSING
+pattern k=7 2043516 MISSING
+pattern k=7 2043561 MISSING
+pattern k=7 2043615 MISSING
+pattern k=7 2043651 MISSING
+pattern k=7 2045136 MISSING
+pattern k=7 2045163 MISSING
+pattern k=7 2045316 MISSING
+pattern k=7 2045361 MISSING
+pattern k=7 2045613 MISSING
+pattern k=7 2045631 MISSING
+pattern k=7 2046135 MISSING
+pattern k=7 2046153 MISSING
+pattern k=7 2046315 MISSING
+pattern k=7 2046351 MISSING
+pattern k=7 2046513 MISSING
+pattern k=7 2046531 MISSING
+pattern k=7 2051346 MISSING
+pattern k=7 2051364 MISSING
+pattern k=7 2051436 MISSING
+pattern k=7 2051463 MISSING
+pattern k=7 2051634 first_end=59181765 first_start=59181759
+pattern k=7 2051643 MISSING
+pattern k=7 2053146 MISSING
+pattern k=7 2053164 MISSING
+pattern k=7 2053416 MISSING
+pattern k=7 2053461 MISSING
+pattern k=7 2053614 MISSING
+pattern k=7 2053641 MISSING
+pattern k=7 2054136 MISSING
+pattern k=7 2054163 MISSING
+pattern k=7 2054316 MISSING
+pattern k=7 2054361 MISSING
+pattern k=7 2054613 MISSING
+pattern k=7 2054631 MISSING
+pattern k=7 2056134 MISSING
+pattern k=7 2056143 MISSING
+pattern k=7 2056314 MISSING
+pattern k=7 2056341 MISSING
+pattern k=7 2056413 MISSING
+pattern k=7 2056431 MISSING
+pattern k=7 2061345 MISSING
+pattern k=7 2061354 MISSING
+pattern k=7 2061435 MISSING
+pattern k=7 2061453 MISSING
+pattern k=7 2061534 first_end=89652855 first_start=89652849
+pattern k=7 2061543 MISSING
+pattern k=7 2063145 MISSING
+pattern k=7 2063154 MISSING
+pattern k=7 2063415 MISSING
+pattern k=7 2063451 MISSING
+pattern k=7 2063514 MISSING
+pattern k=7 2063541 MISSING
+pattern k=7 2064135 MISSING
+pattern k=7 2064153 MISSING
+pattern k=7 2064315 MISSING
+pattern k=7 2064351 MISSING
+pattern k=7 2064513 MISSING
+pattern k=7 2064531 MISSING
+pattern k=7 2065134 MISSING
+pattern k=7 2065143 MISSING
+pattern k=7 2065314 MISSING
+pattern k=7 2065341 MISSING
+pattern k=7 2065413 MISSING
+pattern k=7 2065431 MISSING
+pattern k=7 2103456 MISSING
+pattern k=7 2103465 MISSING
+pattern k=7 2103546 MISSING
+pattern k=7 2103564 MISSING
+pattern k=7 2103645 MISSING
+pattern k=7 2103654 MISSING
+pattern k=7 2104356 MISSING
+pattern k=7 2104365 MISSING
+pattern k=7 2104536 MISSING
+pattern k=7 2104563 MISSING
+pattern k=7 2104635 MISSING
+pattern k=7 2104653 MISSING
+pattern k=7 2105346 MISSING
+pattern k=7 2105364 MISSING
+pattern k=7 2105436 MISSING
+pattern k=7 2105463 MISSING
+pattern k=7 2105634 MISSING
+pattern k=7 2105643 MISSING
+pattern k=7 2106345 MISSING
+pattern k=7 2106354 MISSING
+pattern k=7 2106435 MISSING
+pattern k=7 2106453 MISSING
+pattern k=7 2106534 MISSING
+pattern k=7 2106543 MISSING
+pattern k=7 2130456 MISSING
+pattern k=7 2130465 MISSING
+pattern k=7 2130546 MISSING
+pattern k=7 2130564 MISSING
+pattern k=7 2130645 MISSING
+pattern k=7 2130654 MISSING
+pattern k=7 2134056 MISSING
+pattern k=7 2134065 MISSING
+pattern k=7 2134506 MISSING
+pattern k=7 2134560 MISSING
+pattern k=7 2134605 MISSING
+pattern k=7 2134650 MISSING
+pattern k=7 2135046 MISSING
+pattern k=7 2135064 first_end=43202 first_start=43196
+pattern k=7 2135406 MISSING
+pattern k=7 2135460 MISSING
+pattern k=7 2135604 MISSING
+pattern k=7 2135640 MISSING
+pattern k=7 2136045 MISSING
+pattern k=7 2136054 first_end=316412 first_start=316406
+pattern k=7 2136405 MISSING
+pattern k=7 2136450 MISSING
+pattern k=7 2136504 MISSING
+pattern k=7 2136540 MISSING
+pattern k=7 2140356 MISSING
+pattern k=7 2140365 MISSING
+pattern k=7 2140536 MISSING
+pattern k=7 2140563 MISSING
+pattern k=7 2140635 first_end=15274419 first_start=15274413
+pattern k=7 2140653 MISSING
+pattern k=7 2143056 MISSING
+pattern k=7 2143065 MISSING
+pattern k=7 2143506 first_end=46881841 first_start=46881835
+pattern k=7 2143560 MISSING
+pattern k=7 2143605 MISSING
+pattern k=7 2143650 MISSING
+pattern k=7 2145036 MISSING
+pattern k=7 2145063 first_end=553712 first_start=553706
+pattern k=7 2145306 MISSING
+pattern k=7 2145360 MISSING
+pattern k=7 2145603 MISSING
+pattern k=7 2145630 MISSING
+pattern k=7 2146035 MISSING
+pattern k=7 2146053 first_end=318092 first_start=318086
+pattern k=7 2146305 MISSING
+pattern k=7 2146350 MISSING
+pattern k=7 2146503 MISSING
+pattern k=7 2146530 MISSING
+pattern k=7 2150346 MISSING
+pattern k=7 2150364 MISSING
+pattern k=7 2150436 MISSING
+pattern k=7 2150463 MISSING
+pattern k=7 2150634 first_end=9015 first_start=9009
+pattern k=7 2150643 first_end=451275 first_start=451269
+pattern k=7 2153046 MISSING
+pattern k=7 2153064 MISSING
+pattern k=7 2153406 MISSING
+pattern k=7 2153460 MISSING
+pattern k=7 2153604 MISSING
+pattern k=7 2153640 MISSING
+pattern k=7 2154036 MISSING
+pattern k=7 2154063 MISSING
+pattern k=7 2154306 MISSING
+pattern k=7 2154360 MISSING
+pattern k=7 2154603 MISSING
+pattern k=7 2154630 MISSING
+pattern k=7 2156034 MISSING
+pattern k=7 2156043 MISSING
+pattern k=7 2156304 MISSING
+pattern k=7 2156340 MISSING
+pattern k=7 2156403 MISSING
+pattern k=7 2156430 MISSING
+pattern k=7 2160345 MISSING
+pattern k=7 2160354 MISSING
+pattern k=7 2160435 first_end=24880407 first_start=24880401
+pattern k=7 2160453 MISSING
+pattern k=7 2160534 first_end=21027 first_start=21021
+pattern k=7 2160543 first_end=267735 first_start=267729
+pattern k=7 2163045 MISSING
+pattern k=7 2163054 MISSING
+pattern k=7 2163405 MISSING
+pattern k=7 2163450 MISSING
+pattern k=7 2163504 MISSING
+pattern k=7 2163540 MISSING
+pattern k=7 2164035 MISSING
+pattern k=7 2164053 MISSING
+pattern k=7 2164305 MISSING
+pattern k=7 2164350 MISSING
+pattern k=7 2164503 MISSING
+pattern k=7 2164530 MISSING
+pattern k=7 2165034 MISSING
+pattern k=7 2165043 MISSING
+pattern k=7 2165304 MISSING
+pattern k=7 2165340 MISSING
+pattern k=7 2165403 MISSING
+pattern k=7 2165430 MISSING
+pattern k=7 2301456 MISSING
+pattern k=7 2301465 MISSING
+pattern k=7 2301546 MISSING
+pattern k=7 2301564 MISSING
+pattern k=7 2301645 MISSING
+pattern k=7 2301654 MISSING
+pattern k=7 2304156 MISSING
+pattern k=7 2304165 MISSING
+pattern k=7 2304516 MISSING
+pattern k=7 2304561 MISSING
+pattern k=7 2304615 MISSING
+pattern k=7 2304651 MISSING
+pattern k=7 2305146 MISSING
+pattern k=7 2305164 first_end=59181764 first_start=59181758
+pattern k=7 2305416 MISSING
+pattern k=7 2305461 MISSING
+pattern k=7 2305614 MISSING
+pattern k=7 2305641 MISSING
+pattern k=7 2306145 MISSING
+pattern k=7 2306154 first_end=89652854 first_start=89652848
+pattern k=7 2306415 MISSING
+pattern k=7 2306451 MISSING
+pattern k=7 2306514 MISSING
+pattern k=7 2306541 MISSING
+pattern k=7 2310456 MISSING
+pattern k=7 2310465 MISSING
+pattern k=7 2310546 MISSING
+pattern k=7 2310564 MISSING
+pattern k=7 2310645 MISSING
+pattern k=7 2310654 MISSING
+pattern k=7 2314056 MISSING
+pattern k=7 2314065 MISSING
+pattern k=7 2314506 MISSING
+pattern k=7 2314560 MISSING
+pattern k=7 2314605 MISSING
+pattern k=7 2314650 MISSING
+pattern k=7 2315046 MISSING
+pattern k=7 2315064 first_end=15944 first_start=15938
+pattern k=7 2315406 MISSING
+pattern k=7 2315460 MISSING
+pattern k=7 2315604 MISSING
+pattern k=7 2315640 MISSING
+pattern k=7 2316045 MISSING
+pattern k=7 2316054 first_end=41774 first_start=41768
+pattern k=7 2316405 MISSING
+pattern k=7 2316450 MISSING
+pattern k=7 2316504 MISSING
+pattern k=7 2316540 MISSING
+pattern k=7 2340156 MISSING
+pattern k=7 2340165 MISSING
+pattern k=7 2340516 MISSING
+pattern k=7 2340561 MISSING
+pattern k=7 2340615 first_end=17934921 first_start=17934915
+pattern k=7 2340651 MISSING
+pattern k=7 2341056 MISSING
+pattern k=7 2341065 MISSING
+pattern k=7 2341506 MISSING
+pattern k=7 2341560 MISSING
+pattern k=7 2341605 MISSING
+pattern k=7 2341650 MISSING
+pattern k=7 2345016 MISSING
+pattern k=7 2345061 first_end=1490 first_start=1484
+pattern k=7 2345106 MISSING
+pattern k=7 2345160 first_end=10010 first_start=10004
+pattern k=7 2345601 MISSING
+pattern k=7 2345610 MISSING
+pattern k=7 2346015 MISSING
+pattern k=7 2346051 first_end=3680 first_start=3674
+pattern k=7 2346105 MISSING
+pattern k=7 2346150 first_end=11900 first_start=11894
+pattern k=7 2346501 MISSING
+pattern k=7 2346510 MISSING
+pattern k=7 2350146 MISSING
+pattern k=7 2350164 MISSING
+pattern k=7 2350416 MISSING
+pattern k=7 2350461 MISSING
+pattern k=7 2350614 first_end=111 first_start=105
+pattern k=7 2350641 MISSING
+pattern k=7 2351046 MISSING
+pattern k=7 2351064 MISSING
+pattern k=7 2351406 MISSING
+pattern k=7 2351460 MISSING
+pattern k=7 2351604 first_end=10011 first_start=10005
+pattern k=7 2351640 MISSING
+pattern k=7 2354016 MISSING
+pattern k=7 2354061 MISSING
+pattern k=7 2354106 MISSING
+pattern k=7 2354160 MISSING
+pattern k=7 2354601 MISSING
+pattern k=7 2354610 MISSING
+pattern k=7 2356014 MISSING
+pattern k=7 2356041 MISSING
+pattern k=7 2356104 MISSING
+pattern k=7 2356140 MISSING
+pattern k=7 2356401 MISSING
+pattern k=7 2356410 MISSING
+pattern k=7 2360145 MISSING
+pattern k=7 2360154 MISSING
+pattern k=7 2360415 first_end=23972097 first_start=23972091
+pattern k=7 2360451 MISSING
+pattern k=7 2360514 first_end=171 first_start=165
+pattern k=7 2360541 MISSING
+pattern k=7 2361045 MISSING
+pattern k=7 2361054 MISSING
+pattern k=7 2361405 MISSING
+pattern k=7 2361450 MISSING
+pattern k=7 2361504 first_end=1821 first_start=1815
+pattern k=7 2361540 MISSING
+pattern k=7 2364015 MISSING
+pattern k=7 2364051 MISSING
+pattern k=7 2364105 MISSING
+pattern k=7 2364150 MISSING
+pattern k=7 2364501 MISSING
+pattern k=7 2364510 MISSING
+pattern k=7 2365014 MISSING
+pattern k=7 2365041 MISSING
+pattern k=7 2365104 MISSING
+pattern k=7 2365140 MISSING
+pattern k=7 2365401 MISSING
+pattern k=7 2365410 MISSING
+pattern k=7 2401356 MISSING
+pattern k=7 2401365 MISSING
+pattern k=7 2401536 MISSING
+pattern k=7 2401563 MISSING
+pattern k=7 2401635 MISSING
+pattern k=7 2401653 MISSING
+pattern k=7 2403156 MISSING
+pattern k=7 2403165 MISSING
+pattern k=7 2403516 MISSING
+pattern k=7 2403561 MISSING
+pattern k=7 2403615 MISSING
+pattern k=7 2403651 MISSING
+pattern k=7 2405136 MISSING
+pattern k=7 2405163 first_end=2384 first_start=2378
+pattern k=7 2405316 MISSING
+pattern k=7 2405361 MISSING
+pattern k=7 2405613 MISSING
+pattern k=7 2405631 MISSING
+pattern k=7 2406135 MISSING
+pattern k=7 2406153 first_end=9314 first_start=9308
+pattern k=7 2406315 MISSING
+pattern k=7 2406351 first_end=670 first_start=664
+pattern k=7 2406513 MISSING
+pattern k=7 2406531 MISSING
+pattern k=7 2410356 MISSING
+pattern k=7 2410365 MISSING
+pattern k=7 2410536 MISSING
+pattern k=7 2410563 MISSING
+pattern k=7 2410635 MISSING
+pattern k=7 2410653 MISSING
+pattern k=7 2413056 MISSING
+pattern k=7 2413065 MISSING
+pattern k=7 2413506 MISSING
+pattern k=7 2413560 MISSING
+pattern k=7 2413605 MISSING
+pattern k=7 2413650 MISSING
+pattern k=7 2415036 MISSING
+pattern k=7 2415063 first_end=44 first_start=38
+pattern k=7 2415306 MISSING
+pattern k=7 2415360 MISSING
+pattern k=7 2415603 MISSING
+pattern k=7 2415630 MISSING
+pattern k=7 2416035 MISSING
+pattern k=7 2416053 first_end=92 first_start=86
+pattern k=7 2416305 MISSING
+pattern k=7 2416350 first_end=88660 first_start=88654
+pattern k=7 2416503 MISSING
+pattern k=7 2416530 MISSING
+pattern k=7 2430156 MISSING
+pattern k=7 2430165 MISSING
+pattern k=7 2430516 MISSING
+pattern k=7 2430561 MISSING
+pattern k=7 2430615 MISSING
+pattern k=7 2430651 MISSING
+pattern k=7 2431056 MISSING
+pattern k=7 2431065 MISSING
+pattern k=7 2431506 MISSING
+pattern k=7 2431560 MISSING
+pattern k=7 2431605 MISSING
+pattern k=7 2431650 MISSING
+pattern k=7 2435016 MISSING
+pattern k=7 2435061 first_end=98 first_start=92
+pattern k=7 2435106 MISSING
+pattern k=7 2435160 first_end=770 first_start=764
+pattern k=7 2435601 MISSING
+pattern k=7 2435610 MISSING
+pattern k=7 2436015 MISSING
+pattern k=7 2436051 first_end=470 first_start=464
+pattern k=7 2436105 MISSING
+pattern k=7 2436150 first_end=5390 first_start=5384
+pattern k=7 2436501 MISSING
+pattern k=7 2436510 MISSING
+pattern k=7 2450136 MISSING
+pattern k=7 2450163 MISSING
+pattern k=7 2450316 MISSING
+pattern k=7 2450361 MISSING
+pattern k=7 2450613 first_end=67431 first_start=67425
+pattern k=7 2450631 MISSING
+pattern k=7 2451036 MISSING
+pattern k=7 2451063 MISSING
+pattern k=7 2451306 MISSING
+pattern k=7 2451360 MISSING
+pattern k=7 2451603 MISSING
+pattern k=7 2451630 MISSING
+pattern k=7 2453016 MISSING
+pattern k=7 2453061 MISSING
+pattern k=7 2453106 MISSING
+pattern k=7 2453160 MISSING
+pattern k=7 2453601 MISSING
+pattern k=7 2453610 MISSING
+pattern k=7 2456013 MISSING
+pattern k=7 2456031 MISSING
+pattern k=7 2456103 MISSING
+pattern k=7 2456130 MISSING
+pattern k=7 2456301 MISSING
+pattern k=7 2456310 MISSING
+pattern k=7 2460135 MISSING
+pattern k=7 2460153 MISSING
+pattern k=7 2460315 MISSING
+pattern k=7 2460351 MISSING
+pattern k=7 2460513 first_end=329511 first_start=329505
+pattern k=7 2460531 MISSING
+pattern k=7 2461035 MISSING
+pattern k=7 2461053 MISSING
+pattern k=7 2461305 MISSING
+pattern k=7 2461350 MISSING
+pattern k=7 2461503 MISSING
+pattern k=7 2461530 MISSING
+pattern k=7 2463015 MISSING
+pattern k=7 2463051 MISSING
+pattern k=7 2463105 MISSING
+pattern k=7 2463150 MISSING
+pattern k=7 2463501 MISSING
+pattern k=7 2463510 MISSING
+pattern k=7 2465013 MISSING
+pattern k=7 2465031 MISSING
+pattern k=7 2465103 MISSING
+pattern k=7 2465130 MISSING
+pattern k=7 2465301 MISSING
+pattern k=7 2465310 MISSING
+pattern k=7 2501346 MISSING
+pattern k=7 2501364 MISSING
+pattern k=7 2501436 MISSING
+pattern k=7 2501463 MISSING
+pattern k=7 2501634 MISSING
+pattern k=7 2501643 MISSING
+pattern k=7 2503146 MISSING
+pattern k=7 2503164 MISSING
+pattern k=7 2503416 MISSING
+pattern k=7 2503461 first_end=33631524 first_start=33631518
+pattern k=7 2503614 MISSING
+pattern k=7 2503641 MISSING
+pattern k=7 2504136 MISSING
+pattern k=7 2504163 MISSING
+pattern k=7 2504316 MISSING
+pattern k=7 2504361 first_end=774 first_start=768
+pattern k=7 2504613 MISSING
+pattern k=7 2504631 MISSING
+pattern k=7 2506134 first_end=17656 first_start=17650
+pattern k=7 2506143 first_end=82 first_start=76
+pattern k=7 2506314 first_end=21946 first_start=21940
+pattern k=7 2506341 first_end=130 first_start=124
+pattern k=7 2506413 first_end=137446 first_start=137440
+pattern k=7 2506431 first_end=19096 first_start=19090
+pattern k=7 2510346 MISSING
+pattern k=7 2510364 MISSING
+pattern k=7 2510436 MISSING
+pattern k=7 2510463 MISSING
+pattern k=7 2510634 MISSING
+pattern k=7 2510643 MISSING
+pattern k=7 2513046 MISSING
+pattern k=7 2513064 MISSING
+pattern k=7 2513406 MISSING
+pattern k=7 2513460 first_end=33731064 first_start=33731058
+pattern k=7 2513604 MISSING
+pattern k=7 2513640 MISSING
+pattern k=7 2514036 MISSING
+pattern k=7 2514063 first_end=1928 first_start=1922
+pattern k=7 2514306 MISSING
+pattern k=7 2514360 first_end=12324 first_start=12318
+pattern k=7 2514603 MISSING
+pattern k=7 2514630 MISSING
+pattern k=7 2516034 first_end=33791122 first_start=33791116
+pattern k=7 2516043 first_end=772 first_start=766
+pattern k=7 2516304 MISSING
+pattern k=7 2516340 first_end=910 first_start=904
+pattern k=7 2516403 MISSING
+pattern k=7 2516430 first_end=75010936 first_start=75010930
+pattern k=7 2530146 MISSING
+pattern k=7 2530164 MISSING
+pattern k=7 2530416 MISSING
+pattern k=7 2530461 MISSING
+pattern k=7 2530614 MISSING
+pattern k=7 2530641 MISSING
+pattern k=7 2531046 MISSING
+pattern k=7 2531064 MISSING
+pattern k=7 2531406 MISSING
+pattern k=7 2531460 MISSING
+pattern k=7 2531604 MISSING
+pattern k=7 2531640 MISSING
+pattern k=7 2534016 MISSING
+pattern k=7 2534061 first_end=3852 first_start=3846
+pattern k=7 2534106 MISSING
+pattern k=7 2534160 first_end=6162 first_start=6156
+pattern k=7 2534601 MISSING
+pattern k=7 2534610 MISSING
+pattern k=7 2536014 MISSING
+pattern k=7 2536041 first_end=850136 first_start=850130
+pattern k=7 2536104 MISSING
+pattern k=7 2536140 MISSING
+pattern k=7 2536401 MISSING
+pattern k=7 2536410 MISSING
+pattern k=7 2540136 MISSING
+pattern k=7 2540163 MISSING
+pattern k=7 2540316 MISSING
+pattern k=7 2540361 MISSING
+pattern k=7 2540613 MISSING
+pattern k=7 2540631 MISSING
+pattern k=7 2541036 MISSING
+pattern k=7 2541063 MISSING
+pattern k=7 2541306 MISSING
+pattern k=7 2541360 first_end=150345198 first_start=150345192
+pattern k=7 2541603 MISSING
+pattern k=7 2541630 MISSING
+pattern k=7 2543016 MISSING
+pattern k=7 2543061 first_end=14707332 first_start=14707326
+pattern k=7 2543106 MISSING
+pattern k=7 2543160 MISSING
+pattern k=7 2543601 MISSING
+pattern k=7 2543610 MISSING
+pattern k=7 2546013 MISSING
+pattern k=7 2546031 MISSING
+pattern k=7 2546103 MISSING
+pattern k=7 2546130 MISSING
+pattern k=7 2546301 MISSING
+pattern k=7 2546310 MISSING
+pattern k=7 2560134 MISSING
+pattern k=7 2560143 MISSING
+pattern k=7 2560314 MISSING
+pattern k=7 2560341 MISSING
+pattern k=7 2560413 MISSING
+pattern k=7 2560431 MISSING
+pattern k=7 2561034 MISSING
+pattern k=7 2561043 MISSING
+pattern k=7 2561304 MISSING
+pattern k=7 2561340 MISSING
+pattern k=7 2561403 MISSING
+pattern k=7 2561430 MISSING
+pattern k=7 2563014 MISSING
+pattern k=7 2563041 MISSING
+pattern k=7 2563104 MISSING
+pattern k=7 2563140 MISSING
+pattern k=7 2563401 MISSING
+pattern k=7 2563410 MISSING
+pattern k=7 2564013 MISSING
+pattern k=7 2564031 MISSING
+pattern k=7 2564103 MISSING
+pattern k=7 2564130 MISSING
+pattern k=7 2564301 MISSING
+pattern k=7 2564310 MISSING
+pattern k=7 2601345 MISSING
+pattern k=7 2601354 MISSING
+pattern k=7 2601435 MISSING
+pattern k=7 2601453 MISSING
+pattern k=7 2601534 MISSING
+pattern k=7 2601543 MISSING
+pattern k=7 2603145 MISSING
+pattern k=7 2603154 MISSING
+pattern k=7 2603415 MISSING
+pattern k=7 2603451 first_end=76453458 first_start=76453452
+pattern k=7 2603514 MISSING
+pattern k=7 2603541 MISSING
+pattern k=7 2604135 MISSING
+pattern k=7 2604153 first_end=7318 first_start=7312
+pattern k=7 2604315 MISSING
+pattern k=7 2604351 first_end=598 first_start=592
+pattern k=7 2604513 MISSING
+pattern k=7 2604531 MISSING
+pattern k=7 2605134 first_end=3928 first_start=3922
+pattern k=7 2605143 first_end=52 first_start=46
+pattern k=7 2605314 first_end=43198 first_start=43192
+pattern k=7 2605341 first_end=208 first_start=202
+pattern k=7 2605413 first_end=45046 first_start=45040
+pattern k=7 2605431 first_end=23716 first_start=23710
+pattern k=7 2610345 MISSING
+pattern k=7 2610354 MISSING
+pattern k=7 2610435 MISSING
+pattern k=7 2610453 MISSING
+pattern k=7 2610534 MISSING
+pattern k=7 2610543 MISSING
+pattern k=7 2613045 MISSING
+pattern k=7 2613054 MISSING
+pattern k=7 2613405 MISSING
+pattern k=7 2613450 first_end=88976814 first_start=88976808
+pattern k=7 2613504 MISSING
+pattern k=7 2613540 MISSING
+pattern k=7 2614035 MISSING
+pattern k=7 2614053 MISSING
+pattern k=7 2614305 MISSING
+pattern k=7 2614350 first_end=4554 first_start=4548
+pattern k=7 2614503 MISSING
+pattern k=7 2614530 MISSING
+pattern k=7 2615034 first_end=35479732 first_start=35479726
+pattern k=7 2615043 first_end=1822 first_start=1816
+pattern k=7 2615304 MISSING
+pattern k=7 2615340 first_end=57970 first_start=57964
+pattern k=7 2615403 first_end=140645506 first_start=140645500
+pattern k=7 2615430 first_end=190896706 first_start=190896700
+pattern k=7 2630145 MISSING
+pattern k=7 2630154 MISSING
+pattern k=7 2630415 MISSING
+pattern k=7 2630451 MISSING
+pattern k=7 2630514 MISSING
+pattern k=7 2630541 MISSING
+pattern k=7 2631045 MISSING
+pattern k=7 2631054 MISSING
+pattern k=7 2631405 MISSING
+pattern k=7 2631450 MISSING
+pattern k=7 2631504 MISSING
+pattern k=7 2631540 MISSING
+pattern k=7 2634015 MISSING
+pattern k=7 2634051 first_end=6372 first_start=6366
+pattern k=7 2634105 MISSING
+pattern k=7 2634150 first_end=33252 first_start=33246
+pattern k=7 2634501 MISSING
+pattern k=7 2634510 MISSING
+pattern k=7 2635014 MISSING
+pattern k=7 2635041 MISSING
+pattern k=7 2635104 MISSING
+pattern k=7 2635140 MISSING
+pattern k=7 2635401 MISSING
+pattern k=7 2635410 MISSING
+pattern k=7 2640135 MISSING
+pattern k=7 2640153 MISSING
+pattern k=7 2640315 MISSING
+pattern k=7 2640351 MISSING
+pattern k=7 2640513 MISSING
+pattern k=7 2640531 MISSING
+pattern k=7 2641035 MISSING
+pattern k=7 2641053 MISSING
+pattern k=7 2641305 MISSING
+pattern k=7 2641350 first_end=140645508 first_start=140645502
+pattern k=7 2641503 MISSING
+pattern k=7 2641530 MISSING
+pattern k=7 2643015 MISSING
+pattern k=7 2643051 first_end=104506482 first_start=104506476
+pattern k=7 2643105 MISSING
+pattern k=7 2643150 first_end=102004542 first_start=102004536
+pattern k=7 2643501 MISSING
+pattern k=7 2643510 MISSING
+pattern k=7 2645013 MISSING
+pattern k=7 2645031 MISSING
+pattern k=7 2645103 MISSING
+pattern k=7 2645130 MISSING
+pattern k=7 2645301 MISSING
+pattern k=7 2645310 MISSING
+pattern k=7 2650134 MISSING
+pattern k=7 2650143 MISSING
+pattern k=7 2650314 MISSING
+pattern k=7 2650341 MISSING
+pattern k=7 2650413 MISSING
+pattern k=7 2650431 MISSING
+pattern k=7 2651034 MISSING
+pattern k=7 2651043 MISSING
+pattern k=7 2651304 MISSING
+pattern k=7 2651340 MISSING
+pattern k=7 2651403 MISSING
+pattern k=7 2651430 MISSING
+pattern k=7 2653014 MISSING
+pattern k=7 2653041 MISSING
+pattern k=7 2653104 MISSING
+pattern k=7 2653140 MISSING
+pattern k=7 2653401 MISSING
+pattern k=7 2653410 MISSING
+pattern k=7 2654013 MISSING
+pattern k=7 2654031 MISSING
+pattern k=7 2654103 MISSING
+pattern k=7 2654130 MISSING
+pattern k=7 2654301 MISSING
+pattern k=7 2654310 MISSING
+pattern k=7 3012456 MISSING
+pattern k=7 3012465 MISSING
+pattern k=7 3012546 MISSING
+pattern k=7 3012564 MISSING
+pattern k=7 3012645 MISSING
+pattern k=7 3012654 MISSING
+pattern k=7 3014256 MISSING
+pattern k=7 3014265 MISSING
+pattern k=7 3014526 MISSING
+pattern k=7 3014562 MISSING
+pattern k=7 3014625 MISSING
+pattern k=7 3014652 MISSING
+pattern k=7 3015246 MISSING
+pattern k=7 3015264 MISSING
+pattern k=7 3015426 MISSING
+pattern k=7 3015462 MISSING
+pattern k=7 3015624 MISSING
+pattern k=7 3015642 MISSING
+pattern k=7 3016245 MISSING
+pattern k=7 3016254 MISSING
+pattern k=7 3016425 MISSING
+pattern k=7 3016452 MISSING
+pattern k=7 3016524 MISSING
+pattern k=7 3016542 MISSING
+pattern k=7 3021456 MISSING
+pattern k=7 3021465 MISSING
+pattern k=7 3021546 MISSING
+pattern k=7 3021564 MISSING
+pattern k=7 3021645 MISSING
+pattern k=7 3021654 MISSING
+pattern k=7 3024156 MISSING
+pattern k=7 3024165 MISSING
+pattern k=7 3024516 MISSING
+pattern k=7 3024561 MISSING
+pattern k=7 3024615 MISSING
+pattern k=7 3024651 MISSING
+pattern k=7 3025146 MISSING
+pattern k=7 3025164 MISSING
+pattern k=7 3025416 MISSING
+pattern k=7 3025461 MISSING
+pattern k=7 3025614 MISSING
+pattern k=7 3025641 MISSING
+pattern k=7 3026145 MISSING
+pattern k=7 3026154 MISSING
+pattern k=7 3026415 MISSING
+pattern k=7 3026451 MISSING
+pattern k=7 3026514 MISSING
+pattern k=7 3026541 MISSING
+pattern k=7 3041256 MISSING
+pattern k=7 3041265 MISSING
+pattern k=7 3041526 MISSING
+pattern k=7 3041562 MISSING
+pattern k=7 3041625 MISSING
+pattern k=7 3041652 MISSING
+pattern k=7 3042156 MISSING
+pattern k=7 3042165 MISSING
+pattern k=7 3042516 MISSING
+pattern k=7 3042561 MISSING
+pattern k=7 3042615 MISSING
+pattern k=7 3042651 MISSING
+pattern k=7 3045126 MISSING
+pattern k=7 3045162 MISSING
+pattern k=7 3045216 MISSING
+pattern k=7 3045261 MISSING
+pattern k=7 3045612 MISSING
+pattern k=7 3045621 MISSING
+pattern k=7 3046125 MISSING
+pattern k=7 3046152 first_end=179444270 first_start=179444264
+pattern k=7 3046215 MISSING
+pattern k=7 3046251 MISSING
+pattern k=7 3046512 MISSING
+pattern k=7 3046521 MISSING
+pattern k=7 3051246 MISSING
+pattern k=7 3051264 MISSING
+pattern k=7 3051426 first_end=667673 first_start=667667
+pattern k=7 3051462 MISSING
+pattern k=7 3051624 first_end=766485 first_start=766479
+pattern k=7 3051642 MISSING
+pattern k=7 3052146 MISSING
+pattern k=7 3052164 MISSING
+pattern k=7 3052416 first_end=1931 first_start=1925
+pattern k=7 3052461 MISSING
+pattern k=7 3052614 MISSING
+pattern k=7 3052641 MISSING
+pattern k=7 3054126 MISSING
+pattern k=7 3054162 MISSING
+pattern k=7 3054216 MISSING
+pattern k=7 3054261 MISSING
+pattern k=7 3054612 MISSING
+pattern k=7 3054621 MISSING
+pattern k=7 3056124 MISSING
+pattern k=7 3056142 MISSING
+pattern k=7 3056214 MISSING
+pattern k=7 3056241 MISSING
+pattern k=7 3056412 MISSING
+pattern k=7 3056421 MISSING
+pattern k=7 3061245 MISSING
+pattern k=7 3061254 MISSING
+pattern k=7 3061425 first_end=799805 first_start=799799
+pattern k=7 3061452 MISSING
+pattern k=7 3061524 first_end=473115 first_start=473109
+pattern k=7 3061542 MISSING
+pattern k=7 3062145 MISSING
+pattern k=7 3062154 MISSING
+pattern k=7 3062415 first_end=671 first_start=665
+pattern k=7 3062451 MISSING
+pattern k=7 3062514 MISSING
+pattern k=7 3062541 MISSING
+pattern k=7 3064125 MISSING
+pattern k=7 3064152 MISSING
+pattern k=7 3064215 MISSING
+pattern k=7 3064251 MISSING
+pattern k=7 3064512 MISSING
+pattern k=7 3064521 MISSING
+pattern k=7 3065124 MISSING
+pattern k=7 3065142 MISSING
+pattern k=7 3065214 MISSING
+pattern k=7 3065241 MISSING
+pattern k=7 3065412 MISSING
+pattern k=7 3065421 MISSING
+pattern k=7 3102456 MISSING
+pattern k=7 3102465 MISSING
+pattern k=7 3102546 MISSING
+pattern k=7 3102564 MISSING
+pattern k=7 3102645 MISSING
+pattern k=7 3102654 MISSING
+pattern k=7 3104256 MISSING
+pattern k=7 3104265 MISSING
+pattern k=7 3104526 MISSING
+pattern k=7 3104562 MISSING
+pattern k=7 3104625 MISSING
+pattern k=7 3104652 MISSING
+pattern k=7 3105246 MISSING
+pattern k=7 3105264 MISSING
+pattern k=7 3105426 MISSING
+pattern k=7 3105462 MISSING
+pattern k=7 3105624 MISSING
+pattern k=7 3105642 MISSING
+pattern k=7 3106245 MISSING
+pattern k=7 3106254 MISSING
+pattern k=7 3106425 MISSING
+pattern k=7 3106452 MISSING
+pattern k=7 3106524 MISSING
+pattern k=7 3106542 MISSING
+pattern k=7 3120456 MISSING
+pattern k=7 3120465 MISSING
+pattern k=7 3120546 MISSING
+pattern k=7 3120564 MISSING
+pattern k=7 3120645 MISSING
+pattern k=7 3120654 MISSING
+pattern k=7 3124056 MISSING
+pattern k=7 3124065 MISSING
+pattern k=7 3124506 MISSING
+pattern k=7 3124560 MISSING
+pattern k=7 3124605 MISSING
+pattern k=7 3124650 MISSING
+pattern k=7 3125046 MISSING
+pattern k=7 3125064 first_end=33038 first_start=33032
+pattern k=7 3125406 MISSING
+pattern k=7 3125460 MISSING
+pattern k=7 3125604 MISSING
+pattern k=7 3125640 MISSING
+pattern k=7 3126045 MISSING
+pattern k=7 3126054 first_end=87092 first_start=87086
+pattern k=7 3126405 MISSING
+pattern k=7 3126450 MISSING
+pattern k=7 3126504 MISSING
+pattern k=7 3126540 MISSING
+pattern k=7 3140256 MISSING
+pattern k=7 3140265 MISSING
+pattern k=7 3140526 MISSING
+pattern k=7 3140562 MISSING
+pattern k=7 3140625 first_end=669 first_start=663
+pattern k=7 3140652 MISSING
+pattern k=7 3142056 MISSING
+pattern k=7 3142065 MISSING
+pattern k=7 3142506 first_end=811 first_start=805
+pattern k=7 3142560 MISSING
+pattern k=7 3142605 first_end=13201 first_start=13195
+pattern k=7 3142650 MISSING
+pattern k=7 3145026 MISSING
+pattern k=7 3145062 first_end=21950 first_start=21944
+pattern k=7 3145206 MISSING
+pattern k=7 3145260 MISSING
+pattern k=7 3145602 MISSING
+pattern k=7 3145620 MISSING
+pattern k=7 3146025 MISSING
+pattern k=7 3146052 first_end=176720 first_start=176714
+pattern k=7 3146205 MISSING
+pattern k=7 3146250 MISSING
+pattern k=7 3146502 MISSING
+pattern k=7 3146520 MISSING
+pattern k=7 3150246 MISSING
+pattern k=7 3150264 MISSING
+pattern k=7 3150426 MISSING
+pattern k=7 3150462 MISSING
+pattern k=7 3150624 first_end=33 first_start=27
+pattern k=7 3150642 first_end=387855 first_start=387849
+pattern k=7 3152046 MISSING
+pattern k=7 3152064 MISSING
+pattern k=7 3152406 first_end=88661 first_start=88655
+pattern k=7 3152460 MISSING
+pattern k=7 3152604 MISSING
+pattern k=7 3152640 MISSING
+pattern k=7 3154026 MISSING
+pattern k=7 3154062 MISSING
+pattern k=7 3154206 MISSING
+pattern k=7 3154260 MISSING
+pattern k=7 3154602 MISSING
+pattern k=7 3154620 MISSING
+pattern k=7 3156024 MISSING
+pattern k=7 3156042 MISSING
+pattern k=7 3156204 MISSING
+pattern k=7 3156240 MISSING
+pattern k=7 3156402 MISSING
+pattern k=7 3156420 MISSING
+pattern k=7 3160245 MISSING
+pattern k=7 3160254 MISSING
+pattern k=7 3160425 first_end=4167 first_start=4161
+pattern k=7 3160452 MISSING
+pattern k=7 3160524 first_end=87 first_start=81
+pattern k=7 3160542 first_end=27495 first_start=27489
+pattern k=7 3162045 MISSING
+pattern k=7 3162054 MISSING
+pattern k=7 3162405 first_end=1710281 first_start=1710275
+pattern k=7 3162450 MISSING
+pattern k=7 3162504 MISSING
+pattern k=7 3162540 MISSING
+pattern k=7 3164025 MISSING
+pattern k=7 3164052 MISSING
+pattern k=7 3164205 MISSING
+pattern k=7 3164250 MISSING
+pattern k=7 3164502 MISSING
+pattern k=7 3164520 MISSING
+pattern k=7 3165024 MISSING
+pattern k=7 3165042 MISSING
+pattern k=7 3165204 MISSING
+pattern k=7 3165240 MISSING
+pattern k=7 3165402 MISSING
+pattern k=7 3165420 MISSING
+pattern k=7 3201456 MISSING
+pattern k=7 3201465 MISSING
+pattern k=7 3201546 MISSING
+pattern k=7 3201564 MISSING
+pattern k=7 3201645 MISSING
+pattern k=7 3201654 MISSING
+pattern k=7 3204156 MISSING
+pattern k=7 3204165 MISSING
+pattern k=7 3204516 MISSING
+pattern k=7 3204561 MISSING
+pattern k=7 3204615 MISSING
+pattern k=7 3204651 MISSING
+pattern k=7 3205146 MISSING
+pattern k=7 3205164 first_end=104506484 first_start=104506478
+pattern k=7 3205416 MISSING
+pattern k=7 3205461 MISSING
+pattern k=7 3205614 MISSING
+pattern k=7 3205641 MISSING
+pattern k=7 3206145 MISSING
+pattern k=7 3206154 MISSING
+pattern k=7 3206415 MISSING
+pattern k=7 3206451 MISSING
+pattern k=7 3206514 MISSING
+pattern k=7 3206541 MISSING
+pattern k=7 3210456 MISSING
+pattern k=7 3210465 MISSING
+pattern k=7 3210546 MISSING
+pattern k=7 3210564 MISSING
+pattern k=7 3210645 MISSING
+pattern k=7 3210654 MISSING
+pattern k=7 3214056 MISSING
+pattern k=7 3214065 MISSING
+pattern k=7 3214506 MISSING
+pattern k=7 3214560 MISSING
+pattern k=7 3214605 MISSING
+pattern k=7 3214650 MISSING
+pattern k=7 3215046 MISSING
+pattern k=7 3215064 first_end=9014 first_start=9008
+pattern k=7 3215406 MISSING
+pattern k=7 3215460 MISSING
+pattern k=7 3215604 MISSING
+pattern k=7 3215640 MISSING
+pattern k=7 3216045 MISSING
+pattern k=7 3216054 first_end=48284 first_start=48278
+pattern k=7 3216405 MISSING
+pattern k=7 3216450 MISSING
+pattern k=7 3216504 MISSING
+pattern k=7 3216540 MISSING
+pattern k=7 3240156 MISSING
+pattern k=7 3240165 MISSING
+pattern k=7 3240516 MISSING
+pattern k=7 3240561 MISSING
+pattern k=7 3240615 first_end=4239 first_start=4233
+pattern k=7 3240651 MISSING
+pattern k=7 3241056 MISSING
+pattern k=7 3241065 MISSING
+pattern k=7 3241506 first_end=601 first_start=595
+pattern k=7 3241560 MISSING
+pattern k=7 3241605 first_end=18871 first_start=18865
+pattern k=7 3241650 MISSING
+pattern k=7 3245016 MISSING
+pattern k=7 3245061 first_end=530 first_start=524
+pattern k=7 3245106 MISSING
+pattern k=7 3245160 first_end=101150 first_start=101144
+pattern k=7 3245601 MISSING
+pattern k=7 3245610 MISSING
+pattern k=7 3246015 MISSING
+pattern k=7 3246051 first_end=1370 first_start=1364
+pattern k=7 3246105 MISSING
+pattern k=7 3246150 first_end=44660 first_start=44654
+pattern k=7 3246501 MISSING
+pattern k=7 3246510 MISSING
+pattern k=7 3250146 MISSING
+pattern k=7 3250164 MISSING
+pattern k=7 3250416 MISSING
+pattern k=7 3250461 MISSING
+pattern k=7 3250614 first_end=81 first_start=75
+pattern k=7 3250641 MISSING
+pattern k=7 3251046 MISSING
+pattern k=7 3251064 MISSING
+pattern k=7 3251406 MISSING
+pattern k=7 3251460 MISSING
+pattern k=7 3251604 first_end=771 first_start=765
+pattern k=7 3251640 MISSING
+pattern k=7 3254016 MISSING
+pattern k=7 3254061 MISSING
+pattern k=7 3254106 MISSING
+pattern k=7 3254160 MISSING
+pattern k=7 3254601 MISSING
+pattern k=7 3254610 MISSING
+pattern k=7 3256014 MISSING
+pattern k=7 3256041 MISSING
+pattern k=7 3256104 MISSING
+pattern k=7 3256140 MISSING
+pattern k=7 3256401 MISSING
+pattern k=7 3256410 MISSING
+pattern k=7 3260145 MISSING
+pattern k=7 3260154 MISSING
+pattern k=7 3260415 first_end=20127 first_start=20121
+pattern k=7 3260451 MISSING
+pattern k=7 3260514 first_end=51 first_start=45
+pattern k=7 3260541 MISSING
+pattern k=7 3261045 MISSING
+pattern k=7 3261054 MISSING
+pattern k=7 3261405 MISSING
+pattern k=7 3261450 MISSING
+pattern k=7 3261504 first_end=5391 first_start=5385
+pattern k=7 3261540 MISSING
+pattern k=7 3264015 MISSING
+pattern k=7 3264051 MISSING
+pattern k=7 3264105 MISSING
+pattern k=7 3264150 MISSING
+pattern k=7 3264501 MISSING
+pattern k=7 3264510 MISSING
+pattern k=7 3265014 MISSING
+pattern k=7 3265041 MISSING
+pattern k=7 3265104 MISSING
+pattern k=7 3265140 MISSING
+pattern k=7 3265401 MISSING
+pattern k=7 3265410 MISSING
+pattern k=7 3401256 MISSING
+pattern k=7 3401265 MISSING
+pattern k=7 3401526 MISSING
+pattern k=7 3401562 MISSING
+pattern k=7 3401625 MISSING
+pattern k=7 3401652 MISSING
+pattern k=7 3402156 MISSING
+pattern k=7 3402165 MISSING
+pattern k=7 3402516 MISSING
+pattern k=7 3402561 MISSING
+pattern k=7 3402615 MISSING
+pattern k=7 3402651 MISSING
+pattern k=7 3405126 MISSING
+pattern k=7 3405162 first_end=5324 first_start=5318
+pattern k=7 3405216 MISSING
+pattern k=7 3405261 MISSING
+pattern k=7 3405612 MISSING
+pattern k=7 3405621 MISSING
+pattern k=7 3406125 MISSING
+pattern k=7 3406152 first_end=3224 first_start=3218
+pattern k=7 3406215 MISSING
+pattern k=7 3406251 first_end=4240 first_start=4234
+pattern k=7 3406512 MISSING
+pattern k=7 3406521 MISSING
+pattern k=7 3410256 MISSING
+pattern k=7 3410265 MISSING
+pattern k=7 3410526 MISSING
+pattern k=7 3410562 MISSING
+pattern k=7 3410625 MISSING
+pattern k=7 3410652 MISSING
+pattern k=7 3412056 MISSING
+pattern k=7 3412065 MISSING
+pattern k=7 3412506 MISSING
+pattern k=7 3412560 MISSING
+pattern k=7 3412605 MISSING
+pattern k=7 3412650 MISSING
+pattern k=7 3415026 MISSING
+pattern k=7 3415062 first_end=224 first_start=218
+pattern k=7 3415206 MISSING
+pattern k=7 3415260 MISSING
+pattern k=7 3415602 MISSING
+pattern k=7 3415620 MISSING
+pattern k=7 3416025 MISSING
+pattern k=7 3416052 first_end=494 first_start=488
+pattern k=7 3416205 MISSING
+pattern k=7 3416250 first_end=1303120 first_start=1303114
+pattern k=7 3416502 MISSING
+pattern k=7 3416520 MISSING
+pattern k=7 3420156 MISSING
+pattern k=7 3420165 MISSING
+pattern k=7 3420516 MISSING
+pattern k=7 3420561 MISSING
+pattern k=7 3420615 MISSING
+pattern k=7 3420651 MISSING
+pattern k=7 3421056 MISSING
+pattern k=7 3421065 MISSING
+pattern k=7 3421506 MISSING
+pattern k=7 3421560 MISSING
+pattern k=7 3421605 MISSING
+pattern k=7 3421650 MISSING
+pattern k=7 3425016 MISSING
+pattern k=7 3425061 first_end=140 first_start=134
+pattern k=7 3425106 MISSING
+pattern k=7 3425160 first_end=2660 first_start=2654
+pattern k=7 3425601 MISSING
+pattern k=7 3425610 MISSING
+pattern k=7 3426015 MISSING
+pattern k=7 3426051 first_end=680 first_start=674
+pattern k=7 3426105 MISSING
+pattern k=7 3426150 first_end=15470 first_start=15464
+pattern k=7 3426501 MISSING
+pattern k=7 3426510 MISSING
+pattern k=7 3450126 MISSING
+pattern k=7 3450162 MISSING
+pattern k=7 3450216 MISSING
+pattern k=7 3450261 MISSING
+pattern k=7 3450612 first_end=119301 first_start=119295
+pattern k=7 3450621 MISSING
+pattern k=7 3451026 MISSING
+pattern k=7 3451062 MISSING
+pattern k=7 3451206 MISSING
+pattern k=7 3451260 MISSING
+pattern k=7 3451602 MISSING
+pattern k=7 3451620 MISSING
+pattern k=7 3452016 MISSING
+pattern k=7 3452061 MISSING
+pattern k=7 3452106 MISSING
+pattern k=7 3452160 MISSING
+pattern k=7 3452601 MISSING
+pattern k=7 3452610 MISSING
+pattern k=7 3456012 MISSING
+pattern k=7 3456021 MISSING
+pattern k=7 3456102 MISSING
+pattern k=7 3456120 MISSING
+pattern k=7 3456201 MISSING
+pattern k=7 3456210 MISSING
+pattern k=7 3460125 MISSING
+pattern k=7 3460152 MISSING
+pattern k=7 3460215 MISSING
+pattern k=7 3460251 MISSING
+pattern k=7 3460512 first_end=81081 first_start=81075
+pattern k=7 3460521 MISSING
+pattern k=7 3461025 MISSING
+pattern k=7 3461052 MISSING
+pattern k=7 3461205 MISSING
+pattern k=7 3461250 MISSING
+pattern k=7 3461502 MISSING
+pattern k=7 3461520 MISSING
+pattern k=7 3462015 MISSING
+pattern k=7 3462051 MISSING
+pattern k=7 3462105 MISSING
+pattern k=7 3462150 MISSING
+pattern k=7 3462501 MISSING
+pattern k=7 3462510 MISSING
+pattern k=7 3465012 MISSING
+pattern k=7 3465021 MISSING
+pattern k=7 3465102 MISSING
+pattern k=7 3465120 MISSING
+pattern k=7 3465201 MISSING
+pattern k=7 3465210 MISSING
+pattern k=7 3501246 MISSING
+pattern k=7 3501264 MISSING
+pattern k=7 3501426 MISSING
+pattern k=7 3501462 MISSING
+pattern k=7 3501624 MISSING
+pattern k=7 3501642 MISSING
+pattern k=7 3502146 MISSING
+pattern k=7 3502164 MISSING
+pattern k=7 3502416 MISSING
+pattern k=7 3502461 MISSING
+pattern k=7 3502614 MISSING
+pattern k=7 3502641 MISSING
+pattern k=7 3504126 MISSING
+pattern k=7 3504162 MISSING
+pattern k=7 3504216 MISSING
+pattern k=7 3504261 MISSING
+pattern k=7 3504612 MISSING
+pattern k=7 3504621 MISSING
+pattern k=7 3506124 first_end=3004 first_start=2998
+pattern k=7 3506142 first_end=112 first_start=106
+pattern k=7 3506214 first_end=74614 first_start=74608
+pattern k=7 3506241 first_end=100 first_start=94
+pattern k=7 3506412 first_end=164704 first_start=164698
+pattern k=7 3506421 first_end=4390 first_start=4384
+pattern k=7 3510246 MISSING
+pattern k=7 3510264 MISSING
+pattern k=7 3510426 MISSING
+pattern k=7 3510462 MISSING
+pattern k=7 3510624 MISSING
+pattern k=7 3510642 MISSING
+pattern k=7 3512046 MISSING
+pattern k=7 3512064 MISSING
+pattern k=7 3512406 MISSING
+pattern k=7 3512460 MISSING
+pattern k=7 3512604 MISSING
+pattern k=7 3512640 MISSING
+pattern k=7 3514026 MISSING
+pattern k=7 3514062 first_end=8858 first_start=8852
+pattern k=7 3514206 MISSING
+pattern k=7 3514260 MISSING
+pattern k=7 3514602 MISSING
+pattern k=7 3514620 MISSING
+pattern k=7 3516024 first_end=72529822 first_start=72529816
+pattern k=7 3516042 first_end=2662 first_start=2656
+pattern k=7 3516204 MISSING
+pattern k=7 3516240 first_end=3640 first_start=3634
+pattern k=7 3516402 MISSING
+pattern k=7 3516420 first_end=81623620 first_start=81623614
+pattern k=7 3520146 MISSING
+pattern k=7 3520164 MISSING
+pattern k=7 3520416 MISSING
+pattern k=7 3520461 MISSING
+pattern k=7 3520614 MISSING
+pattern k=7 3520641 MISSING
+pattern k=7 3521046 MISSING
+pattern k=7 3521064 MISSING
+pattern k=7 3521406 MISSING
+pattern k=7 3521460 MISSING
+pattern k=7 3521604 MISSING
+pattern k=7 3521640 MISSING
+pattern k=7 3524016 MISSING
+pattern k=7 3524061 first_end=4028 first_start=4022
+pattern k=7 3524106 MISSING
+pattern k=7 3524160 MISSING
+pattern k=7 3524601 MISSING
+pattern k=7 3524610 MISSING
+pattern k=7 3526014 MISSING
+pattern k=7 3526041 first_end=527528 first_start=527522
+pattern k=7 3526104 MISSING
+pattern k=7 3526140 MISSING
+pattern k=7 3526401 MISSING
+pattern k=7 3526410 MISSING
+pattern k=7 3540126 MISSING
+pattern k=7 3540162 MISSING
+pattern k=7 3540216 MISSING
+pattern k=7 3540261 MISSING
+pattern k=7 3540612 MISSING
+pattern k=7 3540621 MISSING
+pattern k=7 3541026 MISSING
+pattern k=7 3541062 MISSING
+pattern k=7 3541206 MISSING
+pattern k=7 3541260 MISSING
+pattern k=7 3541602 MISSING
+pattern k=7 3541620 MISSING
+pattern k=7 3542016 MISSING
+pattern k=7 3542061 MISSING
+pattern k=7 3542106 MISSING
+pattern k=7 3542160 MISSING
+pattern k=7 3542601 MISSING
+pattern k=7 3542610 MISSING
+pattern k=7 3546012 MISSING
+pattern k=7 3546021 MISSING
+pattern k=7 3546102 MISSING
+pattern k=7 3546120 MISSING
+pattern k=7 3546201 MISSING
+pattern k=7 3546210 MISSING
+pattern k=7 3560124 MISSING
+pattern k=7 3560142 MISSING
+pattern k=7 3560214 MISSING
+pattern k=7 3560241 MISSING
+pattern k=7 3560412 MISSING
+pattern k=7 3560421 MISSING
+pattern k=7 3561024 MISSING
+pattern k=7 3561042 MISSING
+pattern k=7 3561204 MISSING
+pattern k=7 3561240 MISSING
+pattern k=7 3561402 MISSING
+pattern k=7 3561420 MISSING
+pattern k=7 3562014 MISSING
+pattern k=7 3562041 MISSING
+pattern k=7 3562104 MISSING
+pattern k=7 3562140 MISSING
+pattern k=7 3562401 MISSING
+pattern k=7 3562410 MISSING
+pattern k=7 3564012 MISSING
+pattern k=7 3564021 MISSING
+pattern k=7 3564102 MISSING
+pattern k=7 3564120 MISSING
+pattern k=7 3564201 MISSING
+pattern k=7 3564210 MISSING
+pattern k=7 3601245 MISSING
+pattern k=7 3601254 first_end=37182148 first_start=37182142
+pattern k=7 3601425 MISSING
+pattern k=7 3601452 MISSING
+pattern k=7 3601524 MISSING
+pattern k=7 3601542 MISSING
+pattern k=7 3602145 MISSING
+pattern k=7 3602154 first_end=46881838 first_start=46881832
+pattern k=7 3602415 MISSING
+pattern k=7 3602451 MISSING
+pattern k=7 3602514 MISSING
+pattern k=7 3602541 MISSING
+pattern k=7 3604125 MISSING
+pattern k=7 3604152 first_end=18658 first_start=18652
+pattern k=7 3604215 MISSING
+pattern k=7 3604251 first_end=14248 first_start=14242
+pattern k=7 3604512 MISSING
+pattern k=7 3604521 MISSING
+pattern k=7 3605124 first_end=5314 first_start=5308
+pattern k=7 3605142 first_end=322 first_start=316
+pattern k=7 3605214 first_end=210274 first_start=210268
+pattern k=7 3605241 first_end=418 first_start=412
+pattern k=7 3605412 first_end=27028 first_start=27022
+pattern k=7 3605421 first_end=171718 first_start=171712
+pattern k=7 3610245 MISSING
+pattern k=7 3610254 MISSING
+pattern k=7 3610425 MISSING
+pattern k=7 3610452 MISSING
+pattern k=7 3610524 MISSING
+pattern k=7 3610542 MISSING
+pattern k=7 3612045 MISSING
+pattern k=7 3612054 MISSING
+pattern k=7 3612405 MISSING
+pattern k=7 3612450 MISSING
+pattern k=7 3612504 MISSING
+pattern k=7 3612540 MISSING
+pattern k=7 3614025 MISSING
+pattern k=7 3614052 MISSING
+pattern k=7 3614205 MISSING
+pattern k=7 3614250 MISSING
+pattern k=7 3614502 MISSING
+pattern k=7 3614520 MISSING
+pattern k=7 3615024 first_end=33731062 first_start=33731056
+pattern k=7 3615042 first_end=5392 first_start=5386
+pattern k=7 3615204 MISSING
+pattern k=7 3615240 first_end=568480 first_start=568474
+pattern k=7 3615402 MISSING
+pattern k=7 3615420 MISSING
+pattern k=7 3620145 MISSING
+pattern k=7 3620154 MISSING
+pattern k=7 3620415 MISSING
+pattern k=7 3620451 MISSING
+pattern k=7 3620514 MISSING
+pattern k=7 3620541 MISSING
+pattern k=7 3621045 MISSING
+pattern k=7 3621054 MISSING
+pattern k=7 3621405 MISSING
+pattern k=7 3621450 MISSING
+pattern k=7 3621504 MISSING
+pattern k=7 3621540 MISSING
+pattern k=7 3624015 MISSING
+pattern k=7 3624051 MISSING
+pattern k=7 3624105 MISSING
+pattern k=7 3624150 MISSING
+pattern k=7 3624501 MISSING
+pattern k=7 3624510 MISSING
+pattern k=7 3625014 MISSING
+pattern k=7 3625041 MISSING
+pattern k=7 3625104 MISSING
+pattern k=7 3625140 MISSING
+pattern k=7 3625401 MISSING
+pattern k=7 3625410 MISSING
+pattern k=7 3640125 MISSING
+pattern k=7 3640152 MISSING
+pattern k=7 3640215 MISSING
+pattern k=7 3640251 MISSING
+pattern k=7 3640512 MISSING
+pattern k=7 3640521 MISSING
+pattern k=7 3641025 MISSING
+pattern k=7 3641052 MISSING
+pattern k=7 3641205 MISSING
+pattern k=7 3641250 MISSING
+pattern k=7 3641502 MISSING
+pattern k=7 3641520 MISSING
+pattern k=7 3642015 MISSING
+pattern k=7 3642051 MISSING
+pattern k=7 3642105 MISSING
+pattern k=7 3642150 MISSING
+pattern k=7 3642501 MISSING
+pattern k=7 3642510 MISSING
+pattern k=7 3645012 MISSING
+pattern k=7 3645021 MISSING
+pattern k=7 3645102 MISSING
+pattern k=7 3645120 MISSING
+pattern k=7 3645201 MISSING
+pattern k=7 3645210 MISSING
+pattern k=7 3650124 MISSING
+pattern k=7 3650142 MISSING
+pattern k=7 3650214 MISSING
+pattern k=7 3650241 MISSING
+pattern k=7 3650412 MISSING
+pattern k=7 3650421 MISSING
+pattern k=7 3651024 MISSING
+pattern k=7 3651042 MISSING
+pattern k=7 3651204 MISSING
+pattern k=7 3651240 MISSING
+pattern k=7 3651402 MISSING
+pattern k=7 3651420 MISSING
+pattern k=7 3652014 MISSING
+pattern k=7 3652041 MISSING
+pattern k=7 3652104 MISSING
+pattern k=7 3652140 MISSING
+pattern k=7 3652401 MISSING
+pattern k=7 3652410 MISSING
+pattern k=7 3654012 MISSING
+pattern k=7 3654021 MISSING
+pattern k=7 3654102 MISSING
+pattern k=7 3654120 MISSING
+pattern k=7 3654201 MISSING
+pattern k=7 3654210 MISSING
+pattern k=7 4012356 MISSING
+pattern k=7 4012365 MISSING
+pattern k=7 4012536 MISSING
+pattern k=7 4012563 MISSING
+pattern k=7 4012635 MISSING
+pattern k=7 4012653 MISSING
+pattern k=7 4013256 MISSING
+pattern k=7 4013265 MISSING
+pattern k=7 4013526 MISSING
+pattern k=7 4013562 MISSING
+pattern k=7 4013625 MISSING
+pattern k=7 4013652 MISSING
+pattern k=7 4015236 MISSING
+pattern k=7 4015263 MISSING
+pattern k=7 4015326 MISSING
+pattern k=7 4015362 MISSING
+pattern k=7 4015623 MISSING
+pattern k=7 4015632 MISSING
+pattern k=7 4016235 MISSING
+pattern k=7 4016253 MISSING
+pattern k=7 4016325 MISSING
+pattern k=7 4016352 MISSING
+pattern k=7 4016523 MISSING
+pattern k=7 4016532 MISSING
+pattern k=7 4021356 MISSING
+pattern k=7 4021365 MISSING
+pattern k=7 4021536 MISSING
+pattern k=7 4021563 MISSING
+pattern k=7 4021635 MISSING
+pattern k=7 4021653 MISSING
+pattern k=7 4023156 MISSING
+pattern k=7 4023165 MISSING
+pattern k=7 4023516 MISSING
+pattern k=7 4023561 MISSING
+pattern k=7 4023615 MISSING
+pattern k=7 4023651 MISSING
+pattern k=7 4025136 MISSING
+pattern k=7 4025163 MISSING
+pattern k=7 4025316 MISSING
+pattern k=7 4025361 MISSING
+pattern k=7 4025613 MISSING
+pattern k=7 4025631 MISSING
+pattern k=7 4026135 MISSING
+pattern k=7 4026153 MISSING
+pattern k=7 4026315 MISSING
+pattern k=7 4026351 MISSING
+pattern k=7 4026513 MISSING
+pattern k=7 4026531 MISSING
+pattern k=7 4031256 MISSING
+pattern k=7 4031265 MISSING
+pattern k=7 4031526 MISSING
+pattern k=7 4031562 MISSING
+pattern k=7 4031625 MISSING
+pattern k=7 4031652 MISSING
+pattern k=7 4032156 MISSING
+pattern k=7 4032165 MISSING
+pattern k=7 4032516 first_end=2586589 first_start=2586583
+pattern k=7 4032561 MISSING
+pattern k=7 4032615 first_end=1055059 first_start=1055053
+pattern k=7 4032651 MISSING
+pattern k=7 4035126 MISSING
+pattern k=7 4035162 MISSING
+pattern k=7 4035216 MISSING
+pattern k=7 4035261 MISSING
+pattern k=7 4035612 MISSING
+pattern k=7 4035621 MISSING
+pattern k=7 4036125 MISSING
+pattern k=7 4036152 first_end=111546440 first_start=111546434
+pattern k=7 4036215 MISSING
+pattern k=7 4036251 MISSING
+pattern k=7 4036512 MISSING
+pattern k=7 4036521 MISSING
+pattern k=7 4051236 first_end=1487 first_start=1481
+pattern k=7 4051263 MISSING
+pattern k=7 4051326 first_end=23 first_start=17
+pattern k=7 4051362 MISSING
+pattern k=7 4051623 first_end=1545 first_start=1539
+pattern k=7 4051632 first_end=34515 first_start=34509
+pattern k=7 4052136 first_end=3467 first_start=3461
+pattern k=7 4052163 MISSING
+pattern k=7 4052316 first_end=71 first_start=65
+pattern k=7 4052361 MISSING
+pattern k=7 4052613 MISSING
+pattern k=7 4052631 MISSING
+pattern k=7 4053126 first_end=1787 first_start=1781
+pattern k=7 4053162 MISSING
+pattern k=7 4053216 first_end=827 first_start=821
+pattern k=7 4053261 MISSING
+pattern k=7 4053612 MISSING
+pattern k=7 4053621 MISSING
+pattern k=7 4056123 MISSING
+pattern k=7 4056132 MISSING
+pattern k=7 4056213 MISSING
+pattern k=7 4056231 MISSING
+pattern k=7 4056312 MISSING
+pattern k=7 4056321 MISSING
+pattern k=7 4061235 first_end=8417 first_start=8411
+pattern k=7 4061253 MISSING
+pattern k=7 4061325 first_end=377 first_start=371
+pattern k=7 4061352 MISSING
+pattern k=7 4061523 first_end=3225 first_start=3219
+pattern k=7 4061532 first_end=16665 first_start=16659
+pattern k=7 4062135 first_end=8927 first_start=8921
+pattern k=7 4062153 MISSING
+pattern k=7 4062315 first_end=161 first_start=155
+pattern k=7 4062351 MISSING
+pattern k=7 4062513 MISSING
+pattern k=7 4062531 MISSING
+pattern k=7 4063125 first_end=6617 first_start=6611
+pattern k=7 4063152 MISSING
+pattern k=7 4063215 first_end=11507 first_start=11501
+pattern k=7 4063251 MISSING
+pattern k=7 4063512 MISSING
+pattern k=7 4063521 MISSING
+pattern k=7 4065123 MISSING
+pattern k=7 4065132 MISSING
+pattern k=7 4065213 MISSING
+pattern k=7 4065231 MISSING
+pattern k=7 4065312 MISSING
+pattern k=7 4065321 MISSING
+pattern k=7 4102356 MISSING
+pattern k=7 4102365 MISSING
+pattern k=7 4102536 MISSING
+pattern k=7 4102563 MISSING
+pattern k=7 4102635 MISSING
+pattern k=7 4102653 MISSING
+pattern k=7 4103256 MISSING
+pattern k=7 4103265 MISSING
+pattern k=7 4103526 MISSING
+pattern k=7 4103562 MISSING
+pattern k=7 4103625 MISSING
+pattern k=7 4103652 MISSING
+pattern k=7 4105236 MISSING
+pattern k=7 4105263 MISSING
+pattern k=7 4105326 MISSING
+pattern k=7 4105362 MISSING
+pattern k=7 4105623 MISSING
+pattern k=7 4105632 MISSING
+pattern k=7 4106235 MISSING
+pattern k=7 4106253 MISSING
+pattern k=7 4106325 MISSING
+pattern k=7 4106352 MISSING
+pattern k=7 4106523 MISSING
+pattern k=7 4106532 MISSING
+pattern k=7 4120356 MISSING
+pattern k=7 4120365 MISSING
+pattern k=7 4120536 MISSING
+pattern k=7 4120563 MISSING
+pattern k=7 4120635 MISSING
+pattern k=7 4120653 MISSING
+pattern k=7 4123056 MISSING
+pattern k=7 4123065 MISSING
+pattern k=7 4123506 first_end=1489 first_start=1483
+pattern k=7 4123560 MISSING
+pattern k=7 4123605 first_end=5989 first_start=5983
+pattern k=7 4123650 MISSING
+pattern k=7 4125036 MISSING
+pattern k=7 4125063 first_end=113888 first_start=113882
+pattern k=7 4125306 MISSING
+pattern k=7 4125360 MISSING
+pattern k=7 4125603 MISSING
+pattern k=7 4125630 MISSING
+pattern k=7 4126035 MISSING
+pattern k=7 4126053 first_end=57062 first_start=57056
+pattern k=7 4126305 MISSING
+pattern k=7 4126350 MISSING
+pattern k=7 4126503 MISSING
+pattern k=7 4126530 MISSING
+pattern k=7 4130256 MISSING
+pattern k=7 4130265 MISSING
+pattern k=7 4130526 MISSING
+pattern k=7 4130562 MISSING
+pattern k=7 4130625 first_end=1929 first_start=1923
+pattern k=7 4130652 MISSING
+pattern k=7 4132056 MISSING
+pattern k=7 4132065 MISSING
+pattern k=7 4132506 first_end=61 first_start=55
+pattern k=7 4132560 MISSING
+pattern k=7 4132605 first_end=301 first_start=295
+pattern k=7 4132650 MISSING
+pattern k=7 4135026 MISSING
+pattern k=7 4135062 first_end=65840 first_start=65834
+pattern k=7 4135206 MISSING
+pattern k=7 4135260 MISSING
+pattern k=7 4135602 MISSING
+pattern k=7 4135620 MISSING
+pattern k=7 4136025 MISSING
+pattern k=7 4136052 first_end=15020 first_start=15014
+pattern k=7 4136205 MISSING
+pattern k=7 4136250 MISSING
+pattern k=7 4136502 MISSING
+pattern k=7 4136520 MISSING
+pattern k=7 4150236 first_end=33631523 first_start=33631517
+pattern k=7 4150263 MISSING
+pattern k=7 4150326 first_end=773 first_start=767
+pattern k=7 4150362 MISSING
+pattern k=7 4150623 first_end=189 first_start=183
+pattern k=7 4150632 first_end=315 first_start=309
+pattern k=7 4152036 MISSING
+pattern k=7 4152063 MISSING
+pattern k=7 4152306 first_end=911 first_start=905
+pattern k=7 4152360 MISSING
+pattern k=7 4152603 MISSING
+pattern k=7 4152630 MISSING
+pattern k=7 4153026 MISSING
+pattern k=7 4153062 MISSING
+pattern k=7 4153206 first_end=14707331 first_start=14707325
+pattern k=7 4153260 MISSING
+pattern k=7 4153602 MISSING
+pattern k=7 4153620 MISSING
+pattern k=7 4156023 MISSING
+pattern k=7 4156032 MISSING
+pattern k=7 4156203 MISSING
+pattern k=7 4156230 MISSING
+pattern k=7 4156302 MISSING
+pattern k=7 4156320 MISSING
+pattern k=7 4160235 MISSING
+pattern k=7 4160253 MISSING
+pattern k=7 4160325 first_end=597 first_start=591
+pattern k=7 4160352 MISSING
+pattern k=7 4160523 first_end=135 first_start=129
+pattern k=7 4160532 first_end=945 first_start=939
+pattern k=7 4162035 MISSING
+pattern k=7 4162053 MISSING
+pattern k=7 4162305 first_end=1541 first_start=1535
+pattern k=7 4162350 MISSING
+pattern k=7 4162503 MISSING
+pattern k=7 4162530 MISSING
+pattern k=7 4163025 MISSING
+pattern k=7 4163052 MISSING
+pattern k=7 4163205 first_end=81623621 first_start=81623615
+pattern k=7 4163250 MISSING
+pattern k=7 4163502 MISSING
+pattern k=7 4163520 MISSING
+pattern k=7 4165023 MISSING
+pattern k=7 4165032 MISSING
+pattern k=7 4165203 MISSING
+pattern k=7 4165230 MISSING
+pattern k=7 4165302 MISSING
+pattern k=7 4165320 MISSING
+pattern k=7 4201356 MISSING
+pattern k=7 4201365 MISSING
+pattern k=7 4201536 MISSING
+pattern k=7 4201563 MISSING
+pattern k=7 4201635 MISSING
+pattern k=7 4201653 MISSING
+pattern k=7 4203156 MISSING
+pattern k=7 4203165 MISSING
+pattern k=7 4203516 MISSING
+pattern k=7 4203561 MISSING
+pattern k=7 4203615 MISSING
+pattern k=7 4203651 MISSING
+pattern k=7 4205136 MISSING
+pattern k=7 4205163 MISSING
+pattern k=7 4205316 MISSING
+pattern k=7 4205361 MISSING
+pattern k=7 4205613 MISSING
+pattern k=7 4205631 MISSING
+pattern k=7 4206135 MISSING
+pattern k=7 4206153 first_end=119262434 first_start=119262428
+pattern k=7 4206315 MISSING
+pattern k=7 4206351 MISSING
+pattern k=7 4206513 MISSING
+pattern k=7 4206531 MISSING
+pattern k=7 4210356 MISSING
+pattern k=7 4210365 MISSING
+pattern k=7 4210536 MISSING
+pattern k=7 4210563 MISSING
+pattern k=7 4210635 MISSING
+pattern k=7 4210653 MISSING
+pattern k=7 4213056 MISSING
+pattern k=7 4213065 MISSING
+pattern k=7 4213506 first_end=3469 first_start=3463
+pattern k=7 4213560 MISSING
+pattern k=7 4213605 first_end=1369 first_start=1363
+pattern k=7 4213650 MISSING
+pattern k=7 4215036 MISSING
+pattern k=7 4215063 first_end=39044 first_start=39038
+pattern k=7 4215306 MISSING
+pattern k=7 4215360 MISSING
+pattern k=7 4215603 MISSING
+pattern k=7 4215630 MISSING
+pattern k=7 4216035 MISSING
+pattern k=7 4216053 first_end=27494 first_start=27488
+pattern k=7 4216305 MISSING
+pattern k=7 4216350 MISSING
+pattern k=7 4216503 MISSING
+pattern k=7 4216530 MISSING
+pattern k=7 4230156 MISSING
+pattern k=7 4230165 MISSING
+pattern k=7 4230516 first_end=2383 first_start=2377
+pattern k=7 4230561 MISSING
+pattern k=7 4230615 first_end=5919 first_start=5913
+pattern k=7 4230651 MISSING
+pattern k=7 4231056 MISSING
+pattern k=7 4231065 MISSING
+pattern k=7 4231506 first_end=43 first_start=37
+pattern k=7 4231560 MISSING
+pattern k=7 4231605 first_end=91 first_start=85
+pattern k=7 4231650 MISSING
+pattern k=7 4235016 MISSING
+pattern k=7 4235061 first_end=740 first_start=734
+pattern k=7 4235106 MISSING
+pattern k=7 4235160 first_end=22610 first_start=22604
+pattern k=7 4235601 MISSING
+pattern k=7 4235610 MISSING
+pattern k=7 4236015 MISSING
+pattern k=7 4236051 first_end=2150 first_start=2144
+pattern k=7 4236105 MISSING
+pattern k=7 4236150 first_end=1820 first_start=1814
+pattern k=7 4236501 MISSING
+pattern k=7 4236510 MISSING
+pattern k=7 4250136 MISSING
+pattern k=7 4250163 MISSING
+pattern k=7 4250316 MISSING
+pattern k=7 4250361 MISSING
+pattern k=7 4250613 first_end=273 first_start=267
+pattern k=7 4250631 first_end=4389 first_start=4383
+pattern k=7 4251036 MISSING
+pattern k=7 4251063 MISSING
+pattern k=7 4251306 MISSING
+pattern k=7 4251360 MISSING
+pattern k=7 4251603 first_end=707421 first_start=707415
+pattern k=7 4251630 MISSING
+pattern k=7 4253016 MISSING
+pattern k=7 4253061 MISSING
+pattern k=7 4253106 MISSING
+pattern k=7 4253160 MISSING
+pattern k=7 4253601 MISSING
+pattern k=7 4253610 MISSING
+pattern k=7 4256013 MISSING
+pattern k=7 4256031 MISSING
+pattern k=7 4256103 MISSING
+pattern k=7 4256130 MISSING
+pattern k=7 4256301 MISSING
+pattern k=7 4256310 MISSING
+pattern k=7 4260135 MISSING
+pattern k=7 4260153 MISSING
+pattern k=7 4260315 first_end=14247 first_start=14241
+pattern k=7 4260351 MISSING
+pattern k=7 4260513 first_end=507 first_start=501
+pattern k=7 4260531 first_end=27027 first_start=27021
+pattern k=7 4261035 MISSING
+pattern k=7 4261053 MISSING
+pattern k=7 4261305 MISSING
+pattern k=7 4261350 MISSING
+pattern k=7 4261503 first_end=646647 first_start=646641
+pattern k=7 4261530 first_end=140645505 first_start=140645499
+pattern k=7 4263015 MISSING
+pattern k=7 4263051 MISSING
+pattern k=7 4263105 MISSING
+pattern k=7 4263150 MISSING
+pattern k=7 4263501 MISSING
+pattern k=7 4263510 MISSING
+pattern k=7 4265013 MISSING
+pattern k=7 4265031 MISSING
+pattern k=7 4265103 MISSING
+pattern k=7 4265130 MISSING
+pattern k=7 4265301 MISSING
+pattern k=7 4265310 MISSING
+pattern k=7 4301256 MISSING
+pattern k=7 4301265 MISSING
+pattern k=7 4301526 MISSING
+pattern k=7 4301562 MISSING
+pattern k=7 4301625 MISSING
+pattern k=7 4301652 MISSING
+pattern k=7 4302156 MISSING
+pattern k=7 4302165 MISSING
+pattern k=7 4302516 MISSING
+pattern k=7 4302561 MISSING
+pattern k=7 4302615 MISSING
+pattern k=7 4302651 MISSING
+pattern k=7 4305126 MISSING
+pattern k=7 4305162 first_end=58524470 first_start=58524464
+pattern k=7 4305216 MISSING
+pattern k=7 4305261 MISSING
+pattern k=7 4305612 MISSING
+pattern k=7 4305621 MISSING
+pattern k=7 4306125 MISSING
+pattern k=7 4306152 first_end=14707334 first_start=14707328
+pattern k=7 4306215 MISSING
+pattern k=7 4306251 first_end=50115070 first_start=50115064
+pattern k=7 4306512 MISSING
+pattern k=7 4306521 MISSING
+pattern k=7 4310256 MISSING
+pattern k=7 4310265 MISSING
+pattern k=7 4310526 MISSING
+pattern k=7 4310562 MISSING
+pattern k=7 4310625 MISSING
+pattern k=7 4310652 MISSING
+pattern k=7 4312056 MISSING
+pattern k=7 4312065 MISSING
+pattern k=7 4312506 first_end=1579 first_start=1573
+pattern k=7 4312560 MISSING
+pattern k=7 4312605 first_end=1819 first_start=1813
+pattern k=7 4312650 MISSING
+pattern k=7 4315026 MISSING
+pattern k=7 4315062 first_end=19100 first_start=19094
+pattern k=7 4315206 MISSING
+pattern k=7 4315260 MISSING
+pattern k=7 4315602 MISSING
+pattern k=7 4315620 MISSING
+pattern k=7 4316025 MISSING
+pattern k=7 4316052 first_end=4394 first_start=4388
+pattern k=7 4316205 MISSING
+pattern k=7 4316250 MISSING
+pattern k=7 4316502 MISSING
+pattern k=7 4316520 MISSING
+pattern k=7 4320156 MISSING
+pattern k=7 4320165 MISSING
+pattern k=7 4320516 MISSING
+pattern k=7 4320561 MISSING
+pattern k=7 4320615 first_end=14707333 first_start=14707327
+pattern k=7 4320651 MISSING
+pattern k=7 4321056 MISSING
+pattern k=7 4321065 MISSING
+pattern k=7 4321506 first_end=829 first_start=823
+pattern k=7 4321560 MISSING
+pattern k=7 4321605 first_end=3139 first_start=3133
+pattern k=7 4321650 MISSING
+pattern k=7 4325016 MISSING
+pattern k=7 4325061 first_end=830 first_start=824
+pattern k=7 4325106 MISSING
+pattern k=7 4325160 first_end=14630 first_start=14624
+pattern k=7 4325601 MISSING
+pattern k=7 4325610 MISSING
+pattern k=7 4326015 MISSING
+pattern k=7 4326051 first_end=950 first_start=944
+pattern k=7 4326105 MISSING
+pattern k=7 4326150 first_end=151130 first_start=151124
+pattern k=7 4326501 MISSING
+pattern k=7 4326510 MISSING
+pattern k=7 4350126 MISSING
+pattern k=7 4350162 MISSING
+pattern k=7 4350216 MISSING
+pattern k=7 4350261 MISSING
+pattern k=7 4350612 first_end=3003 first_start=2997
+pattern k=7 4350621 first_end=9009 first_start=9003
+pattern k=7 4351026 MISSING
+pattern k=7 4351062 MISSING
+pattern k=7 4351206 MISSING
+pattern k=7 4351260 MISSING
+pattern k=7 4351602 first_end=33631521 first_start=33631515
+pattern k=7 4351620 MISSING
+pattern k=7 4352016 MISSING
+pattern k=7 4352061 MISSING
+pattern k=7 4352106 MISSING
+pattern k=7 4352160 MISSING
+pattern k=7 4352601 MISSING
+pattern k=7 4352610 MISSING
+pattern k=7 4356012 MISSING
+pattern k=7 4356021 MISSING
+pattern k=7 4356102 MISSING
+pattern k=7 4356120 MISSING
+pattern k=7 4356201 MISSING
+pattern k=7 4356210 MISSING
+pattern k=7 4360125 MISSING
+pattern k=7 4360152 MISSING
+pattern k=7 4360215 first_end=46881837 first_start=46881831
+pattern k=7 4360251 MISSING
+pattern k=7 4360512 first_end=5313 first_start=5307
+pattern k=7 4360521 first_end=160797 first_start=160791
+pattern k=7 4361025 MISSING
+pattern k=7 4361052 MISSING
+pattern k=7 4361205 MISSING
+pattern k=7 4361250 MISSING
+pattern k=7 4361502 first_end=33731061 first_start=33731055
+pattern k=7 4361520 MISSING
+pattern k=7 4362015 MISSING
+pattern k=7 4362051 MISSING
+pattern k=7 4362105 MISSING
+pattern k=7 4362150 MISSING
+pattern k=7 4362501 MISSING
+pattern k=7 4362510 MISSING
+pattern k=7 4365012 MISSING
+pattern k=7 4365021 MISSING
+pattern k=7 4365102 MISSING
+pattern k=7 4365120 MISSING
+pattern k=7 4365201 MISSING
+pattern k=7 4365210 MISSING
+pattern k=7 4501236 MISSING
+pattern k=7 4501263 MISSING
+pattern k=7 4501326 MISSING
+pattern k=7 4501362 MISSING
+pattern k=7 4501623 MISSING
+pattern k=7 4501632 MISSING
+pattern k=7 4502136 MISSING
+pattern k=7 4502163 MISSING
+pattern k=7 4502316 MISSING
+pattern k=7 4502361 MISSING
+pattern k=7 4502613 MISSING
+pattern k=7 4502631 MISSING
+pattern k=7 4503126 MISSING
+pattern k=7 4503162 MISSING
+pattern k=7 4503216 MISSING
+pattern k=7 4503261 MISSING
+pattern k=7 4503612 MISSING
+pattern k=7 4503621 MISSING
+pattern k=7 4506123 first_end=129592 first_start=129586
+pattern k=7 4506132 first_end=111112 first_start=111106
+pattern k=7 4506213 first_end=393394 first_start=393388
+pattern k=7 4506231 first_end=46684 first_start=46678
+pattern k=7 4506312 first_end=153154 first_start=153148
+pattern k=7 4506321 first_end=9010 first_start=9004
+pattern k=7 4510236 MISSING
+pattern k=7 4510263 MISSING
+pattern k=7 4510326 MISSING
+pattern k=7 4510362 MISSING
+pattern k=7 4510623 MISSING
+pattern k=7 4510632 MISSING
+pattern k=7 4512036 MISSING
+pattern k=7 4512063 MISSING
+pattern k=7 4512306 MISSING
+pattern k=7 4512360 MISSING
+pattern k=7 4512603 MISSING
+pattern k=7 4512630 MISSING
+pattern k=7 4513026 MISSING
+pattern k=7 4513062 MISSING
+pattern k=7 4513206 MISSING
+pattern k=7 4513260 MISSING
+pattern k=7 4513602 MISSING
+pattern k=7 4513620 MISSING
+pattern k=7 4516023 first_end=33631522 first_start=33631516
+pattern k=7 4516032 first_end=121698292 first_start=121698286
+pattern k=7 4516203 MISSING
+pattern k=7 4516230 first_end=59181760 first_start=59181754
+pattern k=7 4516302 MISSING
+pattern k=7 4516320 first_end=14707330 first_start=14707324
+pattern k=7 4520136 MISSING
+pattern k=7 4520163 MISSING
+pattern k=7 4520316 MISSING
+pattern k=7 4520361 MISSING
+pattern k=7 4520613 MISSING
+pattern k=7 4520631 MISSING
+pattern k=7 4521036 MISSING
+pattern k=7 4521063 MISSING
+pattern k=7 4521306 MISSING
+pattern k=7 4521360 MISSING
+pattern k=7 4521603 MISSING
+pattern k=7 4521630 MISSING
+pattern k=7 4523016 MISSING
+pattern k=7 4523061 first_end=59814758 first_start=59814752
+pattern k=7 4523106 MISSING
+pattern k=7 4523160 MISSING
+pattern k=7 4523601 MISSING
+pattern k=7 4523610 MISSING
+pattern k=7 4526013 MISSING
+pattern k=7 4526031 MISSING
+pattern k=7 4526103 MISSING
+pattern k=7 4526130 MISSING
+pattern k=7 4526301 MISSING
+pattern k=7 4526310 MISSING
+pattern k=7 4530126 MISSING
+pattern k=7 4530162 MISSING
+pattern k=7 4530216 MISSING
+pattern k=7 4530261 MISSING
+pattern k=7 4530612 MISSING
+pattern k=7 4530621 MISSING
+pattern k=7 4531026 MISSING
+pattern k=7 4531062 MISSING
+pattern k=7 4531206 MISSING
+pattern k=7 4531260 MISSING
+pattern k=7 4531602 MISSING
+pattern k=7 4531620 MISSING
+pattern k=7 4532016 MISSING
+pattern k=7 4532061 first_end=185910728 first_start=185910722
+pattern k=7 4532106 MISSING
+pattern k=7 4532160 MISSING
+pattern k=7 4532601 MISSING
+pattern k=7 4532610 MISSING
+pattern k=7 4536012 MISSING
+pattern k=7 4536021 MISSING
+pattern k=7 4536102 MISSING
+pattern k=7 4536120 MISSING
+pattern k=7 4536201 MISSING
+pattern k=7 4536210 MISSING
+pattern k=7 4560123 MISSING
+pattern k=7 4560132 MISSING
+pattern k=7 4560213 MISSING
+pattern k=7 4560231 MISSING
+pattern k=7 4560312 MISSING
+pattern k=7 4560321 MISSING
+pattern k=7 4561023 MISSING
+pattern k=7 4561032 MISSING
+pattern k=7 4561203 MISSING
+pattern k=7 4561230 MISSING
+pattern k=7 4561302 MISSING
+pattern k=7 4561320 MISSING
+pattern k=7 4562013 MISSING
+pattern k=7 4562031 MISSING
+pattern k=7 4562103 MISSING
+pattern k=7 4562130 MISSING
+pattern k=7 4562301 MISSING
+pattern k=7 4562310 MISSING
+pattern k=7 4563012 MISSING
+pattern k=7 4563021 MISSING
+pattern k=7 4563102 MISSING
+pattern k=7 4563120 MISSING
+pattern k=7 4563201 MISSING
+pattern k=7 4563210 MISSING
+pattern k=7 4601235 MISSING
+pattern k=7 4601253 MISSING
+pattern k=7 4601325 MISSING
+pattern k=7 4601352 MISSING
+pattern k=7 4601523 MISSING
+pattern k=7 4601532 MISSING
+pattern k=7 4602135 MISSING
+pattern k=7 4602153 MISSING
+pattern k=7 4602315 MISSING
+pattern k=7 4602351 MISSING
+pattern k=7 4602513 MISSING
+pattern k=7 4602531 MISSING
+pattern k=7 4603125 MISSING
+pattern k=7 4603152 MISSING
+pattern k=7 4603215 MISSING
+pattern k=7 4603251 MISSING
+pattern k=7 4603512 MISSING
+pattern k=7 4603521 MISSING
+pattern k=7 4605123 first_end=13168 first_start=13162
+pattern k=7 4605132 first_end=250174 first_start=250168
+pattern k=7 4605213 first_end=408178 first_start=408172
+pattern k=7 4605231 first_end=106744 first_start=106738
+pattern k=7 4605312 first_end=212668 first_start=212662
+pattern k=7 4605321 first_end=160798 first_start=160792
+pattern k=7 4610235 MISSING
+pattern k=7 4610253 MISSING
+pattern k=7 4610325 MISSING
+pattern k=7 4610352 MISSING
+pattern k=7 4610523 MISSING
+pattern k=7 4610532 MISSING
+pattern k=7 4612035 MISSING
+pattern k=7 4612053 MISSING
+pattern k=7 4612305 MISSING
+pattern k=7 4612350 MISSING
+pattern k=7 4612503 MISSING
+pattern k=7 4612530 MISSING
+pattern k=7 4613025 MISSING
+pattern k=7 4613052 MISSING
+pattern k=7 4613205 MISSING
+pattern k=7 4613250 MISSING
+pattern k=7 4613502 MISSING
+pattern k=7 4613520 MISSING
+pattern k=7 4615023 MISSING
+pattern k=7 4615032 first_end=47731972 first_start=47731966
+pattern k=7 4615203 MISSING
+pattern k=7 4615230 MISSING
+pattern k=7 4615302 MISSING
+pattern k=7 4615320 MISSING
+pattern k=7 4620135 MISSING
+pattern k=7 4620153 MISSING
+pattern k=7 4620315 MISSING
+pattern k=7 4620351 MISSING
+pattern k=7 4620513 MISSING
+pattern k=7 4620531 MISSING
+pattern k=7 4621035 MISSING
+pattern k=7 4621053 MISSING
+pattern k=7 4621305 MISSING
+pattern k=7 4621350 MISSING
+pattern k=7 4621503 MISSING
+pattern k=7 4621530 MISSING
+pattern k=7 4623015 MISSING
+pattern k=7 4623051 MISSING
+pattern k=7 4623105 MISSING
+pattern k=7 4623150 MISSING
+pattern k=7 4623501 MISSING
+pattern k=7 4623510 MISSING
+pattern k=7 4625013 MISSING
+pattern k=7 4625031 MISSING
+pattern k=7 4625103 MISSING
+pattern k=7 4625130 MISSING
+pattern k=7 4625301 MISSING
+pattern k=7 4625310 MISSING
+pattern k=7 4630125 MISSING
+pattern k=7 4630152 MISSING
+pattern k=7 4630215 MISSING
+pattern k=7 4630251 MISSING
+pattern k=7 4630512 MISSING
+pattern k=7 4630521 MISSING
+pattern k=7 4631025 MISSING
+pattern k=7 4631052 MISSING
+pattern k=7 4631205 MISSING
+pattern k=7 4631250 MISSING
+pattern k=7 4631502 MISSING
+pattern k=7 4631520 MISSING
+pattern k=7 4632015 MISSING
+pattern k=7 4632051 MISSING
+pattern k=7 4632105 MISSING
+pattern k=7 4632150 MISSING
+pattern k=7 4632501 MISSING
+pattern k=7 4632510 MISSING
+pattern k=7 4635012 MISSING
+pattern k=7 4635021 MISSING
+pattern k=7 4635102 MISSING
+pattern k=7 4635120 MISSING
+pattern k=7 4635201 MISSING
+pattern k=7 4635210 MISSING
+pattern k=7 4650123 MISSING
+pattern k=7 4650132 MISSING
+pattern k=7 4650213 MISSING
+pattern k=7 4650231 MISSING
+pattern k=7 4650312 MISSING
+pattern k=7 4650321 MISSING
+pattern k=7 4651023 MISSING
+pattern k=7 4651032 MISSING
+pattern k=7 4651203 MISSING
+pattern k=7 4651230 MISSING
+pattern k=7 4651302 MISSING
+pattern k=7 4651320 MISSING
+pattern k=7 4652013 MISSING
+pattern k=7 4652031 MISSING
+pattern k=7 4652103 MISSING
+pattern k=7 4652130 MISSING
+pattern k=7 4652301 MISSING
+pattern k=7 4652310 MISSING
+pattern k=7 4653012 MISSING
+pattern k=7 4653021 MISSING
+pattern k=7 4653102 MISSING
+pattern k=7 4653120 MISSING
+pattern k=7 4653201 MISSING
+pattern k=7 4653210 MISSING
+pattern k=7 5012346 MISSING
+pattern k=7 5012364 MISSING
+pattern k=7 5012436 first_end=37182149 first_start=37182143
+pattern k=7 5012463 MISSING
+pattern k=7 5012634 MISSING
+pattern k=7 5012643 MISSING
+pattern k=7 5013246 MISSING
+pattern k=7 5013264 MISSING
+pattern k=7 5013426 MISSING
+pattern k=7 5013462 MISSING
+pattern k=7 5013624 MISSING
+pattern k=7 5013642 MISSING
+pattern k=7 5014236 MISSING
+pattern k=7 5014263 MISSING
+pattern k=7 5014326 MISSING
+pattern k=7 5014362 MISSING
+pattern k=7 5014623 MISSING
+pattern k=7 5014632 MISSING
+pattern k=7 5016234 MISSING
+pattern k=7 5016243 MISSING
+pattern k=7 5016324 MISSING
+pattern k=7 5016342 MISSING
+pattern k=7 5016423 MISSING
+pattern k=7 5016432 MISSING
+pattern k=7 5021346 MISSING
+pattern k=7 5021364 MISSING
+pattern k=7 5021436 MISSING
+pattern k=7 5021463 MISSING
+pattern k=7 5021634 MISSING
+pattern k=7 5021643 MISSING
+pattern k=7 5023146 MISSING
+pattern k=7 5023164 MISSING
+pattern k=7 5023416 first_end=1565569 first_start=1565563
+pattern k=7 5023461 MISSING
+pattern k=7 5023614 first_end=28625965 first_start=28625959
+pattern k=7 5023641 MISSING
+pattern k=7 5024136 MISSING
+pattern k=7 5024163 MISSING
+pattern k=7 5024316 MISSING
+pattern k=7 5024361 MISSING
+pattern k=7 5024613 MISSING
+pattern k=7 5024631 MISSING
+pattern k=7 5026134 MISSING
+pattern k=7 5026143 MISSING
+pattern k=7 5026314 MISSING
+pattern k=7 5026341 MISSING
+pattern k=7 5026413 MISSING
+pattern k=7 5026431 MISSING
+pattern k=7 5031246 MISSING
+pattern k=7 5031264 MISSING
+pattern k=7 5031426 first_end=809 first_start=803
+pattern k=7 5031462 MISSING
+pattern k=7 5031624 MISSING
+pattern k=7 5031642 MISSING
+pattern k=7 5032146 MISSING
+pattern k=7 5032164 MISSING
+pattern k=7 5032416 first_end=599 first_start=593
+pattern k=7 5032461 MISSING
+pattern k=7 5032614 first_end=775 first_start=769
+pattern k=7 5032641 MISSING
+pattern k=7 5034126 MISSING
+pattern k=7 5034162 MISSING
+pattern k=7 5034216 MISSING
+pattern k=7 5034261 MISSING
+pattern k=7 5034612 MISSING
+pattern k=7 5034621 MISSING
+pattern k=7 5036124 MISSING
+pattern k=7 5036142 MISSING
+pattern k=7 5036214 MISSING
+pattern k=7 5036241 MISSING
+pattern k=7 5036412 MISSING
+pattern k=7 5036421 MISSING
+pattern k=7 5041236 first_end=3929 first_start=3923
+pattern k=7 5041263 MISSING
+pattern k=7 5041326 first_end=53 first_start=47
+pattern k=7 5041362 MISSING
+pattern k=7 5041623 MISSING
+pattern k=7 5041632 MISSING
+pattern k=7 5042136 first_end=1367 first_start=1361
+pattern k=7 5042163 MISSING
+pattern k=7 5042316 first_end=89 first_start=83
+pattern k=7 5042361 MISSING
+pattern k=7 5042613 first_end=408595 first_start=408589
+pattern k=7 5042631 MISSING
+pattern k=7 5043126 first_end=5147 first_start=5141
+pattern k=7 5043162 MISSING
+pattern k=7 5043216 first_end=947 first_start=941
+pattern k=7 5043261 MISSING
+pattern k=7 5043612 MISSING
+pattern k=7 5043621 MISSING
+pattern k=7 5046123 MISSING
+pattern k=7 5046132 MISSING
+pattern k=7 5046213 MISSING
+pattern k=7 5046231 MISSING
+pattern k=7 5046312 MISSING
+pattern k=7 5046321 MISSING
+pattern k=7 5061234 first_end=3005 first_start=2999
+pattern k=7 5061243 MISSING
+pattern k=7 5061324 first_end=65 first_start=59
+pattern k=7 5061342 MISSING
+pattern k=7 5061423 first_end=2975 first_start=2969
+pattern k=7 5061432 first_end=50115065 first_start=50115059
+pattern k=7 5062134 first_end=527 first_start=521
+pattern k=7 5062143 MISSING
+pattern k=7 5062314 first_end=155 first_start=149
+pattern k=7 5062341 MISSING
+pattern k=7 5062413 first_end=4025 first_start=4019
+pattern k=7 5062431 MISSING
+pattern k=7 5063124 first_end=737 first_start=731
+pattern k=7 5063142 MISSING
+pattern k=7 5063214 first_end=5447 first_start=5441
+pattern k=7 5063241 MISSING
+pattern k=7 5063412 first_end=59814755 first_start=59814749
+pattern k=7 5063421 first_end=185910725 first_start=185910719
+pattern k=7 5064123 MISSING
+pattern k=7 5064132 MISSING
+pattern k=7 5064213 MISSING
+pattern k=7 5064231 MISSING
+pattern k=7 5064312 MISSING
+pattern k=7 5064321 MISSING
+pattern k=7 5102346 MISSING
+pattern k=7 5102364 MISSING
+pattern k=7 5102436 MISSING
+pattern k=7 5102463 MISSING
+pattern k=7 5102634 MISSING
+pattern k=7 5102643 MISSING
+pattern k=7 5103246 MISSING
+pattern k=7 5103264 MISSING
+pattern k=7 5103426 MISSING
+pattern k=7 5103462 MISSING
+pattern k=7 5103624 MISSING
+pattern k=7 5103642 MISSING
+pattern k=7 5104236 MISSING
+pattern k=7 5104263 MISSING
+pattern k=7 5104326 MISSING
+pattern k=7 5104362 MISSING
+pattern k=7 5104623 MISSING
+pattern k=7 5104632 MISSING
+pattern k=7 5106234 MISSING
+pattern k=7 5106243 MISSING
+pattern k=7 5106324 MISSING
+pattern k=7 5106342 MISSING
+pattern k=7 5106423 MISSING
+pattern k=7 5106432 MISSING
+pattern k=7 5120346 MISSING
+pattern k=7 5120364 MISSING
+pattern k=7 5120436 MISSING
+pattern k=7 5120463 MISSING
+pattern k=7 5120634 MISSING
+pattern k=7 5120643 MISSING
+pattern k=7 5123046 MISSING
+pattern k=7 5123064 MISSING
+pattern k=7 5123406 first_end=8419 first_start=8413
+pattern k=7 5123460 MISSING
+pattern k=7 5123604 first_end=3679 first_start=3673
+pattern k=7 5123640 MISSING
+pattern k=7 5124036 MISSING
+pattern k=7 5124063 MISSING
+pattern k=7 5124306 MISSING
+pattern k=7 5124360 MISSING
+pattern k=7 5124603 MISSING
+pattern k=7 5124630 MISSING
+pattern k=7 5126034 MISSING
+pattern k=7 5126043 MISSING
+pattern k=7 5126304 MISSING
+pattern k=7 5126340 MISSING
+pattern k=7 5126403 MISSING
+pattern k=7 5126430 MISSING
+pattern k=7 5130246 MISSING
+pattern k=7 5130264 MISSING
+pattern k=7 5130426 MISSING
+pattern k=7 5130462 MISSING
+pattern k=7 5130624 first_end=6549 first_start=6543
+pattern k=7 5130642 MISSING
+pattern k=7 5132046 MISSING
+pattern k=7 5132064 MISSING
+pattern k=7 5132406 first_end=67 first_start=61
+pattern k=7 5132460 MISSING
+pattern k=7 5132604 first_end=55 first_start=49
+pattern k=7 5132640 MISSING
+pattern k=7 5134026 MISSING
+pattern k=7 5134062 MISSING
+pattern k=7 5134206 MISSING
+pattern k=7 5134260 MISSING
+pattern k=7 5134602 MISSING
+pattern k=7 5134620 MISSING
+pattern k=7 5136024 MISSING
+pattern k=7 5136042 MISSING
+pattern k=7 5136204 MISSING
+pattern k=7 5136240 MISSING
+pattern k=7 5136402 MISSING
+pattern k=7 5136420 MISSING
+pattern k=7 5140236 first_end=33731063 first_start=33731057
+pattern k=7 5140263 MISSING
+pattern k=7 5140326 first_end=1823 first_start=1817
+pattern k=7 5140362 MISSING
+pattern k=7 5140623 first_end=12159 first_start=12153
+pattern k=7 5140632 first_end=19605135 first_start=19605129
+pattern k=7 5142036 MISSING
+pattern k=7 5142063 MISSING
+pattern k=7 5142306 first_end=457 first_start=451
+pattern k=7 5142360 MISSING
+pattern k=7 5142603 first_end=385 first_start=379
+pattern k=7 5142630 MISSING
+pattern k=7 5143026 first_end=150345197 first_start=150345191
+pattern k=7 5143062 MISSING
+pattern k=7 5143206 first_end=190896707 first_start=190896701
+pattern k=7 5143260 MISSING
+pattern k=7 5143602 first_end=46881835 first_start=46881829
+pattern k=7 5143620 MISSING
+pattern k=7 5146023 MISSING
+pattern k=7 5146032 MISSING
+pattern k=7 5146203 MISSING
+pattern k=7 5146230 MISSING
+pattern k=7 5146302 MISSING
+pattern k=7 5146320 MISSING
+pattern k=7 5160234 first_end=76453457 first_start=76453451
+pattern k=7 5160243 MISSING
+pattern k=7 5160324 first_end=4553 first_start=4547
+pattern k=7 5160342 MISSING
+pattern k=7 5160423 first_end=2277 first_start=2271
+pattern k=7 5160432 first_end=27066195 first_start=27066189
+pattern k=7 5162034 MISSING
+pattern k=7 5162043 MISSING
+pattern k=7 5162304 first_end=888251 first_start=888245
+pattern k=7 5162340 MISSING
+pattern k=7 5162403 MISSING
+pattern k=7 5162430 MISSING
+pattern k=7 5163024 MISSING
+pattern k=7 5163042 MISSING
+pattern k=7 5163204 MISSING
+pattern k=7 5163240 MISSING
+pattern k=7 5163402 MISSING
+pattern k=7 5163420 MISSING
+pattern k=7 5164023 MISSING
+pattern k=7 5164032 MISSING
+pattern k=7 5164203 MISSING
+pattern k=7 5164230 MISSING
+pattern k=7 5164302 MISSING
+pattern k=7 5164320 MISSING
+pattern k=7 5201346 MISSING
+pattern k=7 5201364 MISSING
+pattern k=7 5201436 MISSING
+pattern k=7 5201463 MISSING
+pattern k=7 5201634 MISSING
+pattern k=7 5201643 MISSING
+pattern k=7 5203146 MISSING
+pattern k=7 5203164 MISSING
+pattern k=7 5203416 MISSING
+pattern k=7 5203461 MISSING
+pattern k=7 5203614 first_end=179444269 first_start=179444263
+pattern k=7 5203641 MISSING
+pattern k=7 5204136 MISSING
+pattern k=7 5204163 MISSING
+pattern k=7 5204316 MISSING
+pattern k=7 5204361 MISSING
+pattern k=7 5204613 MISSING
+pattern k=7 5204631 MISSING
+pattern k=7 5206134 MISSING
+pattern k=7 5206143 MISSING
+pattern k=7 5206314 MISSING
+pattern k=7 5206341 MISSING
+pattern k=7 5206413 MISSING
+pattern k=7 5206431 MISSING
+pattern k=7 5210346 MISSING
+pattern k=7 5210364 MISSING
+pattern k=7 5210436 MISSING
+pattern k=7 5210463 MISSING
+pattern k=7 5210634 MISSING
+pattern k=7 5210643 MISSING
+pattern k=7 5213046 MISSING
+pattern k=7 5213064 MISSING
+pattern k=7 5213406 first_end=3049 first_start=3043
+pattern k=7 5213460 MISSING
+pattern k=7 5213604 first_end=6049 first_start=6043
+pattern k=7 5213640 MISSING
+pattern k=7 5214036 MISSING
+pattern k=7 5214063 MISSING
+pattern k=7 5214306 MISSING
+pattern k=7 5214360 MISSING
+pattern k=7 5214603 MISSING
+pattern k=7 5214630 MISSING
+pattern k=7 5216034 MISSING
+pattern k=7 5216043 MISSING
+pattern k=7 5216304 MISSING
+pattern k=7 5216340 MISSING
+pattern k=7 5216403 MISSING
+pattern k=7 5216430 MISSING
+pattern k=7 5230146 MISSING
+pattern k=7 5230164 MISSING
+pattern k=7 5230416 first_end=1543 first_start=1537
+pattern k=7 5230461 MISSING
+pattern k=7 5230614 first_end=3223 first_start=3217
+pattern k=7 5230641 MISSING
+pattern k=7 5231046 MISSING
+pattern k=7 5231064 MISSING
+pattern k=7 5231406 first_end=157 first_start=151
+pattern k=7 5231460 MISSING
+pattern k=7 5231604 first_end=133 first_start=127
+pattern k=7 5231640 MISSING
+pattern k=7 5234016 MISSING
+pattern k=7 5234061 MISSING
+pattern k=7 5234106 MISSING
+pattern k=7 5234160 MISSING
+pattern k=7 5234601 MISSING
+pattern k=7 5234610 MISSING
+pattern k=7 5236014 MISSING
+pattern k=7 5236041 MISSING
+pattern k=7 5236104 MISSING
+pattern k=7 5236140 MISSING
+pattern k=7 5236401 MISSING
+pattern k=7 5236410 MISSING
+pattern k=7 5240136 MISSING
+pattern k=7 5240163 MISSING
+pattern k=7 5240316 MISSING
+pattern k=7 5240361 MISSING
+pattern k=7 5240613 first_end=4029 first_start=4023
+pattern k=7 5240631 first_end=30882999 first_start=30882993
+pattern k=7 5241036 MISSING
+pattern k=7 5241063 MISSING
+pattern k=7 5241306 first_end=1927 first_start=1921
+pattern k=7 5241360 MISSING
+pattern k=7 5241603 first_end=323323 first_start=323317
+pattern k=7 5241630 MISSING
+pattern k=7 5243016 MISSING
+pattern k=7 5243061 MISSING
+pattern k=7 5243106 MISSING
+pattern k=7 5243160 MISSING
+pattern k=7 5243601 MISSING
+pattern k=7 5243610 MISSING
+pattern k=7 5246013 MISSING
+pattern k=7 5246031 MISSING
+pattern k=7 5246103 MISSING
+pattern k=7 5246130 MISSING
+pattern k=7 5246301 MISSING
+pattern k=7 5246310 MISSING
+pattern k=7 5260134 MISSING
+pattern k=7 5260143 MISSING
+pattern k=7 5260314 first_end=7317 first_start=7311
+pattern k=7 5260341 MISSING
+pattern k=7 5260413 first_end=7107 first_start=7101
+pattern k=7 5260431 first_end=16155867 first_start=16155861
+pattern k=7 5261034 MISSING
+pattern k=7 5261043 MISSING
+pattern k=7 5261304 MISSING
+pattern k=7 5261340 MISSING
+pattern k=7 5261403 MISSING
+pattern k=7 5261430 MISSING
+pattern k=7 5263014 MISSING
+pattern k=7 5263041 MISSING
+pattern k=7 5263104 MISSING
+pattern k=7 5263140 MISSING
+pattern k=7 5263401 MISSING
+pattern k=7 5263410 MISSING
+pattern k=7 5264013 MISSING
+pattern k=7 5264031 MISSING
+pattern k=7 5264103 MISSING
+pattern k=7 5264130 MISSING
+pattern k=7 5264301 MISSING
+pattern k=7 5264310 MISSING
+pattern k=7 5301246 MISSING
+pattern k=7 5301264 MISSING
+pattern k=7 5301426 MISSING
+pattern k=7 5301462 MISSING
+pattern k=7 5301624 MISSING
+pattern k=7 5301642 MISSING
+pattern k=7 5302146 MISSING
+pattern k=7 5302164 MISSING
+pattern k=7 5302416 MISSING
+pattern k=7 5302461 MISSING
+pattern k=7 5302614 MISSING
+pattern k=7 5302641 MISSING
+pattern k=7 5304126 MISSING
+pattern k=7 5304162 MISSING
+pattern k=7 5304216 MISSING
+pattern k=7 5304261 MISSING
+pattern k=7 5304612 MISSING
+pattern k=7 5304621 MISSING
+pattern k=7 5306124 MISSING
+pattern k=7 5306142 MISSING
+pattern k=7 5306214 MISSING
+pattern k=7 5306241 MISSING
+pattern k=7 5306412 MISSING
+pattern k=7 5306421 MISSING
+pattern k=7 5310246 MISSING
+pattern k=7 5310264 MISSING
+pattern k=7 5310426 MISSING
+pattern k=7 5310462 MISSING
+pattern k=7 5310624 MISSING
+pattern k=7 5310642 MISSING
+pattern k=7 5312046 MISSING
+pattern k=7 5312064 MISSING
+pattern k=7 5312406 first_end=739 first_start=733
+pattern k=7 5312460 MISSING
+pattern k=7 5312604 first_end=4939 first_start=4933
+pattern k=7 5312640 MISSING
+pattern k=7 5314026 MISSING
+pattern k=7 5314062 MISSING
+pattern k=7 5314206 MISSING
+pattern k=7 5314260 MISSING
+pattern k=7 5314602 MISSING
+pattern k=7 5314620 MISSING
+pattern k=7 5316024 MISSING
+pattern k=7 5316042 MISSING
+pattern k=7 5316204 MISSING
+pattern k=7 5316240 MISSING
+pattern k=7 5316402 MISSING
+pattern k=7 5316420 MISSING
+pattern k=7 5320146 MISSING
+pattern k=7 5320164 MISSING
+pattern k=7 5320416 first_end=58524469 first_start=58524463
+pattern k=7 5320461 MISSING
+pattern k=7 5320614 first_end=50115069 first_start=50115063
+pattern k=7 5320641 MISSING
+pattern k=7 5321046 MISSING
+pattern k=7 5321064 MISSING
+pattern k=7 5321406 first_end=5449 first_start=5443
+pattern k=7 5321460 MISSING
+pattern k=7 5321604 first_end=949 first_start=943
+pattern k=7 5321640 MISSING
+pattern k=7 5324016 MISSING
+pattern k=7 5324061 MISSING
+pattern k=7 5324106 MISSING
+pattern k=7 5324160 MISSING
+pattern k=7 5324601 MISSING
+pattern k=7 5324610 MISSING
+pattern k=7 5326014 MISSING
+pattern k=7 5326041 MISSING
+pattern k=7 5326104 MISSING
+pattern k=7 5326140 MISSING
+pattern k=7 5326401 MISSING
+pattern k=7 5326410 MISSING
+pattern k=7 5340126 MISSING
+pattern k=7 5340162 MISSING
+pattern k=7 5340216 MISSING
+pattern k=7 5340261 MISSING
+pattern k=7 5340612 first_end=80997609 first_start=80997603
+pattern k=7 5340621 first_end=3978429 first_start=3978423
+pattern k=7 5341026 MISSING
+pattern k=7 5341062 MISSING
+pattern k=7 5341206 first_end=59814757 first_start=59814751
+pattern k=7 5341260 MISSING
+pattern k=7 5341602 MISSING
+pattern k=7 5341620 MISSING
+pattern k=7 5342016 MISSING
+pattern k=7 5342061 MISSING
+pattern k=7 5342106 MISSING
+pattern k=7 5342160 MISSING
+pattern k=7 5342601 MISSING
+pattern k=7 5342610 MISSING
+pattern k=7 5346012 MISSING
+pattern k=7 5346021 MISSING
+pattern k=7 5346102 MISSING
+pattern k=7 5346120 MISSING
+pattern k=7 5346201 MISSING
+pattern k=7 5346210 MISSING
+pattern k=7 5360124 first_end=37182147 first_start=37182141
+pattern k=7 5360142 MISSING
+pattern k=7 5360214 MISSING
+pattern k=7 5360241 MISSING
+pattern k=7 5360412 first_end=110089707 first_start=110089701
+pattern k=7 5360421 first_end=66407187 first_start=66407181
+pattern k=7 5361024 MISSING
+pattern k=7 5361042 MISSING
+pattern k=7 5361204 MISSING
+pattern k=7 5361240 MISSING
+pattern k=7 5361402 MISSING
+pattern k=7 5361420 MISSING
+pattern k=7 5362014 MISSING
+pattern k=7 5362041 MISSING
+pattern k=7 5362104 MISSING
+pattern k=7 5362140 MISSING
+pattern k=7 5362401 MISSING
+pattern k=7 5362410 MISSING
+pattern k=7 5364012 MISSING
+pattern k=7 5364021 MISSING
+pattern k=7 5364102 MISSING
+pattern k=7 5364120 MISSING
+pattern k=7 5364201 MISSING
+pattern k=7 5364210 MISSING
+pattern k=7 5401236 MISSING
+pattern k=7 5401263 MISSING
+pattern k=7 5401326 MISSING
+pattern k=7 5401362 MISSING
+pattern k=7 5401623 MISSING
+pattern k=7 5401632 MISSING
+pattern k=7 5402136 MISSING
+pattern k=7 5402163 MISSING
+pattern k=7 5402316 MISSING
+pattern k=7 5402361 MISSING
+pattern k=7 5402613 MISSING
+pattern k=7 5402631 MISSING
+pattern k=7 5403126 MISSING
+pattern k=7 5403162 MISSING
+pattern k=7 5403216 MISSING
+pattern k=7 5403261 MISSING
+pattern k=7 5403612 MISSING
+pattern k=7 5403621 MISSING
+pattern k=7 5406123 MISSING
+pattern k=7 5406132 MISSING
+pattern k=7 5406213 MISSING
+pattern k=7 5406231 MISSING
+pattern k=7 5406312 MISSING
+pattern k=7 5406321 MISSING
+pattern k=7 5410236 MISSING
+pattern k=7 5410263 MISSING
+pattern k=7 5410326 MISSING
+pattern k=7 5410362 MISSING
+pattern k=7 5410623 MISSING
+pattern k=7 5410632 MISSING
+pattern k=7 5412036 MISSING
+pattern k=7 5412063 MISSING
+pattern k=7 5412306 MISSING
+pattern k=7 5412360 MISSING
+pattern k=7 5412603 MISSING
+pattern k=7 5412630 MISSING
+pattern k=7 5413026 MISSING
+pattern k=7 5413062 MISSING
+pattern k=7 5413206 MISSING
+pattern k=7 5413260 MISSING
+pattern k=7 5413602 MISSING
+pattern k=7 5413620 MISSING
+pattern k=7 5416023 MISSING
+pattern k=7 5416032 MISSING
+pattern k=7 5416203 MISSING
+pattern k=7 5416230 MISSING
+pattern k=7 5416302 MISSING
+pattern k=7 5416320 MISSING
+pattern k=7 5420136 MISSING
+pattern k=7 5420163 MISSING
+pattern k=7 5420316 MISSING
+pattern k=7 5420361 MISSING
+pattern k=7 5420613 MISSING
+pattern k=7 5420631 MISSING
+pattern k=7 5421036 MISSING
+pattern k=7 5421063 MISSING
+pattern k=7 5421306 MISSING
+pattern k=7 5421360 MISSING
+pattern k=7 5421603 MISSING
+pattern k=7 5421630 MISSING
+pattern k=7 5423016 MISSING
+pattern k=7 5423061 MISSING
+pattern k=7 5423106 MISSING
+pattern k=7 5423160 MISSING
+pattern k=7 5423601 MISSING
+pattern k=7 5423610 MISSING
+pattern k=7 5426013 MISSING
+pattern k=7 5426031 MISSING
+pattern k=7 5426103 MISSING
+pattern k=7 5426130 MISSING
+pattern k=7 5426301 MISSING
+pattern k=7 5426310 MISSING
+pattern k=7 5430126 MISSING
+pattern k=7 5430162 MISSING
+pattern k=7 5430216 MISSING
+pattern k=7 5430261 MISSING
+pattern k=7 5430612 MISSING
+pattern k=7 5430621 MISSING
+pattern k=7 5431026 MISSING
+pattern k=7 5431062 MISSING
+pattern k=7 5431206 MISSING
+pattern k=7 5431260 MISSING
+pattern k=7 5431602 MISSING
+pattern k=7 5431620 MISSING
+pattern k=7 5432016 MISSING
+pattern k=7 5432061 MISSING
+pattern k=7 5432106 MISSING
+pattern k=7 5432160 MISSING
+pattern k=7 5432601 MISSING
+pattern k=7 5432610 MISSING
+pattern k=7 5436012 MISSING
+pattern k=7 5436021 MISSING
+pattern k=7 5436102 MISSING
+pattern k=7 5436120 MISSING
+pattern k=7 5436201 MISSING
+pattern k=7 5436210 MISSING
+pattern k=7 5460123 MISSING
+pattern k=7 5460132 MISSING
+pattern k=7 5460213 MISSING
+pattern k=7 5460231 MISSING
+pattern k=7 5460312 MISSING
+pattern k=7 5460321 MISSING
+pattern k=7 5461023 MISSING
+pattern k=7 5461032 MISSING
+pattern k=7 5461203 MISSING
+pattern k=7 5461230 MISSING
+pattern k=7 5461302 MISSING
+pattern k=7 5461320 MISSING
+pattern k=7 5462013 MISSING
+pattern k=7 5462031 MISSING
+pattern k=7 5462103 MISSING
+pattern k=7 5462130 MISSING
+pattern k=7 5462301 MISSING
+pattern k=7 5462310 MISSING
+pattern k=7 5463012 MISSING
+pattern k=7 5463021 MISSING
+pattern k=7 5463102 MISSING
+pattern k=7 5463120 MISSING
+pattern k=7 5463201 MISSING
+pattern k=7 5463210 MISSING
+pattern k=7 5601234 MISSING
+pattern k=7 5601243 MISSING
+pattern k=7 5601324 MISSING
+pattern k=7 5601342 MISSING
+pattern k=7 5601423 MISSING
+pattern k=7 5601432 MISSING
+pattern k=7 5602134 MISSING
+pattern k=7 5602143 MISSING
+pattern k=7 5602314 MISSING
+pattern k=7 5602341 MISSING
+pattern k=7 5602413 MISSING
+pattern k=7 5602431 MISSING
+pattern k=7 5603124 MISSING
+pattern k=7 5603142 MISSING
+pattern k=7 5603214 MISSING
+pattern k=7 5603241 MISSING
+pattern k=7 5603412 MISSING
+pattern k=7 5603421 MISSING
+pattern k=7 5604123 MISSING
+pattern k=7 5604132 MISSING
+pattern k=7 5604213 MISSING
+pattern k=7 5604231 MISSING
+pattern k=7 5604312 MISSING
+pattern k=7 5604321 MISSING
+pattern k=7 5610234 MISSING
+pattern k=7 5610243 MISSING
+pattern k=7 5610324 MISSING
+pattern k=7 5610342 MISSING
+pattern k=7 5610423 MISSING
+pattern k=7 5610432 MISSING
+pattern k=7 5612034 MISSING
+pattern k=7 5612043 MISSING
+pattern k=7 5612304 MISSING
+pattern k=7 5612340 MISSING
+pattern k=7 5612403 MISSING
+pattern k=7 5612430 MISSING
+pattern k=7 5613024 MISSING
+pattern k=7 5613042 MISSING
+pattern k=7 5613204 MISSING
+pattern k=7 5613240 MISSING
+pattern k=7 5613402 MISSING
+pattern k=7 5613420 MISSING
+pattern k=7 5614023 MISSING
+pattern k=7 5614032 MISSING
+pattern k=7 5614203 MISSING
+pattern k=7 5614230 MISSING
+pattern k=7 5614302 MISSING
+pattern k=7 5614320 MISSING
+pattern k=7 5620134 MISSING
+pattern k=7 5620143 MISSING
+pattern k=7 5620314 MISSING
+pattern k=7 5620341 MISSING
+pattern k=7 5620413 MISSING
+pattern k=7 5620431 MISSING
+pattern k=7 5621034 MISSING
+pattern k=7 5621043 MISSING
+pattern k=7 5621304 MISSING
+pattern k=7 5621340 MISSING
+pattern k=7 5621403 MISSING
+pattern k=7 5621430 MISSING
+pattern k=7 5623014 MISSING
+pattern k=7 5623041 MISSING
+pattern k=7 5623104 MISSING
+pattern k=7 5623140 MISSING
+pattern k=7 5623401 MISSING
+pattern k=7 5623410 MISSING
+pattern k=7 5624013 MISSING
+pattern k=7 5624031 MISSING
+pattern k=7 5624103 MISSING
+pattern k=7 5624130 MISSING
+pattern k=7 5624301 MISSING
+pattern k=7 5624310 MISSING
+pattern k=7 5630124 MISSING
+pattern k=7 5630142 MISSING
+pattern k=7 5630214 MISSING
+pattern k=7 5630241 MISSING
+pattern k=7 5630412 MISSING
+pattern k=7 5630421 MISSING
+pattern k=7 5631024 MISSING
+pattern k=7 5631042 MISSING
+pattern k=7 5631204 MISSING
+pattern k=7 5631240 MISSING
+pattern k=7 5631402 MISSING
+pattern k=7 5631420 MISSING
+pattern k=7 5632014 MISSING
+pattern k=7 5632041 MISSING
+pattern k=7 5632104 MISSING
+pattern k=7 5632140 MISSING
+pattern k=7 5632401 MISSING
+pattern k=7 5632410 MISSING
+pattern k=7 5634012 MISSING
+pattern k=7 5634021 MISSING
+pattern k=7 5634102 MISSING
+pattern k=7 5634120 MISSING
+pattern k=7 5634201 MISSING
+pattern k=7 5634210 MISSING
+pattern k=7 5640123 MISSING
+pattern k=7 5640132 MISSING
+pattern k=7 5640213 MISSING
+pattern k=7 5640231 MISSING
+pattern k=7 5640312 MISSING
+pattern k=7 5640321 MISSING
+pattern k=7 5641023 MISSING
+pattern k=7 5641032 MISSING
+pattern k=7 5641203 MISSING
+pattern k=7 5641230 MISSING
+pattern k=7 5641302 MISSING
+pattern k=7 5641320 MISSING
+pattern k=7 5642013 MISSING
+pattern k=7 5642031 MISSING
+pattern k=7 5642103 MISSING
+pattern k=7 5642130 MISSING
+pattern k=7 5642301 MISSING
+pattern k=7 5642310 MISSING
+pattern k=7 5643012 MISSING
+pattern k=7 5643021 MISSING
+pattern k=7 5643102 MISSING
+pattern k=7 5643120 MISSING
+pattern k=7 5643201 MISSING
+pattern k=7 5643210 MISSING
+pattern k=7 6012345 MISSING
+pattern k=7 6012354 MISSING
+pattern k=7 6012435 MISSING
+pattern k=7 6012453 MISSING
+pattern k=7 6012534 MISSING
+pattern k=7 6012543 MISSING
+pattern k=7 6013245 MISSING
+pattern k=7 6013254 MISSING
+pattern k=7 6013425 MISSING
+pattern k=7 6013452 MISSING
+pattern k=7 6013524 MISSING
+pattern k=7 6013542 MISSING
+pattern k=7 6014235 MISSING
+pattern k=7 6014253 MISSING
+pattern k=7 6014325 MISSING
+pattern k=7 6014352 MISSING
+pattern k=7 6014523 MISSING
+pattern k=7 6014532 MISSING
+pattern k=7 6015234 MISSING
+pattern k=7 6015243 MISSING
+pattern k=7 6015324 MISSING
+pattern k=7 6015342 MISSING
+pattern k=7 6015423 MISSING
+pattern k=7 6015432 MISSING
+pattern k=7 6021345 MISSING
+pattern k=7 6021354 MISSING
+pattern k=7 6021435 first_end=46881839 first_start=46881833
+pattern k=7 6021453 MISSING
+pattern k=7 6021534 MISSING
+pattern k=7 6021543 MISSING
+pattern k=7 6023145 MISSING
+pattern k=7 6023154 MISSING
+pattern k=7 6023415 first_end=111385279 first_start=111385273
+pattern k=7 6023451 MISSING
+pattern k=7 6023514 first_end=254545 first_start=254539
+pattern k=7 6023541 MISSING
+pattern k=7 6024135 MISSING
+pattern k=7 6024153 MISSING
+pattern k=7 6024315 MISSING
+pattern k=7 6024351 MISSING
+pattern k=7 6024513 MISSING
+pattern k=7 6024531 MISSING
+pattern k=7 6025134 MISSING
+pattern k=7 6025143 MISSING
+pattern k=7 6025314 MISSING
+pattern k=7 6025341 MISSING
+pattern k=7 6025413 MISSING
+pattern k=7 6025431 MISSING
+pattern k=7 6031245 MISSING
+pattern k=7 6031254 MISSING
+pattern k=7 6031425 first_end=7319 first_start=7313
+pattern k=7 6031452 MISSING
+pattern k=7 6031524 MISSING
+pattern k=7 6031542 MISSING
+pattern k=7 6032145 MISSING
+pattern k=7 6032154 MISSING
+pattern k=7 6032415 first_end=4169 first_start=4163
+pattern k=7 6032451 MISSING
+pattern k=7 6032514 first_end=4765 first_start=4759
+pattern k=7 6032541 MISSING
+pattern k=7 6034125 MISSING
+pattern k=7 6034152 MISSING
+pattern k=7 6034215 MISSING
+pattern k=7 6034251 MISSING
+pattern k=7 6034512 MISSING
+pattern k=7 6034521 MISSING
+pattern k=7 6035124 MISSING
+pattern k=7 6035142 MISSING
+pattern k=7 6035214 MISSING
+pattern k=7 6035241 MISSING
+pattern k=7 6035412 MISSING
+pattern k=7 6035421 MISSING
+pattern k=7 6041235 first_end=2537 first_start=2531
+pattern k=7 6041253 MISSING
+pattern k=7 6041325 first_end=119 first_start=113
+pattern k=7 6041352 MISSING
+pattern k=7 6041523 MISSING
+pattern k=7 6041532 MISSING
+pattern k=7 6042135 first_end=8507 first_start=8501
+pattern k=7 6042153 MISSING
+pattern k=7 6042315 first_end=329 first_start=323
+pattern k=7 6042351 MISSING
+pattern k=7 6042513 first_end=151585 first_start=151579
+pattern k=7 6042531 MISSING
+pattern k=7 6043125 first_end=1577 first_start=1571
+pattern k=7 6043152 MISSING
+pattern k=7 6043215 first_end=10697 first_start=10691
+pattern k=7 6043251 MISSING
+pattern k=7 6043512 MISSING
+pattern k=7 6043521 MISSING
+pattern k=7 6045123 MISSING
+pattern k=7 6045132 MISSING
+pattern k=7 6045213 MISSING
+pattern k=7 6045231 MISSING
+pattern k=7 6045312 MISSING
+pattern k=7 6045321 MISSING
+pattern k=7 6051234 first_end=5315 first_start=5309
+pattern k=7 6051243 MISSING
+pattern k=7 6051324 first_end=395 first_start=389
+pattern k=7 6051342 MISSING
+pattern k=7 6051423 first_end=455 first_start=449
+pattern k=7 6051432 MISSING
+pattern k=7 6052134 first_end=3047 first_start=3041
+pattern k=7 6052143 MISSING
+pattern k=7 6052314 first_end=305 first_start=299
+pattern k=7 6052341 MISSING
+pattern k=7 6052413 first_end=1925 first_start=1919
+pattern k=7 6052431 MISSING
+pattern k=7 6053124 first_end=3887 first_start=3881
+pattern k=7 6053142 MISSING
+pattern k=7 6053214 first_end=13847 first_start=13841
+pattern k=7 6053241 MISSING
+pattern k=7 6053412 MISSING
+pattern k=7 6053421 MISSING
+pattern k=7 6054123 MISSING
+pattern k=7 6054132 MISSING
+pattern k=7 6054213 MISSING
+pattern k=7 6054231 MISSING
+pattern k=7 6054312 MISSING
+pattern k=7 6054321 MISSING
+pattern k=7 6102345 MISSING
+pattern k=7 6102354 MISSING
+pattern k=7 6102435 MISSING
+pattern k=7 6102453 MISSING
+pattern k=7 6102534 MISSING
+pattern k=7 6102543 MISSING
+pattern k=7 6103245 MISSING
+pattern k=7 6103254 MISSING
+pattern k=7 6103425 MISSING
+pattern k=7 6103452 MISSING
+pattern k=7 6103524 MISSING
+pattern k=7 6103542 MISSING
+pattern k=7 6104235 MISSING
+pattern k=7 6104253 MISSING
+pattern k=7 6104325 MISSING
+pattern k=7 6104352 MISSING
+pattern k=7 6104523 MISSING
+pattern k=7 6104532 MISSING
+pattern k=7 6105234 MISSING
+pattern k=7 6105243 MISSING
+pattern k=7 6105324 MISSING
+pattern k=7 6105342 MISSING
+pattern k=7 6105423 MISSING
+pattern k=7 6105432 MISSING
+pattern k=7 6120345 MISSING
+pattern k=7 6120354 MISSING
+pattern k=7 6120435 MISSING
+pattern k=7 6120453 MISSING
+pattern k=7 6120534 MISSING
+pattern k=7 6120543 MISSING
+pattern k=7 6123045 MISSING
+pattern k=7 6123054 MISSING
+pattern k=7 6123405 first_end=3007 first_start=3001
+pattern k=7 6123450 MISSING
+pattern k=7 6123504 first_end=9079 first_start=9073
+pattern k=7 6123540 MISSING
+pattern k=7 6124035 MISSING
+pattern k=7 6124053 MISSING
+pattern k=7 6124305 MISSING
+pattern k=7 6124350 MISSING
+pattern k=7 6124503 MISSING
+pattern k=7 6124530 MISSING
+pattern k=7 6125034 MISSING
+pattern k=7 6125043 MISSING
+pattern k=7 6125304 MISSING
+pattern k=7 6125340 MISSING
+pattern k=7 6125403 MISSING
+pattern k=7 6125430 MISSING
+pattern k=7 6130245 MISSING
+pattern k=7 6130254 MISSING
+pattern k=7 6130425 MISSING
+pattern k=7 6130452 MISSING
+pattern k=7 6130524 MISSING
+pattern k=7 6130542 MISSING
+pattern k=7 6132045 MISSING
+pattern k=7 6132054 MISSING
+pattern k=7 6132405 first_end=187 first_start=181
+pattern k=7 6132450 MISSING
+pattern k=7 6132504 first_end=205 first_start=199
+pattern k=7 6132540 MISSING
+pattern k=7 6134025 MISSING
+pattern k=7 6134052 MISSING
+pattern k=7 6134205 MISSING
+pattern k=7 6134250 MISSING
+pattern k=7 6134502 MISSING
+pattern k=7 6134520 MISSING
+pattern k=7 6135024 MISSING
+pattern k=7 6135042 MISSING
+pattern k=7 6135204 MISSING
+pattern k=7 6135240 MISSING
+pattern k=7 6135402 MISSING
+pattern k=7 6135420 MISSING
+pattern k=7 6140235 first_end=76831043 first_start=76831037
+pattern k=7 6140253 MISSING
+pattern k=7 6140325 first_end=33323 first_start=33317
+pattern k=7 6140352 MISSING
+pattern k=7 6140523 MISSING
+pattern k=7 6140532 MISSING
+pattern k=7 6142035 MISSING
+pattern k=7 6142053 MISSING
+pattern k=7 6142305 first_end=2977 first_start=2971
+pattern k=7 6142350 MISSING
+pattern k=7 6142503 first_end=7315 first_start=7309
+pattern k=7 6142530 MISSING
+pattern k=7 6143025 MISSING
+pattern k=7 6143052 MISSING
+pattern k=7 6143205 first_end=50115067 first_start=50115061
+pattern k=7 6143250 MISSING
+pattern k=7 6143502 first_end=37182145 first_start=37182139
+pattern k=7 6143520 MISSING
+pattern k=7 6145023 MISSING
+pattern k=7 6145032 MISSING
+pattern k=7 6145203 MISSING
+pattern k=7 6145230 MISSING
+pattern k=7 6145302 MISSING
+pattern k=7 6145320 MISSING
+pattern k=7 6150234 first_end=88976813 first_start=88976807
+pattern k=7 6150243 MISSING
+pattern k=7 6150324 first_end=52913 first_start=52907
+pattern k=7 6150342 MISSING
+pattern k=7 6150423 MISSING
+pattern k=7 6150432 MISSING
+pattern k=7 6152034 MISSING
+pattern k=7 6152043 MISSING
+pattern k=7 6152304 first_end=9851843 first_start=9851837
+pattern k=7 6152340 MISSING
+pattern k=7 6152403 MISSING
+pattern k=7 6152430 MISSING
+pattern k=7 6153024 first_end=140645507 first_start=140645501
+pattern k=7 6153042 MISSING
+pattern k=7 6153204 MISSING
+pattern k=7 6153240 MISSING
+pattern k=7 6153402 MISSING
+pattern k=7 6153420 MISSING
+pattern k=7 6154023 MISSING
+pattern k=7 6154032 MISSING
+pattern k=7 6154203 MISSING
+pattern k=7 6154230 MISSING
+pattern k=7 6154302 MISSING
+pattern k=7 6154320 MISSING
+pattern k=7 6201345 MISSING
+pattern k=7 6201354 MISSING
+pattern k=7 6201435 MISSING
+pattern k=7 6201453 MISSING
+pattern k=7 6201534 MISSING
+pattern k=7 6201543 MISSING
+pattern k=7 6203145 MISSING
+pattern k=7 6203154 MISSING
+pattern k=7 6203415 MISSING
+pattern k=7 6203451 MISSING
+pattern k=7 6203514 MISSING
+pattern k=7 6203541 MISSING
+pattern k=7 6204135 MISSING
+pattern k=7 6204153 MISSING
+pattern k=7 6204315 MISSING
+pattern k=7 6204351 MISSING
+pattern k=7 6204513 MISSING
+pattern k=7 6204531 MISSING
+pattern k=7 6205134 MISSING
+pattern k=7 6205143 MISSING
+pattern k=7 6205314 MISSING
+pattern k=7 6205341 MISSING
+pattern k=7 6205413 MISSING
+pattern k=7 6205431 MISSING
+pattern k=7 6210345 MISSING
+pattern k=7 6210354 MISSING
+pattern k=7 6210435 MISSING
+pattern k=7 6210453 MISSING
+pattern k=7 6210534 MISSING
+pattern k=7 6210543 MISSING
+pattern k=7 6213045 MISSING
+pattern k=7 6213054 MISSING
+pattern k=7 6213405 first_end=529 first_start=523
+pattern k=7 6213450 MISSING
+pattern k=7 6213504 first_end=9559 first_start=9553
+pattern k=7 6213540 MISSING
+pattern k=7 6214035 MISSING
+pattern k=7 6214053 MISSING
+pattern k=7 6214305 MISSING
+pattern k=7 6214350 MISSING
+pattern k=7 6214503 MISSING
+pattern k=7 6214530 MISSING
+pattern k=7 6215034 MISSING
+pattern k=7 6215043 MISSING
+pattern k=7 6215304 MISSING
+pattern k=7 6215340 MISSING
+pattern k=7 6215403 MISSING
+pattern k=7 6215430 MISSING
+pattern k=7 6230145 MISSING
+pattern k=7 6230154 MISSING
+pattern k=7 6230415 first_end=13303 first_start=13297
+pattern k=7 6230451 MISSING
+pattern k=7 6230514 first_end=4063 first_start=4057
+pattern k=7 6230541 MISSING
+pattern k=7 6231045 MISSING
+pattern k=7 6231054 MISSING
+pattern k=7 6231405 first_end=289 first_start=283
+pattern k=7 6231450 MISSING
+pattern k=7 6231504 first_end=343 first_start=337
+pattern k=7 6231540 MISSING
+pattern k=7 6234015 MISSING
+pattern k=7 6234051 MISSING
+pattern k=7 6234105 MISSING
+pattern k=7 6234150 MISSING
+pattern k=7 6234501 MISSING
+pattern k=7 6234510 MISSING
+pattern k=7 6235014 MISSING
+pattern k=7 6235041 MISSING
+pattern k=7 6235104 MISSING
+pattern k=7 6235140 MISSING
+pattern k=7 6235401 MISSING
+pattern k=7 6235410 MISSING
+pattern k=7 6240135 MISSING
+pattern k=7 6240153 MISSING
+pattern k=7 6240315 MISSING
+pattern k=7 6240351 MISSING
+pattern k=7 6240513 MISSING
+pattern k=7 6240531 MISSING
+pattern k=7 6241035 MISSING
+pattern k=7 6241053 MISSING
+pattern k=7 6241305 first_end=8857 first_start=8851
+pattern k=7 6241350 MISSING
+pattern k=7 6241503 first_end=527527 first_start=527521
+pattern k=7 6241530 MISSING
+pattern k=7 6243015 MISSING
+pattern k=7 6243051 MISSING
+pattern k=7 6243105 MISSING
+pattern k=7 6243150 MISSING
+pattern k=7 6243501 MISSING
+pattern k=7 6243510 MISSING
+pattern k=7 6245013 MISSING
+pattern k=7 6245031 MISSING
+pattern k=7 6245103 MISSING
+pattern k=7 6245130 MISSING
+pattern k=7 6245301 MISSING
+pattern k=7 6245310 MISSING
+pattern k=7 6250134 MISSING
+pattern k=7 6250143 MISSING
+pattern k=7 6250314 MISSING
+pattern k=7 6250341 MISSING
+pattern k=7 6250413 MISSING
+pattern k=7 6250431 MISSING
+pattern k=7 6251034 MISSING
+pattern k=7 6251043 MISSING
+pattern k=7 6251304 MISSING
+pattern k=7 6251340 MISSING
+pattern k=7 6251403 MISSING
+pattern k=7 6251430 MISSING
+pattern k=7 6253014 MISSING
+pattern k=7 6253041 MISSING
+pattern k=7 6253104 MISSING
+pattern k=7 6253140 MISSING
+pattern k=7 6253401 MISSING
+pattern k=7 6253410 MISSING
+pattern k=7 6254013 MISSING
+pattern k=7 6254031 MISSING
+pattern k=7 6254103 MISSING
+pattern k=7 6254130 MISSING
+pattern k=7 6254301 MISSING
+pattern k=7 6254310 MISSING
+pattern k=7 6301245 MISSING
+pattern k=7 6301254 MISSING
+pattern k=7 6301425 MISSING
+pattern k=7 6301452 MISSING
+pattern k=7 6301524 MISSING
+pattern k=7 6301542 MISSING
+pattern k=7 6302145 MISSING
+pattern k=7 6302154 MISSING
+pattern k=7 6302415 MISSING
+pattern k=7 6302451 MISSING
+pattern k=7 6302514 first_end=111546439 first_start=111546433
+pattern k=7 6302541 MISSING
+pattern k=7 6304125 MISSING
+pattern k=7 6304152 MISSING
+pattern k=7 6304215 MISSING
+pattern k=7 6304251 MISSING
+pattern k=7 6304512 MISSING
+pattern k=7 6304521 MISSING
+pattern k=7 6305124 MISSING
+pattern k=7 6305142 MISSING
+pattern k=7 6305214 MISSING
+pattern k=7 6305241 MISSING
+pattern k=7 6305412 MISSING
+pattern k=7 6305421 MISSING
+pattern k=7 6310245 MISSING
+pattern k=7 6310254 MISSING
+pattern k=7 6310425 MISSING
+pattern k=7 6310452 MISSING
+pattern k=7 6310524 MISSING
+pattern k=7 6310542 MISSING
+pattern k=7 6312045 MISSING
+pattern k=7 6312054 MISSING
+pattern k=7 6312405 first_end=1159 first_start=1153
+pattern k=7 6312450 MISSING
+pattern k=7 6312504 first_end=2149 first_start=2143
+pattern k=7 6312540 MISSING
+pattern k=7 6314025 MISSING
+pattern k=7 6314052 MISSING
+pattern k=7 6314205 MISSING
+pattern k=7 6314250 MISSING
+pattern k=7 6314502 MISSING
+pattern k=7 6314520 MISSING
+pattern k=7 6315024 MISSING
+pattern k=7 6315042 MISSING
+pattern k=7 6315204 MISSING
+pattern k=7 6315240 MISSING
+pattern k=7 6315402 MISSING
+pattern k=7 6315420 MISSING
+pattern k=7 6320145 MISSING
+pattern k=7 6320154 MISSING
+pattern k=7 6320415 first_end=81623623 first_start=81623617
+pattern k=7 6320451 MISSING
+pattern k=7 6320514 first_end=119262433 first_start=119262427
+pattern k=7 6320541 MISSING
+pattern k=7 6321045 MISSING
+pattern k=7 6321054 MISSING
+pattern k=7 6321405 first_end=12769 first_start=12763
+pattern k=7 6321450 MISSING
+pattern k=7 6321504 first_end=11509 first_start=11503
+pattern k=7 6321540 MISSING
+pattern k=7 6324015 MISSING
+pattern k=7 6324051 MISSING
+pattern k=7 6324105 MISSING
+pattern k=7 6324150 MISSING
+pattern k=7 6324501 MISSING
+pattern k=7 6324510 MISSING
+pattern k=7 6325014 MISSING
+pattern k=7 6325041 MISSING
+pattern k=7 6325104 MISSING
+pattern k=7 6325140 MISSING
+pattern k=7 6325401 MISSING
+pattern k=7 6325410 MISSING
+pattern k=7 6340125 MISSING
+pattern k=7 6340152 MISSING
+pattern k=7 6340215 MISSING
+pattern k=7 6340251 MISSING
+pattern k=7 6340512 MISSING
+pattern k=7 6340521 MISSING
+pattern k=7 6341025 MISSING
+pattern k=7 6341052 MISSING
+pattern k=7 6341205 MISSING
+pattern k=7 6341250 MISSING
+pattern k=7 6341502 MISSING
+pattern k=7 6341520 MISSING
+pattern k=7 6342015 MISSING
+pattern k=7 6342051 MISSING
+pattern k=7 6342105 first_end=185910727 first_start=185910721
+pattern k=7 6342150 MISSING
+pattern k=7 6342501 MISSING
+pattern k=7 6342510 MISSING
+pattern k=7 6345012 MISSING
+pattern k=7 6345021 MISSING
+pattern k=7 6345102 MISSING
+pattern k=7 6345120 MISSING
+pattern k=7 6345201 MISSING
+pattern k=7 6345210 MISSING
+pattern k=7 6350124 MISSING
+pattern k=7 6350142 MISSING
+pattern k=7 6350214 MISSING
+pattern k=7 6350241 MISSING
+pattern k=7 6350412 MISSING
+pattern k=7 6350421 MISSING
+pattern k=7 6351024 MISSING
+pattern k=7 6351042 MISSING
+pattern k=7 6351204 MISSING
+pattern k=7 6351240 MISSING
+pattern k=7 6351402 MISSING
+pattern k=7 6351420 MISSING
+pattern k=7 6352014 MISSING
+pattern k=7 6352041 MISSING
+pattern k=7 6352104 MISSING
+pattern k=7 6352140 MISSING
+pattern k=7 6352401 MISSING
+pattern k=7 6352410 MISSING
+pattern k=7 6354012 MISSING
+pattern k=7 6354021 MISSING
+pattern k=7 6354102 MISSING
+pattern k=7 6354120 MISSING
+pattern k=7 6354201 MISSING
+pattern k=7 6354210 MISSING
+pattern k=7 6401235 MISSING
+pattern k=7 6401253 MISSING
+pattern k=7 6401325 MISSING
+pattern k=7 6401352 MISSING
+pattern k=7 6401523 MISSING
+pattern k=7 6401532 MISSING
+pattern k=7 6402135 MISSING
+pattern k=7 6402153 MISSING
+pattern k=7 6402315 MISSING
+pattern k=7 6402351 MISSING
+pattern k=7 6402513 MISSING
+pattern k=7 6402531 MISSING
+pattern k=7 6403125 MISSING
+pattern k=7 6403152 MISSING
+pattern k=7 6403215 MISSING
+pattern k=7 6403251 MISSING
+pattern k=7 6403512 MISSING
+pattern k=7 6403521 MISSING
+pattern k=7 6405123 MISSING
+pattern k=7 6405132 MISSING
+pattern k=7 6405213 MISSING
+pattern k=7 6405231 MISSING
+pattern k=7 6405312 MISSING
+pattern k=7 6405321 MISSING
+pattern k=7 6410235 MISSING
+pattern k=7 6410253 MISSING
+pattern k=7 6410325 MISSING
+pattern k=7 6410352 MISSING
+pattern k=7 6410523 MISSING
+pattern k=7 6410532 MISSING
+pattern k=7 6412035 MISSING
+pattern k=7 6412053 MISSING
+pattern k=7 6412305 MISSING
+pattern k=7 6412350 MISSING
+pattern k=7 6412503 MISSING
+pattern k=7 6412530 MISSING
+pattern k=7 6413025 MISSING
+pattern k=7 6413052 MISSING
+pattern k=7 6413205 MISSING
+pattern k=7 6413250 MISSING
+pattern k=7 6413502 MISSING
+pattern k=7 6413520 MISSING
+pattern k=7 6415023 MISSING
+pattern k=7 6415032 MISSING
+pattern k=7 6415203 MISSING
+pattern k=7 6415230 MISSING
+pattern k=7 6415302 MISSING
+pattern k=7 6415320 MISSING
+pattern k=7 6420135 MISSING
+pattern k=7 6420153 MISSING
+pattern k=7 6420315 MISSING
+pattern k=7 6420351 MISSING
+pattern k=7 6420513 MISSING
+pattern k=7 6420531 MISSING
+pattern k=7 6421035 MISSING
+pattern k=7 6421053 MISSING
+pattern k=7 6421305 MISSING
+pattern k=7 6421350 MISSING
+pattern k=7 6421503 MISSING
+pattern k=7 6421530 MISSING
+pattern k=7 6423015 MISSING
+pattern k=7 6423051 MISSING
+pattern k=7 6423105 MISSING
+pattern k=7 6423150 MISSING
+pattern k=7 6423501 MISSING
+pattern k=7 6423510 MISSING
+pattern k=7 6425013 MISSING
+pattern k=7 6425031 MISSING
+pattern k=7 6425103 MISSING
+pattern k=7 6425130 MISSING
+pattern k=7 6425301 MISSING
+pattern k=7 6425310 MISSING
+pattern k=7 6430125 MISSING
+pattern k=7 6430152 MISSING
+pattern k=7 6430215 MISSING
+pattern k=7 6430251 MISSING
+pattern k=7 6430512 MISSING
+pattern k=7 6430521 MISSING
+pattern k=7 6431025 MISSING
+pattern k=7 6431052 MISSING
+pattern k=7 6431205 MISSING
+pattern k=7 6431250 MISSING
+pattern k=7 6431502 MISSING
+pattern k=7 6431520 MISSING
+pattern k=7 6432015 MISSING
+pattern k=7 6432051 MISSING
+pattern k=7 6432105 MISSING
+pattern k=7 6432150 MISSING
+pattern k=7 6432501 MISSING
+pattern k=7 6432510 MISSING
+pattern k=7 6435012 MISSING
+pattern k=7 6435021 MISSING
+pattern k=7 6435102 MISSING
+pattern k=7 6435120 MISSING
+pattern k=7 6435201 MISSING
+pattern k=7 6435210 MISSING
+pattern k=7 6450123 MISSING
+pattern k=7 6450132 MISSING
+pattern k=7 6450213 MISSING
+pattern k=7 6450231 MISSING
+pattern k=7 6450312 MISSING
+pattern k=7 6450321 MISSING
+pattern k=7 6451023 MISSING
+pattern k=7 6451032 MISSING
+pattern k=7 6451203 MISSING
+pattern k=7 6451230 MISSING
+pattern k=7 6451302 MISSING
+pattern k=7 6451320 MISSING
+pattern k=7 6452013 MISSING
+pattern k=7 6452031 MISSING
+pattern k=7 6452103 MISSING
+pattern k=7 6452130 MISSING
+pattern k=7 6452301 MISSING
+pattern k=7 6452310 MISSING
+pattern k=7 6453012 MISSING
+pattern k=7 6453021 MISSING
+pattern k=7 6453102 MISSING
+pattern k=7 6453120 MISSING
+pattern k=7 6453201 MISSING
+pattern k=7 6453210 MISSING
+pattern k=7 6501234 MISSING
+pattern k=7 6501243 MISSING
+pattern k=7 6501324 MISSING
+pattern k=7 6501342 MISSING
+pattern k=7 6501423 MISSING
+pattern k=7 6501432 MISSING
+pattern k=7 6502134 MISSING
+pattern k=7 6502143 MISSING
+pattern k=7 6502314 MISSING
+pattern k=7 6502341 MISSING
+pattern k=7 6502413 MISSING
+pattern k=7 6502431 MISSING
+pattern k=7 6503124 MISSING
+pattern k=7 6503142 MISSING
+pattern k=7 6503214 MISSING
+pattern k=7 6503241 MISSING
+pattern k=7 6503412 MISSING
+pattern k=7 6503421 MISSING
+pattern k=7 6504123 MISSING
+pattern k=7 6504132 MISSING
+pattern k=7 6504213 MISSING
+pattern k=7 6504231 MISSING
+pattern k=7 6504312 MISSING
+pattern k=7 6504321 MISSING
+pattern k=7 6510234 MISSING
+pattern k=7 6510243 MISSING
+pattern k=7 6510324 MISSING
+pattern k=7 6510342 MISSING
+pattern k=7 6510423 MISSING
+pattern k=7 6510432 MISSING
+pattern k=7 6512034 MISSING
+pattern k=7 6512043 MISSING
+pattern k=7 6512304 MISSING
+pattern k=7 6512340 MISSING
+pattern k=7 6512403 MISSING
+pattern k=7 6512430 MISSING
+pattern k=7 6513024 MISSING
+pattern k=7 6513042 MISSING
+pattern k=7 6513204 MISSING
+pattern k=7 6513240 MISSING
+pattern k=7 6513402 MISSING
+pattern k=7 6513420 MISSING
+pattern k=7 6514023 MISSING
+pattern k=7 6514032 MISSING
+pattern k=7 6514203 MISSING
+pattern k=7 6514230 MISSING
+pattern k=7 6514302 MISSING
+pattern k=7 6514320 MISSING
+pattern k=7 6520134 MISSING
+pattern k=7 6520143 MISSING
+pattern k=7 6520314 MISSING
+pattern k=7 6520341 MISSING
+pattern k=7 6520413 MISSING
+pattern k=7 6520431 MISSING
+pattern k=7 6521034 MISSING
+pattern k=7 6521043 MISSING
+pattern k=7 6521304 MISSING
+pattern k=7 6521340 MISSING
+pattern k=7 6521403 MISSING
+pattern k=7 6521430 MISSING
+pattern k=7 6523014 MISSING
+pattern k=7 6523041 MISSING
+pattern k=7 6523104 MISSING
+pattern k=7 6523140 MISSING
+pattern k=7 6523401 MISSING
+pattern k=7 6523410 MISSING
+pattern k=7 6524013 MISSING
+pattern k=7 6524031 MISSING
+pattern k=7 6524103 MISSING
+pattern k=7 6524130 MISSING
+pattern k=7 6524301 MISSING
+pattern k=7 6524310 MISSING
+pattern k=7 6530124 MISSING
+pattern k=7 6530142 MISSING
+pattern k=7 6530214 MISSING
+pattern k=7 6530241 MISSING
+pattern k=7 6530412 MISSING
+pattern k=7 6530421 MISSING
+pattern k=7 6531024 MISSING
+pattern k=7 6531042 MISSING
+pattern k=7 6531204 MISSING
+pattern k=7 6531240 MISSING
+pattern k=7 6531402 MISSING
+pattern k=7 6531420 MISSING
+pattern k=7 6532014 MISSING
+pattern k=7 6532041 MISSING
+pattern k=7 6532104 MISSING
+pattern k=7 6532140 MISSING
+pattern k=7 6532401 MISSING
+pattern k=7 6532410 MISSING
+pattern k=7 6534012 MISSING
+pattern k=7 6534021 MISSING
+pattern k=7 6534102 MISSING
+pattern k=7 6534120 MISSING
+pattern k=7 6534201 MISSING
+pattern k=7 6534210 MISSING
+pattern k=7 6540123 MISSING
+pattern k=7 6540132 MISSING
+pattern k=7 6540213 MISSING
+pattern k=7 6540231 MISSING
+pattern k=7 6540312 MISSING
+pattern k=7 6540321 MISSING
+pattern k=7 6541023 MISSING
+pattern k=7 6541032 MISSING
+pattern k=7 6541203 MISSING
+pattern k=7 6541230 MISSING
+pattern k=7 6541302 MISSING
+pattern k=7 6541320 MISSING
+pattern k=7 6542013 MISSING
+pattern k=7 6542031 MISSING
+pattern k=7 6542103 MISSING
+pattern k=7 6542130 MISSING
+pattern k=7 6542301 MISSING
+pattern k=7 6542310 MISSING
+pattern k=7 6543012 MISSING
+pattern k=7 6543021 MISSING
+pattern k=7 6543102 MISSING
+pattern k=7 6543120 MISSING
+pattern k=7 6543201 MISSING
+pattern k=7 6543210 MISSING
